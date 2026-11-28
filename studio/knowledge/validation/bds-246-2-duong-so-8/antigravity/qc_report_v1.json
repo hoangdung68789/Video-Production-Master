@@ -1,0 +1,30 @@
+{
+  "preview_path": "C:\\Users\\Admin\\HDRE AI\\Video Production Master\\studio\\knowledge\\validation\\bds-246-2-duong-so-8\\antigravity\\preview-v1.mp4",
+  "preview_sha256": "10df122f114e5b6a2fbb2e2874239ff6724ccecaa34e7d4bdbf6122d6585968a",
+  "sheet_path": "C:\\Users\\Admin\\HDRE AI\\Video Production Master\\studio\\knowledge\\validation\\bds-246-2-duong-so-8\\antigravity\\sheet-v1.png",
+  "sheet_sha256": "4b7aeb011dbd1eea9f00a184b01e050a719eca0f56017cda78af825cc7463917",
+  "video": {
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "nb_frames": "920",
+    "duration_s": 30.667
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration_s": 30.656,
+    "av_diff_ms": 10.67,
+    "integrated_LUFS": -14.1,
+    "true_peak_dBTP": -1.3
+  },
+  "ab_audio_rms_4_to_7s_dBFS": {
+    "ab_audio_hard": -20.05,
+    "ab_audio_lcut": -16.66
+  },
+  "full_decode_clean": true,
+  "ab_compare_cut_png": "C:\\Users\\Admin\\HDRE AI\\Video Production Master\\studio\\knowledge\\validation\\bds-246-2-duong-so-8\\antigravity\\ab_tests\\ab_compare_cut.png",
+  "qc_text_transitions_png": "C:\\Users\\Admin\\HDRE AI\\Video Production Master\\studio\\knowledge\\validation\\bds-246-2-duong-so-8\\antigravity\\ab_tests\\qc_text_transitions.png"
+}

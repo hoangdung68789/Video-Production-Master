@@ -1,0 +1,16 @@
+# Dự án dựng (footage, render) — không lưu, chỉ giữ thư mục rỗng
+studio/projects/*
+!studio/projects/.gitkeep
+
+# 20 repo là junction/clone riêng, đã có trên GitHub — danh sách ở repos.txt
+repos/
+
+# Cài lại bằng: cd toolkit && npm ci --legacy-peer-deps
+toolkit/node_modules/
+toolkit/out/
+toolkit/npm-install.log
+toolkit/test-xin-chao/mc-check.out.js
+
+__pycache__/
+*.pyc
+.claude/settings.local.json

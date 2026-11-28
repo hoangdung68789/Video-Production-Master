@@ -1,0 +1,123 @@
+{
+  "ts": "2026-11-27T21:27:32+0700",
+  "os": "win32",
+  "python": "3.12.10",
+  "features": {
+    "ffmpeg": {
+      "status": "READY",
+      "detail": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "ffprobe": {
+      "status": "READY",
+      "detail": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+    },
+    "filter_drawtext": {
+      "status": "READY"
+    },
+    "filter_subtitles": {
+      "status": "READY"
+    },
+    "filter_ass": {
+      "status": "READY"
+    },
+    "filter_ebur128": {
+      "status": "READY"
+    },
+    "filter_loudnorm": {
+      "status": "READY"
+    },
+    "filter_acrossfade": {
+      "status": "READY"
+    },
+    "filter_afade": {
+      "status": "READY"
+    },
+    "filter_atempo": {
+      "status": "READY"
+    },
+    "filter_rubberband": {
+      "status": "READY"
+    },
+    "enc_libx264": {
+      "status": "READY"
+    },
+    "enc_libx265": {
+      "status": "READY"
+    },
+    "enc_aac": {
+      "status": "READY"
+    },
+    "enc_h264_nvenc": {
+      "status": "READY",
+      "detail": "encode thử OK"
+    },
+    "enc_hevc_nvenc": {
+      "status": "READY",
+      "detail": "encode thử OK"
+    },
+    "py_fontTools": {
+      "status": "READY",
+      "detail": "4.67.0"
+    },
+    "py_PIL": {
+      "status": "READY",
+      "detail": "13.0.0"
+    },
+    "py_jsonschema": {
+      "status": "READY",
+      "detail": "4.26.0"
+    },
+    "py_numpy": {
+      "status": "READY",
+      "detail": "2.5.4"
+    },
+    "py_scipy": {
+      "status": "READY",
+      "detail": "1.18.1"
+    },
+    "py_librosa": {
+      "status": "READY",
+      "detail": "1.0.0"
+    },
+    "py_soundfile": {
+      "status": "READY",
+      "detail": "0.14.0"
+    },
+    "node": {
+      "status": "READY",
+      "detail": "v24.22.0"
+    },
+    "remotion": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "hyperframes": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "blender": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "premiere_ae_resolve": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "synth_compose_midi": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "stem_separate": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "nle_interchange": {
+      "status": "UNTESTED",
+      "detail": "chỉ probe khi job cần (Execution_Contract, M25)"
+    },
+    "listen_review": {
+      "status": "BLOCKED",
+      "detail": "Claude không nghe được audio; chỉ đo số liệu (M25: decode OK ≠ LISTEN_REVIEW)"
+    }
+  }
+}

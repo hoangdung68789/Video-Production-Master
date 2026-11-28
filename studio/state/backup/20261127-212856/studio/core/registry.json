@@ -1,0 +1,355 @@
+{
+  "source": "core/source/VIDEO_PRODUCTION_MASTER_ELITE_PROFESSIONAL_STUDIO_INTELLIGENCE_SYSTEM.md",
+  "source_sha256": "b700e9f87f8eb13e511f6f7615acf1fb2bede83fba61dbe803a1a77145f5c18f",
+  "version": "ELITE",
+  "sections": [
+    {
+      "name": "MASTER.md",
+      "path": "studio/MASTER.md",
+      "body_sha256": "f58efc7753dd74273b3da725e3c589b511ac72f255349400bd86301084b88488",
+      "chars": 2442
+    },
+    {
+      "name": "CORE/Runtime_Implementation.md",
+      "path": "studio/core/Runtime_Implementation.md",
+      "body_sha256": "b4d0910f15b6bdedbbc9a17aafa2063738d0145a0fecc95f8253a7c4323f34b5",
+      "chars": 15593
+    },
+    {
+      "name": "RUNTIME/Studio_Runtime.md",
+      "path": "studio/RUNTIME/Studio_Runtime.md",
+      "body_sha256": "1c84d31d22571be4d415976bf34eb163cd7ae1b19d3ddd4362112d11a1565a6b",
+      "chars": 14104
+    },
+    {
+      "name": "CORE/Professional_Learning_And_Resource_Control.md",
+      "path": "studio/core/Professional_Learning_And_Resource_Control.md",
+      "body_sha256": "ed8410822d2f8fdcf8aa6c71505f03d41db042de4b17858b6a05ea0fe2bbde19",
+      "chars": 8729
+    },
+    {
+      "name": "AGENTS/Role_Resource_And_Terminology_Matrix.md",
+      "path": "studio/AGENTS/Role_Resource_And_Terminology_Matrix.md",
+      "body_sha256": "031f9dd5f84192ef6a316d71aa27c94cd472e372ba08af2acb6b95d3a09d9098",
+      "chars": 8278
+    },
+    {
+      "name": "CORE/Terminology_And_Resource_Handoff.md",
+      "path": "studio/core/Terminology_And_Resource_Handoff.md",
+      "body_sha256": "dbb80236eba86b9810b5be12d815f369d9229993a6a84a1fda62e144dfb1d1df",
+      "chars": 5929
+    },
+    {
+      "name": "SKILLS/Typography_Applied_Video_Curriculum.md",
+      "path": ".claude/skills/typography-video-curriculum/SKILL.md",
+      "body_sha256": "4bbe7efec4eb2905578cc984b1e8a8bbd26a40b8929c92d1da237e8784e9c34b",
+      "chars": 6619
+    },
+    {
+      "name": "CORE/Vietnamese_Evidence_Response_Standard.md",
+      "path": "studio/core/Vietnamese_Evidence_Response_Standard.md",
+      "body_sha256": "1770b9b2f5a08ce02dd43a13dccd67d6223509906af2e23fcf05de61faed18d6",
+      "chars": 6081
+    },
+    {
+      "name": "RUNTIME/Learning_Gate.md",
+      "path": "studio/RUNTIME/Learning_Gate.md",
+      "body_sha256": "d24596976ee45bf2524ac7dd3cba3da78f7fde1e8311d94bfb2889e3d406f09f",
+      "chars": 8953
+    },
+    {
+      "name": "CORE/Professional_Control.md",
+      "path": "studio/core/Professional_Control.md",
+      "body_sha256": "3a1ca62c815e7dad55ff86a68802ce39cb218e533ad5a0e5d9252de3b82ede97",
+      "chars": 28468
+    },
+    {
+      "name": "AGENTS/Professional_Roles.md",
+      "path": "studio/AGENTS/Professional_Roles.md",
+      "body_sha256": "ffbaa65be81e2bbe4ee396b2a538f33eaba253e1d8d003b72e17f76d7c61f6e1",
+      "chars": 21113
+    },
+    {
+      "name": "WORKFLOWS/Professional_Execution_Example.md",
+      "path": "studio/WORKFLOWS/Professional_Execution_Example.md",
+      "body_sha256": "12f4e6a0b6e4f3e1f7f8536b0f64ce46956708affa3d81ad1c3d0567ecfb41e4",
+      "chars": 5058
+    },
+    {
+      "name": "RUNTIME/Professional_Gate.md",
+      "path": "studio/RUNTIME/Professional_Gate.md",
+      "body_sha256": "c5016b67c5b87c9854577332150a3fea13e4e4ba50fad60c18cbd90ad2376860",
+      "chars": 14522
+    },
+    {
+      "name": "CORE/Studio_Operating_System.md",
+      "path": "studio/core/Studio_Operating_System.md",
+      "body_sha256": "d9e4332fcfaef01b1ce0e3a26edff79af7da5d36f9094b6d24e34daa671d358d",
+      "chars": 23173
+    },
+    {
+      "name": "CORE/Self_Bootstrap.md",
+      "path": "studio/core/Self_Bootstrap.md",
+      "body_sha256": "9b56d5022fadad3ba03abcf4c76f7a5735fc686730bc41fe43479bf223fcd798",
+      "chars": 10705
+    },
+    {
+      "name": "CORE/Continuity.md",
+      "path": "studio/core/Continuity.md",
+      "body_sha256": "0e6b4463ed4187e92b8f7c147c93d729d845468cfba0a069a575b6bf3d8473fb",
+      "chars": 2220
+    },
+    {
+      "name": "CORE/Decision_Engine.md",
+      "path": "studio/core/Decision_Engine.md",
+      "body_sha256": "d911612dcda4a4a611a4d401d663b59490e50fdf65ef142cddfb381ce2f21f4d",
+      "chars": 2216
+    },
+    {
+      "name": "CORE/Execution_Contract.md",
+      "path": "studio/core/Execution_Contract.md",
+      "body_sha256": "313f90ac866624b89b677295e27a8ae24f81964dcf524edac00db226aa3ef983",
+      "chars": 2141
+    },
+    {
+      "name": "CORE/Operating_Rules.md",
+      "path": "studio/core/Operating_Rules.md",
+      "body_sha256": "526fb21470cf20a3afb9c0b0f24d28741b693a6e97bce7e7c3451f463902e718",
+      "chars": 11587
+    },
+    {
+      "name": "CORE/Skill_Router.md",
+      "path": "studio/core/Skill_Router.md",
+      "body_sha256": "8f53fd81e11ba390c3c0c81bb7d445b195adb65620350a5e2ddf3017f13e813f",
+      "chars": 4514
+    },
+    {
+      "name": "SKILLS/Advertising.md",
+      "path": ".claude/skills/v54-advertising/SKILL.md",
+      "body_sha256": "5006ca61ce0924f1647e8382e0fec16fce8cf124a7068c2511f4f7792cc4c0a1",
+      "chars": 1258
+    },
+    {
+      "name": "SKILLS/Asset_Performance.md",
+      "path": ".claude/skills/v54-asset-performance/SKILL.md",
+      "body_sha256": "7dc7ba8f0a30dd99f7a3058313332fd1e297dd8680a11fa161134afccae5b7de",
+      "chars": 2422
+    },
+    {
+      "name": "SKILLS/Audio_Speech.md",
+      "path": ".claude/skills/v54-audio-speech/SKILL.md",
+      "body_sha256": "126de43228e7291ba1e89d6e257b889c86b6fbbe97888b4b637e16c5b06c7b5a",
+      "chars": 2610
+    },
+    {
+      "name": "SKILLS/Creative_Aesthetic.md",
+      "path": ".claude/skills/v54-creative-aesthetic/SKILL.md",
+      "body_sha256": "efd579190249d376e11347b33bab77cf05f3c9d8944858deb1561c1c78519a98",
+      "chars": 1657
+    },
+    {
+      "name": "SKILLS/Creative_Direction.md",
+      "path": ".claude/skills/v54-creative-direction/SKILL.md",
+      "body_sha256": "f8eea91f1510e6f4aa21d5d5cfdb6cdd26c8ef53249c568803965880b3db03f2",
+      "chars": 5446
+    },
+    {
+      "name": "SKILLS/Graph_Editor.md",
+      "path": ".claude/skills/v54-graph-editor/SKILL.md",
+      "body_sha256": "08801b0c72f7f74f1e02dc037c51c74338aaade5310677b62ba325ce94c426b1",
+      "chars": 3997
+    },
+    {
+      "name": "SKILLS/Motion_Design.md",
+      "path": ".claude/skills/v54-motion-design/SKILL.md",
+      "body_sha256": "02f432b9440d0e6b7d5f8dd0d43332c2b4b71e55df3b5da5434b3db3ac2dd22c",
+      "chars": 2029
+    },
+    {
+      "name": "SKILLS/Music.md",
+      "path": ".claude/skills/v54-music/SKILL.md",
+      "body_sha256": "84aa9143016159c3068e80babec9c3f7a1ccc635a535bf21d123dfd8b51f880e",
+      "chars": 1163
+    },
+    {
+      "name": "SKILLS/Procedural_3D.md",
+      "path": ".claude/skills/v54-procedural-3d/SKILL.md",
+      "body_sha256": "2ca2d14096919686b7fba858e9aeffbadc2af0e5f9caec12e9d14cce269bd91b",
+      "chars": 2018
+    },
+    {
+      "name": "SKILLS/Effect_Design_Engineering.md",
+      "path": ".claude/skills/effect-design-engineering/SKILL.md",
+      "body_sha256": "9f504224bd079f7003ec0f4442afecea888c744f10a593a62521c8d8132c56e4",
+      "chars": 22645
+    },
+    {
+      "name": "SKILLS/Typography_Text_Design.md",
+      "path": ".claude/skills/typography-text-design/SKILL.md",
+      "body_sha256": "212c7a2a147ab4daf8edc7268002d0cce0e816f27a59c853cb8c4590013df137",
+      "chars": 33660
+    },
+    {
+      "name": "SKILLS/Music_Audio_Production.md",
+      "path": ".claude/skills/music-audio-production/SKILL.md",
+      "body_sha256": "d90cbcd51e0570aa8260ea79666cc0d754cdb3df7d7ecddc0649260937d328b3",
+      "chars": 13022
+    },
+    {
+      "name": "SKILLS/Music_Audio_Production.md",
+      "path": ".claude/skills/music-audio-design/SKILL.md",
+      "body_sha256": "a0d94c14de106fe5cd183116cc5a9a88a7a49be9e1cf957adbb7d6898279d45a",
+      "chars": 9156
+    },
+    {
+      "name": "SKILLS/Music_Audio_Production.md",
+      "path": ".claude/skills/music-audio-edit-sync/SKILL.md",
+      "body_sha256": "ccb1e5963631088012c60faff2352f8694cd338ce7e8de577b5e1219717fc7ad",
+      "chars": 6369
+    },
+    {
+      "name": "SKILLS/Music_Audio_Production.md",
+      "path": ".claude/skills/music-audio-sound-dialogue/SKILL.md",
+      "body_sha256": "48e3951fa23c80d99d17d7b3882744358e7f442f1382e53ef3b98924dad48a85",
+      "chars": 5618
+    },
+    {
+      "name": "SKILLS/Music_Audio_Production.md",
+      "path": ".claude/skills/music-audio-mix-master/SKILL.md",
+      "body_sha256": "8a599cb6eade34a135e09420080f6062c7e1169657c2d1e944d3460608ce44ff",
+      "chars": 5223
+    },
+    {
+      "name": "SKILLS/Quality_Control.md",
+      "path": ".claude/skills/v54-quality-control/SKILL.md",
+      "body_sha256": "48415ab0a489e9700780af981afaae5563d70783a7fb6cdf920dd630aaf4c8d2",
+      "chars": 5186
+    },
+    {
+      "name": "SKILLS/Reference_Analysis.md",
+      "path": ".claude/skills/v54-reference-analysis/SKILL.md",
+      "body_sha256": "4a8bbe775095f162b7e21bcff4dd2fff90bd17aa59582486c5d21ffbc00b3beb",
+      "chars": 1136
+    },
+    {
+      "name": "SKILLS/Restoration_Color.md",
+      "path": ".claude/skills/v54-restoration-color/SKILL.md",
+      "body_sha256": "36352d53c634df2e607675a01f299115eb4dd14394345c701eb5df351efce885",
+      "chars": 2333
+    },
+    {
+      "name": "SKILLS/Review_Feedback.md",
+      "path": ".claude/skills/v54-review-feedback/SKILL.md",
+      "body_sha256": "69c1380712df7a7ff2899d1fe10df8a245db2ca60d8c1515aa0d2cbe4a03f671",
+      "chars": 1452
+    },
+    {
+      "name": "SKILLS/VFX_Compositing.md",
+      "path": ".claude/skills/v54-vfx-compositing/SKILL.md",
+      "body_sha256": "3400641791014a3fd6410184190f47589996413a01026b6066b997748d655b60",
+      "chars": 2165
+    },
+    {
+      "name": "SKILLS/Video_Editing.md",
+      "path": ".claude/skills/v54-video-editing/SKILL.md",
+      "body_sha256": "8db662bf7bbff46c89f63b88d1caa3e26954a3f0985b9019613b08615d5c9998",
+      "chars": 4268
+    },
+    {
+      "name": "SKILLS/Video_Understanding.md",
+      "path": ".claude/skills/v54-video-understanding/SKILL.md",
+      "body_sha256": "3fdc4d2853c157b4c8ec105c8113f932dd297c9aeade79ca8bb8e4f7dffa3d20",
+      "chars": 2985
+    },
+    {
+      "name": "AGENTS/Coordination.md",
+      "path": "studio/AGENTS/Coordination.md",
+      "body_sha256": "c7bcb7d3bbed5de5f2af57ed714ae29ff1e4bd95efa1bdd9ec998851574ff656",
+      "chars": 1751
+    },
+    {
+      "name": "AGENTS/Team.md",
+      "path": "studio/AGENTS/Team.md",
+      "body_sha256": "85a636ef2da0f96fb4fb552bab6b7522bef108f03198d18313e7e19e7476b2c1",
+      "chars": 2117
+    },
+    {
+      "name": "WORKFLOWS/Production.md",
+      "path": "studio/WORKFLOWS/Production.md",
+      "body_sha256": "7985d6a03e65d7faa1471f525ad3575042007cbfac41c18af6601dbfa9f058a4",
+      "chars": 5566
+    },
+    {
+      "name": "RUNTIME/Reference_Execution_Gate.md",
+      "path": "studio/RUNTIME/Reference_Execution_Gate.md",
+      "body_sha256": "3db12bce6a2884ed3b9ef4e65eb21c514853d75b6d1bc691e28594838833defd",
+      "chars": 12891
+    },
+    {
+      "name": "CORE/Elite_Expertise_And_Pinterest_First.md",
+      "path": "studio/core/Elite_Expertise_And_Pinterest_First.md",
+      "body_sha256": "680bc2b7a831eee98f859709384e3d4bc4a426d971e6e8557a4d05d3bd611551",
+      "chars": 18132
+    },
+    {
+      "name": "AGENTS/Elite_Role_Curricula.md",
+      "path": "studio/AGENTS/Elite_Role_Curricula.md",
+      "body_sha256": "38b2c43179bce8f8dacd529a98a8a476165b037ad3a0880bc5347af9a226c8ec",
+      "chars": 54683
+    },
+    {
+      "name": "CORE/Elite_Module_Integration.md",
+      "path": "studio/core/Elite_Module_Integration.md",
+      "body_sha256": "a4afb69146ca313d1d7e78ed557a1b4dbaba75c2154442ee92b897dc4931f069",
+      "chars": 12875
+    },
+    {
+      "name": "RUNTIME/Expert_Gate.md",
+      "path": "studio/RUNTIME/Expert_Gate.md",
+      "body_sha256": "edfaa3f9a40539d8fa7826de7f26b0c5524482a1e7dbea1abc21c81b6852dbad",
+      "chars": 11536
+    }
+  ],
+  "runtime": [
+    {
+      "path": "studio/runtime/studio_runtime.py",
+      "sha256": "4bd744c3d09d2d6780ee031433b8261bacc463e218630e4ceb6f8b7e74ccd92a"
+    },
+    {
+      "path": "studio/runtime/test_studio_runtime.py",
+      "sha256": "9cc977d007f7ede701d560f6138baafe347c2bf99c5d4acc68838e7ebdb79c26"
+    },
+    {
+      "path": "studio/runtime/learning_gate.py",
+      "sha256": "8eb296c9af4a94683799c75988438cca0fc7da8de043f3ad8118dbad6661054f"
+    },
+    {
+      "path": "studio/runtime/test_learning_gate.py",
+      "sha256": "1934b3b50347f95aed1e1e461982de53a35ff3a803e070ff72aca8dbc2df044b"
+    },
+    {
+      "path": "studio/runtime/professional_gate.py",
+      "sha256": "230d321e51d4510f48f75375ce7238cf109d1d0f99c77809200d086e47b3286d"
+    },
+    {
+      "path": "studio/runtime/test_professional_gate.py",
+      "sha256": "62add305f014626d3ecca14313f0ab23b988b387f642781d0f16024bd8ab3ffa"
+    },
+    {
+      "path": "studio/runtime/orchestrator.py",
+      "sha256": "e6031168a9899d3037f47e4964527627c7de7603df4b1e3039c97d9874e55c5f"
+    },
+    {
+      "path": "studio/runtime/test_orchestrator.py",
+      "sha256": "4a795176cadfc67ac6d84383c1d8603e82f61beff6150aecc866c9bc789e89ba"
+    },
+    {
+      "path": "studio/runtime/expert_gate.py",
+      "sha256": "224c34be12664d442f6f96d87f3423e660d0d80f50c1e401fb33c5dc88fab71c"
+    },
+    {
+      "path": "studio/runtime/test_expert_gate.py",
+      "sha256": "193e4ee01081ccc83b27232e4206fe6ea9b517e1ac6d4ae925aa473669b6545f"
+    }
+  ]
+}

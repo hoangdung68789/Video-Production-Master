@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/host_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

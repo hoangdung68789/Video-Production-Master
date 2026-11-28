@@ -1,0 +1,31 @@
+pass  curve_endpoints_finite   f(0)=0.0, f(1)=1.0
+pass  nfd_to_nfc               khớp
+pass  font_fallback            segoeui.ttf; ['C:\\Users\\Admin\\HDRE AI\\AI Video Stuido\\studio\\tests\\fixtures\\thử nghiệm có dấu\\khong-co-font.ttf: không có']
+pass  nfc_nfd_same_pixels      giống
+pass  text_visible_dark        có chữ
+pass  alpha_start_dark         đúng
+pass  text_visible_light       có chữ
+pass  alpha_start_light        đúng
+pass  safe_zone_9x16           2 dòng, rộng nhất 882px
+pass  no_line_overlap          khe [16]px
+pass  bottom_safe              1440px
+pass  probe_video              1080x1920 30/1
+pass  audio_sync               video 3.000s, audio 3.000s
+pass  trim_rational            30 frame
+pass  full_decode              sạch
+pass  source_unchanged         4e2693c57d9b
+pass  output_in_workspace      đúng
+pass  reproducible             1004db142e14b7fe3b986f8751736034
+pass  beat_tempo_120           119.7 BPM
+pass  onset_known_120          P=1.00 R=1.00
+pass  onset_variable_tempo     P=1.00 R=1.00 (17 nhịp)
+pass  av_sync_post_encode_60s  lệch [0.0, 0.0, 0.0] ms
+pass  gain_automation_endpoints đầu 0.0020, giữa 0.354, cuối 0.0020
+pass  mute                     max 0.0
+pass  crossfade_no_click       bước 0.0432, dài 5.500s
+pass  loudness_meter_calibration -23.0 LUFS
+pass  loudness_post_encode     -14.1 LUFS, TP -1.5 dBTP
+pass  rights_denied_blocks_master BLOCKED
+pass  audio_source_unchanged   3e757f92d53a
+N/A   listen_review            Claude không nghe được audio — chỉ đo số liệu; cảm nhận nghe do Dũng duyệt ở G5
+pass  runtime_gate_unittest    OK

@@ -1,0 +1,102 @@
+{
+  "0001": {
+    "file": "DJI_20261119090539_0001_D.MP4",
+    "bytes": 106408253,
+    "sha256": "d740dd3cd30df8e675dc7fa044c5a3dece8ec261beb321993fb63452630674ef",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 8.896
+  },
+  "0002": {
+    "file": "DJI_20261119090603_0002_D.MP4",
+    "bytes": 83577193,
+    "sha256": "e5af3cb234d9410d1c2677ac40487c419d994bb8cd1f94317c61084b517e5ed1",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 6.94
+  },
+  "0003": {
+    "file": "DJI_20261119090649_0003_D.MP4",
+    "bytes": 91122527,
+    "sha256": "b5f69eb045bf59bd0727f29fccf6b48062d129f52b8e6f093a84c1d69852c984",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 7.531
+  },
+  "0005": {
+    "file": "DJI_20261119090750_0005_D.MP4",
+    "bytes": 94513228,
+    "sha256": "4ff435f156ea50d8e29dcf920b323987eeeff469186deeaa7fc7062977674a10",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 7.875
+  },
+  "0006": {
+    "file": "DJI_20261119090823_0006_D.MP4",
+    "bytes": 79434290,
+    "sha256": "af67190879c324dbe36e46cb5ad30af6bddad3d65056334336b37313df6b6a61",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 6.592
+  },
+  "0007": {
+    "file": "DJI_20261119090901_0007_D.MP4",
+    "bytes": 105886860,
+    "sha256": "fae0f08512fe4adf317a63b3469a6780a3b624ce04d7ce8c61386cd623b65a13",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 8.832
+  },
+  "0023": {
+    "file": "DJI_20261119093058_0023_D.MP4",
+    "bytes": 343628351,
+    "sha256": "31bfb13483c6d6250fb27054645787103699e443031a014911b9c671a421b95c",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 28.843
+  },
+  "0024": {
+    "file": "DJI_20261119093227_0024_D.MP4",
+    "bytes": 86552086,
+    "sha256": "860319ce423d0c7b146b699eda1706e90f75774c9cb0a14b3afc055ac00d1e42",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 7.211
+  },
+  "0025": {
+    "file": "DJI_20261119093257_0025_D.MP4",
+    "bytes": 119252817,
+    "sha256": "742bc0174b42858c170d78e703250a13ed8ee931370202d14231e367447978e1",
+    "codec": "hevc",
+    "width": 1728,
+    "height": 3072,
+    "fps": "60000/1001",
+    "duration_s": 9.984
+  },
+  "music": {
+    "file": "Savetik_1795271959.mp4",
+    "bytes": 5675579,
+    "sha256": "8752da46d851915a093d27a80f26bd8dc68be87e4dd1a58129eb0a9bb11c6b58",
+    "codec": "h264",
+    "width": 1024,
+    "height": 576,
+    "fps": "30/1",
+    "duration_s": 52.833
+  }
+}

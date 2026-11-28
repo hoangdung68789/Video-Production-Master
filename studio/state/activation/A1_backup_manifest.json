@@ -1,0 +1,286 @@
+{
+ "backup_dir": "studio\\state\\backup\\20261127-212856",
+ "files": 70,
+ "items": [
+  {
+   "path": ".claude/skills/effect-design-engineering/SKILL.md",
+   "sha256": "856c171485b798809e87783616cc3a260badd31f1da8a162c3232ddeeec45592"
+  },
+  {
+   "path": ".claude/skills/music-audio-design/SKILL.md",
+   "sha256": "48d8f060f30da25b69f311f94c9c9149b9fb826bcb8fe1f034daf052748747a2"
+  },
+  {
+   "path": ".claude/skills/music-audio-edit-sync/SKILL.md",
+   "sha256": "ae7cf8daae198d84ffeab4965f880c9f9a7ae73ce8a0ce9d3f4408ca752ef17e"
+  },
+  {
+   "path": ".claude/skills/music-audio-mix-master/SKILL.md",
+   "sha256": "b8b235ed12ddd162c1100526a8f668ef45777fb038373ad83d702438bdece3e8"
+  },
+  {
+   "path": ".claude/skills/music-audio-production/SKILL.md",
+   "sha256": "6ea603db27ea2a3f3870456a950dacc4abe50cc23eef2471abaced914f4b22cd"
+  },
+  {
+   "path": ".claude/skills/music-audio-sound-dialogue/SKILL.md",
+   "sha256": "cef5b83a38f3f8308099aff740d038ad1903fd5ba5f99cdb5877f797303427c4"
+  },
+  {
+   "path": ".claude/skills/typography-text-design/SKILL.md",
+   "sha256": "b9e05baff047aa900f28c7d2bfa3f7835b5c90dab236b6ffe14dd80d5f91eb8f"
+  },
+  {
+   "path": ".claude/skills/typography-video-curriculum/SKILL.md",
+   "sha256": "29ef237cc2e39ee9be99a640ec7744ec39eddbdbd29c3a7fdf9d32a8f248d60e"
+  },
+  {
+   "path": ".claude/skills/v54-advertising/SKILL.md",
+   "sha256": "4ada51b42099b16f3cdca61d77e7ab1fa09b553747f91b87d5d5d0871806268f"
+  },
+  {
+   "path": ".claude/skills/v54-asset-performance/SKILL.md",
+   "sha256": "00e960cae38809d157c60eac5c6ae2ef593a4c1c6ec9093131a63364a3095fa3"
+  },
+  {
+   "path": ".claude/skills/v54-audio-speech/SKILL.md",
+   "sha256": "61471ed737bb6545c9ca19c720bf598c84c2aac477ddc3fc233ce454a7fefba5"
+  },
+  {
+   "path": ".claude/skills/v54-creative-aesthetic/SKILL.md",
+   "sha256": "d136523e46c3a296985e985e6c7ad7a4917120a1617bf5ca592527b740d5ba3a"
+  },
+  {
+   "path": ".claude/skills/v54-creative-direction/SKILL.md",
+   "sha256": "a78415f5c26772e1c0d395371736d8f1fada4a99b11ebe37859914dd74260c17"
+  },
+  {
+   "path": ".claude/skills/v54-graph-editor/SKILL.md",
+   "sha256": "e9f4f2c985860cb5e5705dc3776511e997aac87638ff5a956faf7f00ba36f99f"
+  },
+  {
+   "path": ".claude/skills/v54-motion-design/SKILL.md",
+   "sha256": "832856a58a5f1fc0058aec4460f81ab9035c66923e4b0a5a9cdc7444827c62f3"
+  },
+  {
+   "path": ".claude/skills/v54-music/SKILL.md",
+   "sha256": "51bdf02dde46621c626773e382e493c1bc8b73dfb7c49e3674175034bdb40429"
+  },
+  {
+   "path": ".claude/skills/v54-procedural-3d/SKILL.md",
+   "sha256": "488a6928684ac6d5dc4c8cb5fe3bc08174bef2e188ec6fcf047104c1ee6bfdca"
+  },
+  {
+   "path": ".claude/skills/v54-quality-control/SKILL.md",
+   "sha256": "6b1ec0e5baabac26fd8681bfb9d510f14ecff0bc747a96e66ce76ea13c82321c"
+  },
+  {
+   "path": ".claude/skills/v54-reference-analysis/SKILL.md",
+   "sha256": "059033f61a5d7a11fa3102eb7120547cabca828b05920b63b3193d9cfcd0ebe4"
+  },
+  {
+   "path": ".claude/skills/v54-restoration-color/SKILL.md",
+   "sha256": "8312fa1d58404aeddbcf22521bc662876ecc0f16647ea711d1dcc24d6ac48be7"
+  },
+  {
+   "path": ".claude/skills/v54-review-feedback/SKILL.md",
+   "sha256": "b20afb2d94e8864241bcb19a613b0b0efb8631cd86f1fbd6f01fa8d1f45d9e85"
+  },
+  {
+   "path": ".claude/skills/v54-vfx-compositing/SKILL.md",
+   "sha256": "762aef993b12e16992b5925f23b6a3a5239cedd5041290ee5d6124d22f4875aa"
+  },
+  {
+   "path": ".claude/skills/v54-video-editing/SKILL.md",
+   "sha256": "b8479972cab7dd47430afee8bf77c2844ac91422b567b7312813ee9d91451575"
+  },
+  {
+   "path": ".claude/skills/v54-video-understanding/SKILL.md",
+   "sha256": "d39a9c41f181dae8ea7cb4fa0a9dcdbaa7235f0ab1d41bf4a3d71a994f5fd861"
+  },
+  {
+   "path": ".claude/skills/video-studio/SKILL.md",
+   "sha256": "2fda4bbbd12800fad740bf11f27425a3e1881ffdfe642cc8f5a62a58a468ad22"
+  },
+  {
+   "path": "CLAUDE.md",
+   "sha256": "a2a2ed2aa133f053c421562b1c21e95a8a449d06f83c54bd375db7de0c097147"
+  },
+  {
+   "path": "studio/AGENTS/Coordination.md",
+   "sha256": "c7bcb7d3bbed5de5f2af57ed714ae29ff1e4bd95efa1bdd9ec998851574ff656"
+  },
+  {
+   "path": "studio/AGENTS/Elite_Role_Curricula.md",
+   "sha256": "38b2c43179bce8f8dacd529a98a8a476165b037ad3a0880bc5347af9a226c8ec"
+  },
+  {
+   "path": "studio/AGENTS/Professional_Roles.md",
+   "sha256": "ffbaa65be81e2bbe4ee396b2a538f33eaba253e1d8d003b72e17f76d7c61f6e1"
+  },
+  {
+   "path": "studio/AGENTS/Role_Resource_And_Terminology_Matrix.md",
+   "sha256": "031f9dd5f84192ef6a316d71aa27c94cd472e372ba08af2acb6b95d3a09d9098"
+  },
+  {
+   "path": "studio/AGENTS/Team.md",
+   "sha256": "85a636ef2da0f96fb4fb552bab6b7522bef108f03198d18313e7e19e7476b2c1"
+  },
+  {
+   "path": "studio/core/capabilities.json",
+   "sha256": "33757b3e07889e2ffcd180fed9746e269f6bf44382ad6cf219f29d8b88ede0d0"
+  },
+  {
+   "path": "studio/core/Continuity.md",
+   "sha256": "0e6b4463ed4187e92b8f7c147c93d729d845468cfba0a069a575b6bf3d8473fb"
+  },
+  {
+   "path": "studio/core/Decision_Engine.md",
+   "sha256": "d911612dcda4a4a611a4d401d663b59490e50fdf65ef142cddfb381ce2f21f4d"
+  },
+  {
+   "path": "studio/core/Elite_Expertise_And_Pinterest_First.md",
+   "sha256": "680bc2b7a831eee98f859709384e3d4bc4a426d971e6e8557a4d05d3bd611551"
+  },
+  {
+   "path": "studio/core/Elite_Module_Integration.md",
+   "sha256": "a4afb69146ca313d1d7e78ed557a1b4dbaba75c2154442ee92b897dc4931f069"
+  },
+  {
+   "path": "studio/core/Execution_Contract.md",
+   "sha256": "313f90ac866624b89b677295e27a8ae24f81964dcf524edac00db226aa3ef983"
+  },
+  {
+   "path": "studio/core/Operating_Rules.md",
+   "sha256": "526fb21470cf20a3afb9c0b0f24d28741b693a6e97bce7e7c3451f463902e718"
+  },
+  {
+   "path": "studio/core/Professional_Control.md",
+   "sha256": "3a1ca62c815e7dad55ff86a68802ce39cb218e533ad5a0e5d9252de3b82ede97"
+  },
+  {
+   "path": "studio/core/Professional_Learning_And_Resource_Control.md",
+   "sha256": "ed8410822d2f8fdcf8aa6c71505f03d41db042de4b17858b6a05ea0fe2bbde19"
+  },
+  {
+   "path": "studio/core/registry.json",
+   "sha256": "65e1a4ff87feb7e1c601d2ef0e2685305f19ebe3e25a83441d6ae03c9e848d10"
+  },
+  {
+   "path": "studio/core/Runtime_Implementation.md",
+   "sha256": "b4d0910f15b6bdedbbc9a17aafa2063738d0145a0fecc95f8253a7c4323f34b5"
+  },
+  {
+   "path": "studio/core/Self_Bootstrap.md",
+   "sha256": "9b56d5022fadad3ba03abcf4c76f7a5735fc686730bc41fe43479bf223fcd798"
+  },
+  {
+   "path": "studio/core/Skill_Router.md",
+   "sha256": "8f53fd81e11ba390c3c0c81bb7d445b195adb65620350a5e2ddf3017f13e813f"
+  },
+  {
+   "path": "studio/core/source/archive/VIDEO_PRODUCTION_MASTER_AUTONOMOUS_STUDIO_OS.md",
+   "sha256": "8201fe44125aadd915412b889aa592a82800f144b96cfa9b54e6898789b97ad6"
+  },
+  {
+   "path": "studio/core/source/archive/VIDEO_PRODUCTION_MASTER_V5_3.md",
+   "sha256": "3194ed54f1a29e0fa29dae915ee962ffdf451e6449d812b5ecd5e59b0e7162a5"
+  },
+  {
+   "path": "studio/core/source/archive/VIDEO_PRODUCTION_MASTER_V5_4.md",
+   "sha256": "cd1de6bca37bae874019e7f41488fe9efb4f6b5f24ddfc5e9e5834e0631fb68d"
+  },
+  {
+   "path": "studio/core/source/VIDEO_PRODUCTION_MASTER_ELITE_PROFESSIONAL_STUDIO_INTELLIGENCE_SYSTEM.md",
+   "sha256": "b700e9f87f8eb13e511f6f7615acf1fb2bede83fba61dbe803a1a77145f5c18f"
+  },
+  {
+   "path": "studio/core/Studio_Operating_System.md",
+   "sha256": "d9e4332fcfaef01b1ce0e3a26edff79af7da5d36f9094b6d24e34daa671d358d"
+  },
+  {
+   "path": "studio/core/Terminology_And_Resource_Handoff.md",
+   "sha256": "dbb80236eba86b9810b5be12d815f369d9229993a6a84a1fda62e144dfb1d1df"
+  },
+  {
+   "path": "studio/core/Vietnamese_Evidence_Response_Standard.md",
+   "sha256": "1770b9b2f5a08ce02dd43a13dccd67d6223509906af2e23fcf05de61faed18d6"
+  },
+  {
+   "path": "studio/MASTER.md",
+   "sha256": "f58efc7753dd74273b3da725e3c589b511ac72f255349400bd86301084b88488"
+  },
+  {
+   "path": "studio/runtime/Expert_Gate.md",
+   "sha256": "edfaa3f9a40539d8fa7826de7f26b0c5524482a1e7dbea1abc21c81b6852dbad"
+  },
+  {
+   "path": "studio/runtime/expert_gate.py",
+   "sha256": "224c34be12664d442f6f96d87f3423e660d0d80f50c1e401fb33c5dc88fab71c"
+  },
+  {
+   "path": "studio/runtime/Learning_Gate.md",
+   "sha256": "d24596976ee45bf2524ac7dd3cba3da78f7fde1e8311d94bfb2889e3d406f09f"
+  },
+  {
+   "path": "studio/runtime/learning_gate.py",
+   "sha256": "8eb296c9af4a94683799c75988438cca0fc7da8de043f3ad8118dbad6661054f"
+  },
+  {
+   "path": "studio/runtime/orchestrator.py",
+   "sha256": "e6031168a9899d3037f47e4964527627c7de7603df4b1e3039c97d9874e55c5f"
+  },
+  {
+   "path": "studio/runtime/Professional_Gate.md",
+   "sha256": "c5016b67c5b87c9854577332150a3fea13e4e4ba50fad60c18cbd90ad2376860"
+  },
+  {
+   "path": "studio/runtime/professional_gate.py",
+   "sha256": "230d321e51d4510f48f75375ce7238cf109d1d0f99c77809200d086e47b3286d"
+  },
+  {
+   "path": "studio/runtime/Reference_Execution_Gate.md",
+   "sha256": "3db12bce6a2884ed3b9ef4e65eb21c514853d75b6d1bc691e28594838833defd"
+  },
+  {
+   "path": "studio/runtime/Studio_Runtime.md",
+   "sha256": "1c84d31d22571be4d415976bf34eb163cd7ae1b19d3ddd4362112d11a1565a6b"
+  },
+  {
+   "path": "studio/runtime/studio_runtime.py",
+   "sha256": "4bd744c3d09d2d6780ee031433b8261bacc463e218630e4ceb6f8b7e74ccd92a"
+  },
+  {
+   "path": "studio/runtime/test_expert_gate.py",
+   "sha256": "193e4ee01081ccc83b27232e4206fe6ea9b517e1ac6d4ae925aa473669b6545f"
+  },
+  {
+   "path": "studio/runtime/test_learning_gate.py",
+   "sha256": "1934b3b50347f95aed1e1e461982de53a35ff3a803e070ff72aca8dbc2df044b"
+  },
+  {
+   "path": "studio/runtime/test_orchestrator.py",
+   "sha256": "4a795176cadfc67ac6d84383c1d8603e82f61beff6150aecc866c9bc789e89ba"
+  },
+  {
+   "path": "studio/runtime/test_professional_gate.py",
+   "sha256": "62add305f014626d3ecca14313f0ab23b988b387f642781d0f16024bd8ab3ffa"
+  },
+  {
+   "path": "studio/runtime/test_studio_runtime.py",
+   "sha256": "9cc977d007f7ede701d560f6138baafe347c2bf99c5d4acc68838e7ebdb79c26"
+  },
+  {
+   "path": "studio/scripts/studio.py",
+   "sha256": "b193628ee3e2dbcde9abfee693b84df86aa4e5f101e25e4e95212a9e689d7c7a"
+  },
+  {
+   "path": "studio/WORKFLOWS/Production.md",
+   "sha256": "7985d6a03e65d7faa1471f525ad3575042007cbfac41c18af6601dbfa9f058a4"
+  },
+  {
+   "path": "studio/WORKFLOWS/Professional_Execution_Example.md",
+   "sha256": "12f4e6a0b6e4f3e1f7f8536b0f64ce46956708affa3d81ad1c3d0567ecfb41e4"
+  }
+ ]
+}

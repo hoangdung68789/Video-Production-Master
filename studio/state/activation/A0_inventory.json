@@ -1,0 +1,39 @@
+{
+ "ts": "2026-11-27T21:28:55+0700",
+ "phase": "A0",
+ "mode": "read-only",
+ "host": {
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "claude_code": "2.1.330 (Claude Code)",
+  "entrypoint": "claude-desktop",
+  "session_model_from_host_jsonl": "claude-opus-5-5",
+  "session_effort_from_host_jsonl": "high",
+  "git_repo": false
+ },
+ "source": {
+  "path": "studio\\core\\source\\VIDEO_PRODUCTION_MASTER_ELITE_PROFESSIONAL_STUDIO_INTELLIGENCE_SYSTEM.md",
+  "sha256": "b700e9f87f8eb13e511f6f7615acf1fb2bede83fba61dbe803a1a77145f5c18f",
+  "bytes": 507847
+ },
+ "tools": {
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "node": "v24.22.0"
+ },
+ "capabilities_file": {
+  "path": "studio/core/capabilities.json",
+  "sha256": "33757b3e07889e2ffcd180fed9746e269f6bf44382ad6cf219f29d8b88ede0d0"
+ },
+ "permissions": {
+  "project_settings_json": false,
+  "project_settings_local_json": false,
+  "project_hooks": false,
+  "note": "Không có deny rule/hook nào bảo vệ originals, ledger, transcript ở cấp dự án → chưa có HOST_ENFORCEMENT."
+ },
+ "blockers": [
+  "A3: chưa có permission broker/hook thật (cần Dũng duyệt cấu hình .claude/settings.json)",
+  "A5: chưa có job đại diện được Dũng chỉ định (brief + media)",
+  "listen_review BLOCKED: Claude không nghe audio; UNTESTED: remotion, hyperframes, blender, NLE GUI",
+  "Pinterest-First (X01): chưa probe truy cập web Pinterest"
+ ]
+}

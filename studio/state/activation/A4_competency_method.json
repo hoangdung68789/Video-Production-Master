@@ -1,0 +1,102 @@
+{
+ "phase": "A4",
+ "backend_versions": {
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "librosa": "1.0.0",
+  "soundfile": "0.14.0",
+  "PIL": "13.0.0",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "python": "3.12.10"
+ },
+ "smoke_report_sha256": "385a28ed3a811f818b704dcdbb596fe7560e95998c1bcf5151c317891164fc84",
+ "rule": "Chứng nhận P/C theo tuple role+model/effort+backend+method hash cần worker lane PRODUCTION + Haiku review tách invocation. Smoke do lane DIRECTOR chạy → chỉ là technical evidence, CHƯA là ROLE_COMPETENCY_VERIFIED.",
+ "groups": [
+  {
+   "roles": "R03/R04/R05",
+   "scope": "probe/decode, usable interval, source bounds",
+   "tests": {
+    "probe_video": "pass",
+    "full_decode": "pass",
+    "trim_rational": "pass",
+    "source_unchanged": "pass",
+    "output_in_workspace": "pass",
+    "audio_sync": "pass"
+   },
+   "technical_evidence": "pass",
+   "competency": "UNVERIFIED"
+  },
+  {
+   "roles": "R13/R14",
+   "scope": "chữ Việt có dấu, nền sáng/tối, safe zone 9:16",
+   "tests": {
+    "nfd_to_nfc": "pass",
+    "font_fallback": "pass",
+    "nfc_nfd_same_pixels": "pass",
+    "text_visible_dark": "pass",
+    "text_visible_light": "pass",
+    "safe_zone_9x16": "pass",
+    "no_line_overlap": "pass",
+    "bottom_safe": "pass"
+   },
+   "technical_evidence": "pass",
+   "competency": "UNVERIFIED"
+  },
+  {
+   "roles": "R08",
+   "scope": "endpoint curve (chưa có velocity/acceleration graph, retime)",
+   "tests": {
+    "curve_endpoints_finite": "pass",
+    "alpha_start_dark": "pass",
+    "alpha_start_light": "pass"
+   },
+   "technical_evidence": "pass",
+   "competency": "UNVERIFIED"
+  },
+  {
+   "roles": "R16/R17/R18",
+   "scope": "beatmap/onset (chưa có cue hợp quyền, phrase edit, nghe)",
+   "tests": {
+    "beat_tempo_120": "pass",
+    "onset_known_120": "pass",
+    "onset_variable_tempo": "pass",
+    "listen_review": "N/A"
+   },
+   "technical_evidence": "partial",
+   "competency": "UNVERIFIED"
+  },
+  {
+   "roles": "R19/R20/R21/R22",
+   "scope": "loudness, true peak, sync, automation (nghe = BLOCKED)",
+   "tests": {
+    "loudness_meter_calibration": "pass",
+    "loudness_post_encode": "pass",
+    "av_sync_post_encode_60s": "pass",
+    "gain_automation_endpoints": "pass",
+    "mute": "pass",
+    "crossfade_no_click": "pass",
+    "rights_denied_blocks_master": "pass",
+    "audio_source_unchanged": "pass"
+   },
+   "technical_evidence": "pass",
+   "competency": "UNVERIFIED"
+  },
+  {
+   "roles": "R26/R27/R28",
+   "scope": "sai model, approval giả, permit stale/reuse, nested agent",
+   "tests": {
+    "runtime_gate_unittest": "pass"
+   },
+   "technical_evidence": "pass",
+   "competency": "UNVERIFIED"
+  }
+ ],
+ "not_covered": {
+  "roles": "R01 R02 R06 R07 R09 R10 R11 R12 R15 R23 R24 R25",
+  "reason": "cần treatment/rough cut/effect/color trên nguồn thật + reviewer xem playback; chưa có job đại diện"
+ },
+ "method_registry": {
+  "status": "DRAFT",
+  "note": "Method card cần đủ 22 trường METHOD_FIELDS (gồm artistic_acceptance, known_failure_modes, test_evidence) mới qua validate_method; chưa lập card nào để tránh tự bịa trường — lập khi có job ở G04/G06."
+ }
+}

@@ -1,0 +1,204 @@
+{
+  "ts": "2026-11-27T21:55:15+0700",
+  "tool": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "font": "C:\\WINDOWS\\Fonts\\segoeui.ttf",
+  "font_sha256": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e",
+  "preview": "tests\\out\\smoke_preview.mp4",
+  "preview_sha256": "28c6193e1b82c956dbac28e38b02da2b2c28e1aba123339a641e42f5af486964",
+  "frame_md5_2s": "1004db142e14b7fe3b986f8751736034",
+  "results": [
+    {
+      "test": "curve_endpoints_finite",
+      "status": "pass",
+      "expected": "f(0)=0, f(1)=1, hữu hạn",
+      "actual": "f(0)=0.0, f(1)=1.0"
+    },
+    {
+      "test": "nfd_to_nfc",
+      "status": "pass",
+      "expected": "NFD→NFC khớp",
+      "actual": "khớp"
+    },
+    {
+      "test": "font_fallback",
+      "status": "pass",
+      "expected": "bỏ font thiếu, chọn font phủ đủ glyph",
+      "actual": "segoeui.ttf; ['C:\\\\Users\\\\Admin\\\\HDRE AI\\\\AI Video Stuido\\\\studio\\\\tests\\\\fixtures\\\\thử nghiệm có dấu\\\\khong-co-font.ttf: không có']"
+    },
+    {
+      "test": "nfc_nfd_same_pixels",
+      "status": "pass",
+      "expected": "khung 2s giống hệt",
+      "actual": "giống"
+    },
+    {
+      "test": "text_visible_dark",
+      "status": "pass",
+      "expected": "2s có chữ",
+      "actual": "có chữ"
+    },
+    {
+      "test": "alpha_start_dark",
+      "status": "pass",
+      "expected": "0.2s chưa hiện chữ (alpha=0)",
+      "actual": "đúng"
+    },
+    {
+      "test": "text_visible_light",
+      "status": "pass",
+      "expected": "2s có chữ",
+      "actual": "có chữ"
+    },
+    {
+      "test": "alpha_start_light",
+      "status": "pass",
+      "expected": "0.2s chưa hiện chữ (alpha=0)",
+      "actual": "đúng"
+    },
+    {
+      "test": "safe_zone_9x16",
+      "status": "pass",
+      "expected": "mọi dòng ≤ 972px, không mất chữ",
+      "actual": "2 dòng, rộng nhất 882px"
+    },
+    {
+      "test": "no_line_overlap",
+      "status": "pass",
+      "expected": "khe giữa dòng > 0px (tính viền 5px)",
+      "actual": "khe [16]px"
+    },
+    {
+      "test": "bottom_safe",
+      "status": "pass",
+      "expected": "đáy chữ ≤ 1728px",
+      "actual": "1440px"
+    },
+    {
+      "test": "probe_video",
+      "status": "pass",
+      "expected": "1080x1920 30/1",
+      "actual": "1080x1920 30/1"
+    },
+    {
+      "test": "audio_sync",
+      "status": "pass",
+      "expected": "có audio, lệch ≤ 1 frame",
+      "actual": "video 3.000s, audio 3.000s"
+    },
+    {
+      "test": "trim_rational",
+      "status": "pass",
+      "expected": "30 frame",
+      "actual": "30 frame"
+    },
+    {
+      "test": "full_decode",
+      "status": "pass",
+      "expected": "decode sạch",
+      "actual": "sạch"
+    },
+    {
+      "test": "source_unchanged",
+      "status": "pass",
+      "expected": "4e2693c57d9b",
+      "actual": "4e2693c57d9b"
+    },
+    {
+      "test": "output_in_workspace",
+      "status": "pass",
+      "expected": "mọi output trong studio/",
+      "actual": "đúng"
+    },
+    {
+      "test": "reproducible",
+      "status": "pass",
+      "expected": "1004db142e14b7fe3b986f8751736034",
+      "actual": "1004db142e14b7fe3b986f8751736034"
+    },
+    {
+      "test": "beat_tempo_120",
+      "status": "pass",
+      "expected": "120 BPM ±2% (half/double được ghi nhận)",
+      "actual": "119.7 BPM",
+      "tolerance_reason": "±2% ≈ sai số lưới tempo của librosa ở hop 512"
+    },
+    {
+      "test": "onset_known_120",
+      "status": "pass",
+      "expected": "precision/recall ≥ 0.95 @±25ms",
+      "actual": "P=1.00 R=1.00",
+      "tolerance_reason": "±25ms ≈ 4 hop 256 @48k, dưới ngưỡng cảm nhận lệch nhịp"
+    },
+    {
+      "test": "onset_variable_tempo",
+      "status": "pass",
+      "expected": "P/R ≥ 0.95 @±25ms, 100→140 BPM",
+      "actual": "P=1.00 R=1.00 (17 nhịp)"
+    },
+    {
+      "test": "av_sync_post_encode_60s",
+      "status": "pass",
+      "expected": "impulse lệch ≤ 1ms ở 1.5s/30s/59s",
+      "actual": "lệch [0.0, 0.0, 0.0] ms",
+      "tolerance_reason": "1ms ≪ 1 frame (33ms); lớn hơn = lỗi priming/padding AAC"
+    },
+    {
+      "test": "gain_automation_endpoints",
+      "status": "pass",
+      "expected": "đầu/cuối ≈0, giữa = full (RMS 0.354), không NaN/Inf",
+      "actual": "đầu 0.0020, giữa 0.354, cuối 0.0020"
+    },
+    {
+      "test": "mute",
+      "status": "pass",
+      "expected": "toàn 0",
+      "actual": "max 0.0"
+    },
+    {
+      "test": "crossfade_no_click",
+      "status": "pass",
+      "expected": "bước mẫu ≤ 0.0648, dài 5.5s",
+      "actual": "bước 0.0432, dài 5.500s",
+      "tolerance_reason": "×1.5 biên độ dốc tối đa của sine 660Hz; click tạo bước lớn hơn nhiều"
+    },
+    {
+      "test": "loudness_meter_calibration",
+      "status": "pass",
+      "expected": "-23.0 ±0.1 LUFS",
+      "actual": "-23.0 LUFS",
+      "tolerance_reason": "dung sai EBU Tech 3341"
+    },
+    {
+      "test": "loudness_post_encode",
+      "status": "pass",
+      "expected": "-14 ±1 LUFS, true peak ≤ -1 dBTP sau AAC",
+      "actual": "-14.1 LUFS, TP -1.5 dBTP",
+      "tolerance_reason": "target TP -1.5 chừa 0.5dB cho overshoot AAC; ±1 LU là dung sai giao hàng phổ biến của nền tảng"
+    },
+    {
+      "test": "rights_denied_blocks_master",
+      "status": "pass",
+      "expected": "PermissionError (BLOCKED)",
+      "actual": "BLOCKED"
+    },
+    {
+      "test": "audio_source_unchanged",
+      "status": "pass",
+      "expected": "3e757f92d53a",
+      "actual": "3e757f92d53a"
+    },
+    {
+      "test": "listen_review",
+      "status": "N/A",
+      "expected": "nghe thật",
+      "actual": "Claude không nghe được audio — chỉ đo số liệu; cảm nhận nghe do Dũng duyệt ở G5"
+    },
+    {
+      "test": "runtime_gate_unittest",
+      "status": "pass",
+      "expected": "88 test OK (5 suite seed + bridge A3)",
+      "actual": "OK"
+    }
+  ],
+  "scope_note": "Smoke synthetic: chỉ chứng minh pipeline FFmpeg/drawtext tĩnh + alpha. Không chứng minh per-cluster animation, shader, 3D, caption timing."
+}
