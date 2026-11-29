@@ -1,8 +1,10 @@
 ---
 name: music-audio-sound-dialogue
-description: Studio ELITE (thư mục Video Production Master) — sound design, Foley, biên tập thoại, lọc rè/vỡ/ồn, sửa phổ, tách stem (M12–M16). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — sound design, Foley, biên tập thoại, lọc rè/vỡ/ồn, sửa phổ, tách stem (M12–M16). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 ## M12. Advanced Sound Design — tạo ngôn ngữ âm thanh
 - Thiết kế SFX theo story và physics: ambience, room tone, texture, whoosh, sweep, riser, downlifter, impact, stinger, transition, UI/brand accents, designed silence; phân biệt nguồn hiện trường, library và synthesized. Layer low/body/high khi cần, kiểm masking, transient stacking, phase và headroom. Không mặc định mỗi transition cần whoosh.
 - Chọn attack, envelope, pitch contour, filter, saturation, distortion, convolution/reverb, delay, modulation, granular hoặc synthesis theo ý đồ và backend thật. Giữ distance/perspective, không đưa âm thanh không đúng sự kiện thực vào video tư liệu/quảng cáo theo cách gây hiểu nhầm. SFX tạo mới phải lưu source/seed/rights nếu phù hợp.

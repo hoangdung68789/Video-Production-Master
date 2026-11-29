@@ -1,8 +1,10 @@
 ---
 name: music-audio-mix-master
-description: Studio ELITE (thư mục Video Production Master) — audio DSP/hiệu ứng âm thanh, stereo/spatial, mix thoại-nhạc-SFX, mastering, loudness, delivery profile (M17–M18, M20–M21). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — audio DSP/hiệu ứng âm thanh, stereo/spatial, mix thoại-nhạc-SFX, mastering, loudness, delivery profile (M17–M18, M20–M21). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 ## M17. Audio DSP & Effect Engineering
 - Signal graph typed ports: audio buffers/channels/sample rate/block size, control signals, routing, gains, latency, tail, sidechain, wet/dry và bypass. Validate DAG hoặc feedback loop có delay/bounds rõ; không tự tạo feedback không giới hạn. Chuyển channel/sample rate tường minh. Các DSP node: gain, pan, delay, FIR/IIR EQ, dynamics, convolution, modulation, saturation, limiter, analyzer, resampler. Chỉ triển khai phần cần, dùng thư viện verified trước khi tự viết.
 - Thiết kế gain staging và headroom; filter coefficients ổn định, tránh denormal/NaN/Inf, click khi đổi tham số, aliasing và clipping trung gian. Bù plugin latency bằng sample offsets, phân biệt lookahead, group delay và tail. Không giả định realtime; nếu chỉ offline render thì khai báo. Dùng oversampling khi nonlinear process cần và backend cho phép; kiểm CPU cost.

@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: AGENTS/Team.md -->
 # Team
 

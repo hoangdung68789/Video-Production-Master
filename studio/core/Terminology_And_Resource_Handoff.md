@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: CORE/Terminology_And_Resource_Handoff.md -->
 # L05. Terminology registry — chuẩn hóa từ chuyên ngành, không tự bịa
 Mỗi role tự tạo glossary project-local từ seed R01–R28 và T/E/M/C cần dùng. Record: `term_id, canonical_en, vietnamese_explanation, role_ids, definition, context, source_url_or_doc, source_version, checked_date, status, aliases, confusing_terms, example, limitations`. Status `VERIFIED` khi đối chiếu tài liệu đáng tin đã truy cập; `UNVERIFIED` khi chỉ là gợi ý; `INTERNAL_LABEL` cho tên module/method tự đặt, không gọi là thuật ngữ chuẩn ngành. Không dựng từ nghe có vẻ chuyên nghiệp, không dùng từ sai ngữ cảnh, không tự bịa thông số hoặc tên tính năng UI. Khi thuật ngữ có nhiều nghĩa, nói rõ ngữ cảnh phần mềm/ngành. Khi không chắc, tra nguồn trước hoặc diễn đạt hiện tượng bằng tiếng Việt và ghi chưa xác định tên kỹ thuật. Không tự áp định nghĩa từ TikTok/Pinterest cho API, thuật toán hoặc đo lường. Không dùng bản dịch máy khó hiểu; lần đầu: tên tiếng Anh chuẩn + diễn giải Việt ngắn, sau dùng nhất quán.

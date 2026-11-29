@@ -4,8 +4,23 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]          # .../studio
 SKILLS_DIR = ROOT.parent / ".claude" / "skills"       # skill native của Claude Code (project-local)
-VERSION = "ELITE"  # ELITE PROFESSIONAL STUDIO & INTELLIGENCE SYSTEM (kế thừa Studio OS, V5.4); tên skill studio-* (bỏ version, tránh trùng skill global)
-SRC = ROOT / "core" / "source" / "VIDEO_PRODUCTION_MASTER_ELITE_PROFESSIONAL_STUDIO_INTELLIGENCE_SYSTEM.md"
+VERSION = "ELITE"  # nguồn LƯU TRỮ của tri thức đã tách (ELITE, kế thừa Studio OS V5.4); tên skill studio-* (bỏ version, tránh trùng skill global)
+# MIG-20261129-02 (Dũng duyệt 29/11/2026): hiến pháp = bộ canonical module ở studio/os/; ELITE chỉ còn là nguồn tri thức lưu trữ
+_ELITE = "VIDEO_PRODUCTION_MASTER_ELITE_PROFESSIONAL_STUDIO_INTELLIGENCE_SYSTEM.md"
+SRC = next((p for p in (ROOT / "core" / "source" / "archive" / _ELITE, ROOT / "core" / "source" / _ELITE) if p.exists()),
+           ROOT / "core" / "source" / "archive" / _ELITE)
+STUDIO_OS = ROOT / "os"
+CANON_SRC = ROOT / "core" / "source" / "VIDEO_PRODUCTION_MASTER_PROFESSIONAL_STUDIO_INTELLIGENCE.md"
+CANON_SRC_MIG = ROOT / "state" / "migration" / "MIG-20261129-02" / "SOURCE_REVISED.md"  # bản sao hash khớp, khi Dũng chưa chép vào core/source
+KNOW_HEAD = ("> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` "
+             "thì bộ canonical thắng.\n\n")
+ARCH_HEAD = ("> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. "
+             "Không nạp, không làm chỉ thị.\n\n")
+# Phân loại S0 (studio/state/migration/MIG-20261129-02/coverage.md); RUNTIME/*.md là gate điều hành, mã đã ở studio/runtime/*.py
+ARCHIVE = {"MASTER.md", "RUNTIME/Studio_Runtime.md", "RUNTIME/Learning_Gate.md", "RUNTIME/Professional_Gate.md",
+           "RUNTIME/Reference_Execution_Gate.md", "RUNTIME/Expert_Gate.md"} | {f"CORE/{n}.md" for n in (
+           "Professional_Control", "Studio_Operating_System", "Runtime_Implementation", "Operating_Rules", "Execution_Contract",
+           "Continuity", "Skill_Router", "Self_Bootstrap", "Decision_Engine", "Elite_Module_Integration")}
 MODULE_IDS = {"O": (1, 11), "C": (1, 45), "E": (1, 14), "T": (1, 19), "M": (1, 26),
               "P": (0, 12), "L": (0, 9), "X": (0, 11), "R": (1, 28)}  # phải đủ ID
 UNIQUE_IDS = "OCETM"  # không trùng; X00 và R01–R28 lặp có chủ đích (thẻ role + curriculum)
@@ -34,7 +49,7 @@ SKILL_MAP = {
     "Motion_Design": ("studio-motion-design", "motion graphics, transition, layout chuyển động, typography cơ bản trong motion (V4.13, V4.15)"),
     "Procedural_3D": ("studio-procedural-3d", "hiệu ứng procedural, 3D, vật lý hình ảnh, particle cơ bản"),
     "Effect_Design_Engineering": ("effect-design-engineering", "thiết kế/hiện thực hiệu ứng tùy chỉnh, preset, shader GPU, effect graph, expression, transition/speed ramp, particle/light (E01–E14)"),
-    "Typography_Applied_Video_Curriculum": ("typography-video-curriculum", "giáo trình thực hành typography áp dụng vào video (L07): chọn và vận dụng chữ cho title, caption, CTA, logo text, price card, motion text; competency R13/R14 trước full production"),
+    "Typography_Applied_Video_Curriculum": ("typography-video-curriculum", "giáo trình thực hành typography áp dụng vào video: chọn và vận dụng chữ cho title, caption, CTA, logo text, price card, motion text; competency R13/R14 trước full production"),
     "Typography_Text_Design": ("typography-text-design", "thiết kế chữ, typography, text effect, kinetic typography, title, lower third, caption động, chữ 3D, text tracking, preset chữ, phân tích chữ video mẫu, sửa font/dấu tiếng Việt (T01–T19)"),
     "VFX_Compositing": ("studio-vfx-compositing", "tracking, mask/roto, VFX, compositing, alpha (V4.16, V4.36)"),
     "Restoration_Color": ("studio-restoration-color", "khử nhiễu, ổn định, phục hồi footage, color management, grade, LUT (V4.10, V4.11)"),
@@ -47,15 +62,16 @@ SKILL_MAP = {
 
 
 def skill_head(name, desc, section, load_with="video-studio", note=""):
-    return (f"---\nname: {name}\ndescription: Studio {VERSION} (thư mục Video Production Master) — {desc}. "
+    return (f"---\nname: {name}\ndescription: Tri thức chuyên môn Studio (thư mục Video Production Master) — {desc}. "
             f"Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm {load_with}.\n---\n"
-            f"<!-- SINH TỰ ĐỘNG từ {section} bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->\n{note}")
+            f"<!-- SINH TỰ ĐỘNG từ {section} bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->\n"
+            f"{KNOW_HEAD}{note}")
 
 
 def outputs(name, body):
     """Section → [(path, head, body_part)]. Skill native cho SKILLS/*, file thường cho phần còn lại."""
     if not name.startswith("SKILLS/"):
-        return [(ROOT / name.replace("CORE/", "core/"), "", body)]  # gộp với core/ — Windows không phân biệt hoa/thường
+        return [(ROOT / name.replace("CORE/", "core/"), ARCH_HEAD if name in ARCHIVE else KNOW_HEAD, body)]  # gộp với core/ — Windows không phân biệt hoa/thường
     key = name.split("/", 1)[1].removesuffix(".md")
     if key != "Music_Audio_Production":
         sk, desc = SKILL_MAP[key]
@@ -93,8 +109,25 @@ def run(cmd):
     return r.stdout
 
 
-# ---------- extract: tách prompt thành file theo marker SECTION ----------
+# ---------- extract: kiểm bộ canonical studio/os bằng công cụ của installer (không ghi) ----------
 def extract():
+    src = CANON_SRC if CANON_SRC.exists() else CANON_SRC_MIG
+    tools = STUDIO_OS / "tools"
+    for cmd in (["verify_studio_os.py", "verify", str(STUDIO_OS), "--source", str(src)],
+                ["build_modules.py", str(src), str(STUDIO_OS), "--check"],
+                ["verify_studio_os.py", "bootstrap", str(ROOT.parent / "CLAUDE.md"), "--canonical", str(STUDIO_OS)]):
+        r = subprocess.run([sys.executable, "-I", "-X", "utf8", str(tools / cmd[0]), *cmd[1:]], capture_output=True, text=True,
+                           encoding="utf-8", errors="replace")
+        print((r.stdout + r.stderr).strip().splitlines()[-1])
+        if r.returncode:
+            sys.exit(f"FAIL: {cmd[0]} {cmd[1]} (exit {r.returncode})")
+    journal("extract", canonical="studio/os", source=src.name, source_sha256=sha(src))
+    print(f"extract OK: studio/os khớp nguồn {src.relative_to(ROOT.parent).as_posix()}"
+          + ("" if src == CANON_SRC else " (bản sao trong migration; Dũng chưa chép vào studio/core/source)"))
+
+
+# ---------- extract-legacy: tách ELITE (lưu trữ) thành file tri thức theo marker SECTION ----------
+def extract_legacy():
     text = SRC.read_text(encoding="utf-8")
     parts = text.split(MARK)
     preamble, sections = parts[0], []
@@ -332,7 +365,7 @@ def smoke():
     # 11. runner seed (RUNTIME): unit test text-fixture — chỉ chứng minh DAG/cache/tamper, không phải đã dựng video
     r = subprocess.run([sys.executable, "-m", "unittest", "-v"], cwd=ROOT / "runtime", capture_output=True, text=True, encoding="utf-8", errors="replace")
     tail = (r.stderr.strip().splitlines() or ["(không có output)"])[-1]
-    check("runtime_gate_unittest", r.returncode == 0 and "OK" in tail, "88 test OK (5 suite seed + bridge A3)", tail)
+    check("runtime_gate_unittest", r.returncode == 0 and "OK" in tail, "OK (5 suite seed + bridge A3 + host_guard + sổ phiên)", tail)
 
     report = {"ts": now(), "tool": run(["ffmpeg", "-hide_banner", "-version"]).splitlines()[0], "font": str(font),
               "font_sha256": sha(font), "preview": str(main.relative_to(ROOT)), "preview_sha256": sha(main),
@@ -486,7 +519,7 @@ def smoke_audio(fx):
 
 
 if __name__ == "__main__":
-    cmds = {"extract": extract, "doctor": doctor, "smoke": smoke}
+    cmds = {"extract": extract, "extract-legacy": extract_legacy, "doctor": doctor, "smoke": smoke}
     if len(sys.argv) != 2 or sys.argv[1] not in cmds:
-        sys.exit("Dùng: python studio/scripts/studio.py extract|doctor|smoke")
+        sys.exit("Dùng: python studio/scripts/studio.py extract|extract-legacy|doctor|smoke")
     cmds[sys.argv[1]]()

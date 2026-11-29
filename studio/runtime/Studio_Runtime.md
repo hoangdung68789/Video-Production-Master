@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: RUNTIME/Studio_Runtime.md -->
 # Reference runtime extension — SQLite ledger, permits, method and competency validation, media probe
 

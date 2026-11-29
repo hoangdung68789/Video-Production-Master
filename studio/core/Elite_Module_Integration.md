@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: CORE/Elite_Module_Integration.md -->
 # 104 MODULE UPGRADES + 11 OPERATING MODULE INTEGRATION
 Không thay nội dung C/E/T/M/O gốc. Đây là overlay chuyên sâu riêng từng ID, bắt buộc route vào task/method/lab nếu module đó active. Mỗi dòng bổ sung focus nâng cao và test/đầu ra chuyên biệt; dùng X02–X10 để triển khai curriculum, decision, proof, negative cases và review. Role trong bảng là chuyên gia hỗ trợ/chủ trì theo task thực tế, không đổi owner/lane/trigger P. Không nhận overlay là toàn bộ khóa học hoặc đã thực hành.

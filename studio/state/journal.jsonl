@@ -49,3 +49,12 @@
 {"ts": "2026-11-28T20:59:15+0700", "event": "extract", "sections": 47, "source_sha256": "b700e9f87f8eb13e511f6f7615acf1fb2bede83fba61dbe803a1a77145f5c18f"}
 {"ts": "2026-11-28T23:03:55+0700", "event": "doctor", "ready": ["ffmpeg", "ffprobe", "filter_drawtext", "filter_subtitles", "filter_ass", "filter_ebur128", "filter_loudnorm", "filter_acrossfade", "filter_afade", "filter_atempo", "filter_rubberband", "enc_libx264", "enc_libx265", "enc_aac", "enc_h264_nvenc", "enc_hevc_nvenc", "py_fontTools", "py_PIL", "py_jsonschema", "py_numpy", "py_scipy", "py_librosa", "py_soundfile", "node", "toolkit_npm", "yt_dlp", "hyperframes_cli"]}
 {"ts": "2026-11-28T23:04:14+0700", "event": "doctor", "ready": ["ffmpeg", "ffprobe", "filter_drawtext", "filter_subtitles", "filter_ass", "filter_ebur128", "filter_loudnorm", "filter_acrossfade", "filter_afade", "filter_atempo", "filter_rubberband", "enc_libx264", "enc_libx265", "enc_aac", "enc_h264_nvenc", "enc_hevc_nvenc", "py_fontTools", "py_PIL", "py_jsonschema", "py_numpy", "py_scipy", "py_librosa", "py_soundfile", "node", "remotion", "toolkit_npm", "yt_dlp", "hyperframes_cli"]}
+{"ts": "2026-11-29T19:28:18+0700", "event": "extract", "sections": 47, "source_sha256": "b700e9f87f8eb13e511f6f7615acf1fb2bede83fba61dbe803a1a77145f5c18f"}
+{"ts": "2026-11-29T19:28:19+0700", "event": "extract", "canonical": "studio/os", "source": "SOURCE_REVISED.md", "source_sha256": "2250b572bc4502367c41be79eef99a24445927ffc0315b5d3c8ee5da8e219337"}
+{"ts": "2026-11-29T19:34:24+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-11-29T19:34:33+0700", "event": "extract", "canonical": "studio/os", "source": "SOURCE_REVISED.md", "source_sha256": "2250b572bc4502367c41be79eef99a24445927ffc0315b5d3c8ee5da8e219337"}
+{"ts": "2026-11-29T19:36:00+0700", "event": "extract", "sections": 47, "source_sha256": "b700e9f87f8eb13e511f6f7615acf1fb2bede83fba61dbe803a1a77145f5c18f"}
+{"ts": "2026-11-29T20:00:44+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-11-29T20:11:34+0700", "event": "smoke", "passed": 29, "failed": 1}
+{"ts": "2026-11-29T20:14:35+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-11-29T20:15:39+0700", "event": "smoke", "passed": 30, "failed": 0}

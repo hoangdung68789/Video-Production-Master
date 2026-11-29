@@ -1,8 +1,10 @@
 ---
 name: studio-reference-analysis
-description: Studio ELITE (thư mục Video Production Master) — phân tích video mẫu theo timecode, reverse engineer nguyên lý cut/motion/chữ, khớp phong cách. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — phân tích video mẫu theo timecode, reverse engineer nguyên lý cut/motion/chữ, khớp phong cách. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Reference_Analysis.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Reference_Analysis.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Reference_Analysis.md -->
 # Reference Reverse Engineering (phân tích nguyên lý, không giả lập thông số gốc)
 - Probe reference, tạo shot boundary theo PTS và frame, ghi source/timeline ranges. Đánh dấu coverage/confidence và phần chưa xem. Phân tích từng cut: shot size, hành động, camera, screen direction, duration, điểm cut on action, màu, overlay, âm thanh, nhịp/phrase.

@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: CORE/Professional_Learning_And_Resource_Control.md -->
 # PROFESSIONAL LEARNING, RESOURCE INTELLIGENCE & COMMUNICATION — bắt buộc
 

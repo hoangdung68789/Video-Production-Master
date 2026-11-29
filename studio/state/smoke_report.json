@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-27T21:55:15+0700",
+  "ts": "2026-11-29T20:15:39+0700",
   "tool": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
   "font": "C:\\WINDOWS\\Fonts\\segoeui.ttf",
   "font_sha256": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e",
@@ -23,7 +23,7 @@
       "test": "font_fallback",
       "status": "pass",
       "expected": "bỏ font thiếu, chọn font phủ đủ glyph",
-      "actual": "segoeui.ttf; ['C:\\\\Users\\\\Admin\\\\HDRE AI\\\\AI Video Stuido\\\\studio\\\\tests\\\\fixtures\\\\thử nghiệm có dấu\\\\khong-co-font.ttf: không có']"
+      "actual": "segoeui.ttf; ['C:\\\\Users\\\\Admin\\\\HDRE AI\\\\Video Production Master\\\\studio\\\\tests\\\\fixtures\\\\thử nghiệm có dấu\\\\khong-co-font.ttf: không có']"
     },
     {
       "test": "nfc_nfd_same_pixels",
@@ -196,7 +196,7 @@
     {
       "test": "runtime_gate_unittest",
       "status": "pass",
-      "expected": "88 test OK (5 suite seed + bridge A3)",
+      "expected": "OK (5 suite seed + bridge A3 + host_guard + sổ phiên)",
       "actual": "OK"
     }
   ],

@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: AGENTS/Coordination.md -->
 # Coordination
 Áp dụng O02–O04 và O07: một coordinator, handoff có hash, patch merge theo base revision, không claim multi-agent nếu không có invocation thật.

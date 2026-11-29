@@ -1,8 +1,10 @@
 ---
 name: studio-audio-speech
-description: Studio ELITE (thư mục Video Production Master) — âm thanh, SFX, mix thoại, loudness, speech-to-text, phụ đề SRT/VTT (V4.17, V4.38). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — âm thanh, SFX, mix thoại, loudness, speech-to-text, phụ đề SRT/VTT (V4.17, V4.38). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Audio_Speech.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Audio_Speech.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Audio_Speech.md -->
 # Audio Speech
 Skill nền cho lời thoại và sound design; nạp Music_Audio_Production M12–M18, M20–M26 theo scope khi cần Foley, restoration, separation, DSP, mixing/mastering chuyên sâu. Không xử lý lặp chain hoặc tạo schema cạnh tranh.

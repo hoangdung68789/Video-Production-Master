@@ -1,9 +1,21 @@
-# Kích hoạt Studio ELITE A0–A6 — readiness (27/11/2026)
+# Readiness Studio
+
+## Cutover MIG-20261129-02 (29/11/2026) — trạng thái hiện hành
+
+- Hiến pháp: bộ canonical `studio/os/` (MANIFEST sha256 `2856d0e6…a637`). Phần A0–A6 dưới đây là **lịch sử thời ELITE**, không còn là chỉ thị.
+- Pha (1) mục 11 (cách ly legacy + bootstrap memory/context): `IMPLEMENTED`, canary tĩnh 9/9, canary sống 2/2, 115 test runtime OK.
+- Chưa được ghi: `HOST_ENFORCEMENT_VERIFIED` (PreCompact auto chưa kiểm), `PRODUCTION_VERIFIED`.
+- Báo cáo §11: `studio/state/migration/MIG-20261129-02/REPORT_11.md`. Hồ sơ: `MIGRATION_RECORD.md` cùng thư mục.
+- Job 122.1C: quyết định rev2 cũ gắn `UNVERIFIED_LEGACY` trong sổ phiên; G05 chưa được duyệt lại theo bộ mới.
+
+---
+
+# Kích hoạt Studio ELITE A0–A6 — readiness (27/11/2026) — LỊCH SỬ
 
 **Kết luận:**
 - **A0–A3 đã xong:** A3 đạt một phần ở mức host enforcement.
 - **A4 mới có bằng chứng kỹ thuật,** chưa có chứng nhận năng lực (competency).
-- **A5 đang chạy — revision 2** trên job `122.1C-mieu-go-xoai-elite` (28/11): Dũng yêu cầu dựng lại chỉ theo kiến thức học từ Pinterest (skill `hoang-dung-bds-video-doc`) → `restart` lên rev2, mọi gate rev1 (kể cả duyệt `DUYỆT G05 755221890b73`) hết hiệu lực. Rev2: G01–G04 pass trong ledger (soát Haiku 2 lượt, effort high: FAIL 8 major → sửa → PASS). G05 chờ Dũng gõ `DUYỆT G05 53204d18cdc4` (mã đổi nếu file kế hoạch đổi). **A6 BLOCKED** (phụ thuộc A5).
+- **A5 đang chạy — revision 2** trên job `122.1C-mieu-go-xoai-elite` (28/11): Dũng yêu cầu dựng lại chỉ theo kiến thức học từ Pinterest (skill `hoang-dung-bds-video-doc`) → `restart` lên rev2, mọi gate rev1 (kể cả duyệt `DUYỆT G05 755221890b73`) hết hiệu lực. Rev2: G01–G04 pass trong ledger (soát Haiku 2 lượt, effort high: FAIL 8 major → sửa → PASS). G05 chờ Dũng gõ `DUYỆT G05 00428d0a8763` (mã đổi nếu file kế hoạch đổi). **A6 BLOCKED** (phụ thuộc A5).
 - **Toàn bộ runtime:** 6 suite, 88/88 test đạt.
 - **Smoke:** 30 pass + 1 N/A, md5 khung 2s `1004db14…` (không đổi so với trước).
 
@@ -14,7 +26,7 @@
 | A2 Test suite + probe + fixture | READY | `A2_A3_unittest_stdout.txt` (88 test OK), `A2_smoke_stdout.txt`, `studio/state/smoke_report.json` |
 | A3 Controller/ledger/approval/permission/model | PARTIAL | `studio/runtime/bridge.py`, `host_guard.py`, `test_bridge.py`, `.claude/settings.json`; các probe thật trên host ở bảng dưới |
 | A4 Profile + competency + method | PARTIAL | `A4_competency_method.json`: có technical evidence cho 6 nhóm role; competency UNVERIFIED; method registry DRAFT |
-| A5 Job đại diện G01–G15 | IN_PROGRESS | job `studio/projects/122.1C-mieu-go-xoai-elite/` (vùng `control/ work/ review/ media/ deliveries/`), ledger `studio/state/ledger/122.1C-mieu-go-xoai-elite.db`, controller `studio/runtime/a5_controller.py`. Rev2 (28/11): pass G01–G04; G05 chờ Dũng (`DUYỆT G05 53204d18cdc4`). Rev1 hết hiệu lực sau restart |
+| A5 Job đại diện G01–G15 | IN_PROGRESS | job `studio/projects/122.1C-mieu-go-xoai-elite/` (vùng `control/ work/ review/ media/ deliveries/`), ledger `studio/state/ledger/122.1C-mieu-go-xoai-elite.db`, controller `studio/runtime/a5_controller.py`. Rev2 (28/11): pass G01–G04; G05 chờ Dũng (`DUYỆT G05 00428d0a8763`). Rev1 hết hiệu lực sau restart |
 | A6 Benchmark | BLOCKED | phụ thuộc A5 |
 
 ## Cờ readiness (theo Runtime_Implementation G, không cộng thành %)

@@ -7,6 +7,8 @@ description: Cách dựng và bố trí video bất động sản dọc 9:16 (Re
 
 Skill này chỉ hướng dẫn dựng và bố trí, không gắn với một công cụ cụ thể. Mỗi job còn luật riêng: kịch bản đã duyệt, từ cấm, màu cấm. Tài nguyên Dũng đưa vào job coi như đã có quyền — không hỏi lại. Luật job luôn đứng trên skill này.
 
+**Hồ sơ kiến thức:** `HO_SO_KIEN_THUC.md` liệt kê mọi bài học (mã K), vai thực thi và mã kiểm máy. Đọc phần của vai mình trước khi làm. Áp dụng cả cho sub-agent.
+
 **Căn cứ:** 8 video mẫu, chi tiết và giới hạn đo ở `references/nguon-pinterest-2026-11-28.md`.
 - Mọi con số ở đây là quan sát trên mẫu đó, không phải chuẩn ngành.
 - Câu nào ghi "(Vn)" là quan sát trên video thứ n trong bảng nguồn.
@@ -109,9 +111,89 @@ Dũng chê kiểu cũ (1 font sans đậm cho mọi chữ, viền đen) là "th�
 - Nhạc chỉ nhường lời (ducking).
 - Claude không nghe được âm thanh: mức là đề xuất, Dũng nghe duyệt.
 
+## 3c. Lời, phụ đề, độ đọc (Dũng chốt 28/11, lần 4)
+- **Cắt lời:** bỏ khoảng lặng, chỗ vấp, chỗ lặp (lặp ≥3 lần trong một cảnh là lỗi), từ nối thừa ở đầu video ("Và…"), tiếng ngân cuối câu. Mép cắt đặt ở đáy năng lượng (RMS 10 ms ≤ −30 dB); mép buộc nằm giữa tiếng thì fade 40–60 ms và báo Dũng nghe.
+- **Chữ không hiện sớm hơn lời:** mỗi chữ/nhãn con vào đúng khởi âm từ được đo (ASR start + 0,12 s hoặc khởi âm đo).
+- **Phụ đề cũng là typography:** mỗi dòng có tối đa 1 cụm nhấn, kiểu theo vai (hộp màu nảy / viết tay / serif đậm / nút hành động); cụm nhấn đổi kiểu đúng lúc nói; SFX chỉ ở ý chưa có chữ lớn (tin vui → lấp lánh, hành động → pop). Nền mềm tối mờ sau dòng.
+- **Nhãn nhỏ trên nền sáng:** không dùng nét Light/độ mờ; dùng Medium màu đặc trên viên kính tối mờ, cộng lớp tối thích ứng theo độ sáng đo mỗi khung.
+- **Câu chữ trên màn hình mà không có trong lời** (vd. "Chưa hết đâu…"): chỉ là chữ gõ, không SFX hồi hộp.
+- Soát cuối: so toàn bộ lời gốc với bản dựng xem có thiếu ý.
+
+## 3d. Phụ đề, màu, motion, icon phối hợp thành một ý (Pinterest đợt 2, 28/11)
+
+Nguồn: `references/nguon-pinterest-caption-mau-motion-2026-11-28.md`. Mã bài học K ở `HO_SO_KIEN_THUC.md`.
+
+**Phụ đề là lớp thiết kế, không chỉ là hộp màu (K13; C1, C2)**
+- Mỗi màn có 1 từ to mang cảm xúc, kèm 1–3 từ nối nhỏ đặt trên hoặc dưới. Đổi màn theo lời, mỗi 0,5–1,5 s. Không làm mọi từ to bằng nhau.
+- Mỗi màn chữ đổi bố cục một chút: từ nhỏ khi ở trên, khi ở dưới, khi chen giữa. Không lặp một khuôn.
+- Từ to hiện bằng blur-in kèm phóng nhẹ. Từ nối hiện nhanh, không có hiệu ứng riêng.
+
+**Màu: một sợi màu lấy từ cảnh, chạy qua mọi vai (K16, K17; C3, C4, C6)**
+1. Đo màu của nguồn sáng hoặc vật liệu nổi bật trong cảnh (đèn sợi đốt, gạch, gỗ, nắng chiều), ghi ra số.
+2. Lấy chính màu đó, nâng sáng cho dễ đọc, rồi dùng cho các lớp sau:
+   - từ khoá
+   - icon
+   - nút hoặc công tắc
+   - chữ làm màn chuyển
+3. Khi cảnh đổi cảm xúc thì đổi sang sợi màu của cảnh mới.
+4. Bảng màu BĐS cao cấp: mảng lớn trầm hoặc trung tính (đen, navy, xanh rừng, be, ngà). Kim loại ấm (champagne, vàng đồng) chỉ ở diện nhỏ. Không để nhiều màu bão hoà cùng lúc.
+
+**Icon động (K19, K22; C2, C4, C5)**
+- Icon minh hoạ đúng từ đang nói: "gọi" là ống nghe, "vị trí" là ghim bản đồ, "pháp lý" là con dấu.
+- Icon dùng nét mảnh, cùng màu và độ dày nét với hệ chữ. Đặt quanh người, không che mặt.
+- Icon chuyển động nhỏ lặp lại (lắc, nhún) trong suốt lúc lời còn nói, khoảng 2 s, rồi tắt cùng câu.
+- Danh sách lợi ích có thể làm thành giao diện: công tắc có icon trong núm, con trỏ bấm từng cái, mỗi lợi ích 1 nhịp. Màu khi bật lấy từ công trình.
+- Bản đồ dùng 3 kiểu:
+  - ghim cắm xuống
+  - đường chấm từ A đến B
+  - nhãn nhỏ màu nhấn trên nền bản đồ trầm
+
+**Motion phải có câu chuyện, không làm hiệu ứng cho có (K20; C3)**
+- Chuyển trạng thái hình phải kể ý của lời. Ví dụ B-roll đen trắng → nét phác thảo → màu thật, nghĩa là "từ bản vẽ thành nhà thật".
+- Có thể dùng chữ thương hiệu hoặc từ khoá lặp chồng nhiều dòng làm màn chuyển, thay cho preset. Tối đa 1 lần mỗi video (mục 4).
+
+**Đọc được trên nền sáng, không dùng viền đen (K11; C7)**
+1. Đặt chữ vào mảng tối có sẵn trong khung: tường tối, tán cây, kính.
+2. Phần chữ nằm trên nền sáng thì dùng nét đậm và to. Chữ mảnh (nhãn, script) chỉ đặt trên vùng tối.
+3. Không có mảng tối thì dùng tấm nền đặc hoặc dải màu trầm, lấy màu từ bảng màu của cảnh.
+4. Chỉ dùng glow cùng màu chữ khi nền tối.
+
+**Phối hợp vai ở một khoảnh khắc nhấn (K21).** Phần SFX là suy luận, chưa nghe mẫu.
+
+| Vai | Làm gì cùng lúc |
+|---|---|
+| Lời | Nói từ khoá |
+| Chữ | Từ to, hiện bằng blur-in |
+| Màu | Sợi màu của cảnh |
+| Icon | Minh hoạ từ, lắc nhẹ |
+| SFX | 1 tiếng gắn với icon hoặc chữ (mục 3b) |
+| Cắt | Cắt sang B-roll đúng ý ngay sau đó |
+
+Ít nhất 2 vai trong số chữ to, icon và SFX. Khoảnh khắc thường chỉ có phụ đề sạch.
+
+## 3e. Quay phim, chương phòng, xuất (đợt 3, 29/11; nguồn `references/nguon-dot3-quay-chuyen-canh-xuat-2026-11-29.md`)
+
+- **K30, chọn footage nội thất:** ưu tiên đoạn có tường và khung cửa thẳng đứng, máy ngang ngực, đi chậm. Đoạn nghiêng thì xoay hoặc cắt sửa; không sửa được thì bỏ.
+- **K31, danh sách cảnh:**
+  - Người dẫn đi về phía máy.
+  - Có ít nhất 1 cảnh cho thấy vị trí: drone nhìn xuống, hoặc icon bản đồ theo K19 nếu không có drone.
+  - Kết bằng người dẫn và lời mời liên hệ.
+- **K33, tour nhiều phòng:**
+  - Mỗi phòng một chương 2–4 s.
+  - Nhãn phòng dùng cùng font, cùng vị trí, theo K11 về độ đọc.
+  - Tông màu đồng bộ toàn bài.
+  - Kết bằng thẻ thương hiệu.
+- **K34, xuất master:**
+  - Định dạng MP4, H.264 High, yuv420p, BT.709, 1080p khoảng 8 Mbps ở 24–30 fps.
+  - Âm thanh AAC 48 kHz stereo 384 kbps.
+  - Ghi số đo ffprobe vào `vai_tro.json` → `xuat`. Máy kiểm bằng mã XUAT1.
+- **K35, độ to:** lời hoặc hỗn hợp khoảng −18 LUFS, nhạc thuần −16 LUFS. Đo bằng ebur128. Ngưỡng true peak và chuẩn riêng của Reels hoặc TikTok chưa có nguồn chính thức: không tự đặt luật.
+- Tài nguyên từng vai: `references/tai-nguyen-28-vai.md`.
+
 ## 4. Chuyển cảnh
 
 - **Cắt thẳng là chính.** Ở mỗi video chỉ thấy tối đa 1 hiệu ứng chuyển cảnh: whip-blur (V7), blur toàn khung (V4), push-in liên tục (V3).
+- Nếu chọn whip: lia qua mép tường hoặc khung cửa để nối 2 phòng (K32).
 - Không dùng chớp trắng hoặc rung lắc làm chuyển cảnh mặc định.
 - Điểm cắt đặt theo phách nhạc đã đo nếu có nhạc; nếu không, đặt theo ngắt câu.
 
@@ -126,7 +208,7 @@ Dũng chê kiểu cũ (1 font sans đậm cho mọi chữ, viền đen) là "th�
 
 ## 6. Phân vai khi dựng (theo thứ tự bàn giao)
 
-Mã R trong ngoặc là mã vai trò trong Studio ELITE. Công cụ khác (Codex, Antigravity) dùng tên vai, không cần mã.
+Mã R trong ngoặc là mã vai trò R01–R29 của Studio (registry `studio/AGENTS/Professional_Roles.md`). Công cụ khác (Codex, Antigravity) dùng tên vai, không cần mã.
 - Một người hay một AI có thể giữ nhiều vai, nhưng phải làm theo đúng thứ tự dưới đây và bàn giao bằng file.
 - Người soát (bước 16) phải tách riêng khỏi người làm.
 
@@ -139,8 +221,8 @@ Mã R trong ngoặc là mã vai trò trong Studio ELITE. Công cụ khác (Codex
 | 5 | Dựng chính (R07) | Kịch bản, bảng clip | Dựng thô theo khối: người dẫn 4–8 s; B-roll 1–2,5 s mỗi shot; cắt thẳng là chính; một clip được dùng nhiều đoạn nếu khối cần | Timeline thô |
 | 6 | Nhịp & retime (R08) | Timeline thô, phách nhạc | Đặt điểm cắt theo phách đo hoặc ngắt câu. Thêm push-in trong khối người dẫn dài, speed ramp nếu cần | Bảng điểm cắt + đường cong |
 | 7 | Nội dung chữ (R13) | Kịch bản | Tách chữ hook, từ khoá, số to, phụ đề, CTA. Mỗi lần hiện 1–4 từ. Chữ chỉ hiện ở ý chính, không phủ mọi khung | Danh sách chữ theo mốc |
-| 8 | Typography (R14) | Danh sách chữ | Gán vai font theo mục 3a, đặt chữ đúng dải 14–65% chiều cao; tối đa 2 màu; font đủ dấu tiếng Việt; phụ đề theo mốc giờ thật | Lớp chữ render được |
-| 9 | Motion design (R09) | Số liệu, logo | Làm thẻ số liệu (khung B), thẻ kết/logo 3–5 s, bản đồ vị trí | Lớp MG |
+| 8 | Typography (R14) | Danh sách chữ | Gán vai font theo mục 3a, đặt chữ đúng dải 14–65% chiều cao; màu theo mục 3 và 3d (sợi màu lấy từ cảnh); font đủ dấu tiếng Việt; phụ đề theo mốc giờ thật | Lớp chữ render được |
+| 9 | Motion design (R09) | Số liệu, logo | Làm thẻ số liệu (khung B), thẻ kết/logo 3–5 s, bản đồ vị trí; icon động minh hoạ lời theo mục 3d | Lớp MG |
 | 10 | VFX & ghép lớp (R12) | Footage, lớp chữ | Chữ sau người (tách người), viền lô và nhãn diện tích bám mặt đất (khung D), làm mờ số nhà, biển số, người lạ | Lớp mask + track |
 | 11 | Màu (R15) | Timeline | Đồng đều màu giữa các clip, không đổi màu thật của nhà và đất | Màu đã chỉnh |
 | 12 | Nhạc (R16, R17, R18) | Kịch bản, timeline | Dùng nhạc Dũng đưa (Dũng đã xác nhận quyền, không hỏi lại), đo phách, nối hoặc lặp nhạc tại phách | Nhạc đã dựng |
@@ -160,6 +242,8 @@ Mã R trong ngoặc là mã vai trò trong Studio ELITE. Công cụ khác (Codex
 
 - Dũng tự đăng nhập trong trình duyệt. Không vượt đăng nhập, không nhập mật khẩu thay.
 - Với mỗi video mẫu, tua theo `currentTime` từng bước 1–2,5 s, vẽ ra canvas thành bảng khung, rồi ghi: thời lượng, khung xương, nhịp, vị trí chữ, kết.
+- Muốn xem chuyển động chữ hoặc icon: tua bước 0,3–0,5 s và cắt vùng (`drawImage` có toạ độ nguồn), nhất là khi video nằm trong khung nhỏ.
+- Bài học mới phải đi đủ "vòng học" trong `HO_SO_KIEN_THUC.md`.
 - Ghi đủ link pin. Mẫu chỉ để học nguyên lý (REFERENCE_ONLY): không tải, không chép asset hay preset.
 - Thông số kỹ thuật (vùng an toàn, codec) phải lấy từ tài liệu chính thức của nền tảng, không lấy từ pin.
 

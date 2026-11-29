@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: CORE/Runtime_Implementation.md -->
 # RUNTIME IMPLEMENTATION — lớp thực thi bổ sung bắt buộc
 

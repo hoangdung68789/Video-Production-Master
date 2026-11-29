@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: CORE/Operating_Rules.md -->
 # Operating Rules
 

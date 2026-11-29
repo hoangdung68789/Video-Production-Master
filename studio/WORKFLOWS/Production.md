@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: WORKFLOWS/Production.md -->
 # Production
 Dùng DAG O05/O06 làm template bắt buộc theo scope; O07 invalidation và O09 gate có ưu tiên về thứ tự thực thi. Không thay DAG bằng danh sách role.

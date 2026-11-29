@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: RUNTIME/Learning_Gate.md -->
 # Executable learning and response gate — seed
 Trích xuất đúng hai Python blocks dưới thành `runtime/learning_gate.py` và `runtime/test_learning_gate.py`. Seed learning gốc: chạy cùng ba suite kế thừa (với Elite, chạy thêm test_expert_gate theo X11): `python -m unittest -v test_professional_gate test_orchestrator test_studio_runtime test_learning_gate` trong runtime directory. Đây là validator record tổng hợp; không tự xác thực rights, ngôn ngữ, chất lượng video, source access, review hoặc host identity. Trusted controller phải xác minh semantic evidence, quyền và file/hash trước khi gọi; không cho worker tự set verified flags. Không dùng các record tổng hợp trong test làm chứng cứ đã học hoặc đã dựng.

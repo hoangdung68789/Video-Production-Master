@@ -6,8 +6,123 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/host_guard.py\"",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/host_guard.py\"",
             "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "SendUserFile",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/scripts/hook_luat.py\" chan",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/scripts/hook_luat.py\" agent",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/scripts/hook_luat.py\" nhac",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook user-prompt",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook session-start",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "manual|auto",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook pre-compact",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook post-compact",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook subagent-start",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook subagent-stop",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook stop",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/notebook.py\" hook session-end",
+            "timeout": 15
           }
         ]
       }

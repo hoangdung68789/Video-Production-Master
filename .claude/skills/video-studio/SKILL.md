@@ -1,16 +1,18 @@
 ---
 name: video-studio
-description: Bộ điều phối Studio ELITE (VIDEO PRODUCTION MASTER — ELITE PROFESSIONAL STUDIO & INTELLIGENCE SYSTEM: P00–P12, L00–L09, X00–X11, 28 role R01–R28, O01–O11; giữ nguyên C/E/T/M của Studio OS, V5.4) trong thư mục Video Production Master. Dùng khi Dũng giao việc dựng/sửa/phân tích video, hiệu ứng, chữ, caption, nhạc, âm thanh, QC trong thư mục này, hoặc gõ "kích hoạt studio", "studio OS", "studio elite", "studio V5.4". Chọn profile, nạp đúng skill con, chạy gate G01–G15.
+description: Bộ điều phối việc video của Video Production Master theo bộ canonical studio/os (VIDEO PRODUCTION MASTER — PROFESSIONAL STUDIO INTELLIGENCE & OPERATING SYSTEM). Dùng khi Dũng giao việc dựng/sửa/phân tích video, hiệu ứng, chữ, caption, nhạc, âm thanh, QC trong thư mục này, hoặc gõ "kích hoạt studio", "studio OS". Phân loại yêu cầu theo mục 2, nạp module theo nhiệm vụ, chọn profile, nạp đúng skill con Tri thức, đi theo luồng trạng thái mục 7 và workflow mục 16.
 ---
 
-# Studio ELITE — Router
+# Studio — Router
 
-Nguồn chuẩn: `studio/core/source/VIDEO_PRODUCTION_MASTER_ELITE_PROFESSIONAL_STUDIO_INTELLIGENCE_SYSTEM.md` (bản tách: `studio/core/registry.json`; bản cũ Studio OS/V5.3/V5.4 ở `studio/core/source/archive/`). Tên skill `studio-*` (đổi từ `v54-*` ngày 27/11/2026, bỏ version; tiền tố tránh trùng skill global như `motion-design`).
+Hiến pháp: bộ canonical module ở `studio/os/` (nạp `01_CORE.md` qua `CLAUDE.md`; bản đồ mục → module `studio/os/00_INDEX.md`). Router này là chỉ đường, không thêm luật; nếu khác bộ canonical thì canonical thắng (MIG-20261129-02, Dũng duyệt 29/11/2026). Tên skill `studio-*` giữ như cũ; nội dung các skill này là **Tri thức tham khảo**, không có quyền ra lệnh.
 
-Thứ tự ưu tiên (MASTER): quyền/an toàn/license/originals/approval thật → P00–P12 + Runtime_Implementation + L00–L09 + X00–X11 → O01–O11 → C/E/T/M.
+Thứ tự ưu tiên (mục 4): quy định host → bộ canonical `studio/os/` → yêu cầu và quyết định OWNER đúng phạm vi (Preference trong `studio/state/ledger/studio.db`, xem `notebook.py prefs`) → tri thức/sở thích tham khảo (BƯỚC 0, skill `studio-*`, `music-audio-*`, `typography-*`, `effect-design-engineering`, `studio/AGENTS/`, `studio/WORKFLOWS/`).
+
+**LƯU TRỮ, không nạp, không làm chỉ thị:** `studio/MASTER.md`, `studio/core/*` của ELITE (Professional_Control, Studio_Operating_System, Runtime_Implementation, Operating_Rules, Execution_Contract, Continuity, Skill_Router, Self_Bootstrap, Decision_Engine, Elite_Module_Integration), `studio/RUNTIME/*.md`, nguồn ELITE trong `studio/core/source/`. Mã P/L/X/O của ELITE không còn là luật.
 
 ## BƯỚC 0 — Kiến thức đã học (bắt buộc mỗi lần gọi router; Dũng chốt 28/11/2026)
-1. **Nạp trước mọi việc dựng/sửa/lập kế hoạch video:** skill `hoang-dung-bds-video-doc` (nguồn gốc: `shared-skills/hoang-dung-bds-video-doc/`, học từ 8 video Pinterest 28/11/2026). Đọc đủ `SKILL.md` và `references/`. Khung xương, nhịp, vị trí chữ, chuyển cảnh, phân vai §6 lấy từ skill này. Skill học sau này (đặt trong `shared-skills/`) cũng nạp ở bước này.
+1. **Nạp trước mọi việc dựng/sửa/lập kế hoạch video:** skill `hoang-dung-bds-video-doc` (nguồn gốc: `shared-skills/hoang-dung-bds-video-doc/`, học từ 8 video Pinterest 28/11/2026). Đọc `HO_SO_KIEN_THUC.md` trước (mã bài học K → vai → mã kiểm), rồi đủ `SKILL.md` và `references/`. Khung xương, nhịp, vị trí chữ, chuyển cảnh, phân vai §6 lấy từ skill này. Skill học sau này (đặt trong `shared-skills/`) cũng nạp ở bước này.
 2. **Khi skill con (C/E/T/M) mâu thuẫn với kiến thức đã học về bố cục, nhịp, chữ hoặc chuyển cảnh:** theo kiến thức đã học. Luật quyền/an toàn/duyệt ở trên vẫn đứng đầu.
 3. **Cấm dùng, kể cả để tham khảo hay "giữ cho giống":**
    - Dự án cũ `C:\Users\Admin\HDRE AI\Videos\122.1C-Mieu-Go-Xoai\` (script, render, tham số, kịch bản).
@@ -20,14 +22,12 @@ Thứ tự ưu tiên (MASTER): quyền/an toàn/license/originals/approval thậ
 4. **Được dùng lại:** số đo thô của footage (ffprobe, sha256, thời lượng, ebur128, phách đo lại). Đây là dữ kiện, không phải tư duy dựng. Mọi kết luận sáng tạo phải lập lại từ kiến thức đã học.
 5. **Báo cáo kế hoạch:** ghi rõ mỗi quyết định lấy từ mục nào của `hoang-dung-bds-video-doc` (vd "§2 nhịp B-roll 1–2,5 s"). Quyết định không truy được về skill thì ghi "chưa có căn cứ đã học" và hỏi Dũng, không tự đoán.
 
-## Nạp theo tầng (không đọc cả kho)
-- **Tầng 0 (luôn):** `studio/MASTER.md` + `studio/core/Professional_Control.md` (P00–P12: model, 15 gate, dispatch, regression) + `studio/core/Runtime_Implementation.md` + `studio/core/Studio_Operating_System.md` (O01–O11) + brief hiện tại + `studio/state/` (journal, smoke_report).
-- **Vai trò (khi dispatch):** `studio/AGENTS/Professional_Roles.md` (thẻ R01–R28) — chỉ kích hoạt role job cần; curriculum role ở `studio/AGENTS/Elite_Role_Curricula.md`, bản đồ tài nguyên/thuật ngữ ở `studio/AGENTS/Role_Resource_And_Terminology_Matrix.md`.
-- **Nghiên cứu/học (G04, method mới):** `studio/core/Professional_Learning_And_Resource_Control.md` (L00–L03), `studio/core/Terminology_And_Resource_Handoff.md` (L05–L06), `studio/core/Elite_Expertise_And_Pinterest_First.md` (X00–X11), `studio/core/Elite_Module_Integration.md`.
-- **Báo cáo cho Dũng:** `studio/core/Vietnamese_Evidence_Response_Standard.md` (L08).
-- **Runner (job nhiều bước):** `studio/runtime/orchestrator.py` — `plan.json` (context + tasks có deps/inputs/outputs/run/checks) → `python studio/runtime/orchestrator.py <project-root> status|run <task>`; output dưới `artifacts/`, receipt ở `state/receipts/`. Seed gate controller-side: `studio_runtime.py` (SQLite ledger, permit), `professional_gate.py`, `learning_gate.py`, `expert_gate.py` — hướng dẫn ở `studio/RUNTIME/*.md`. Bridge host: `studio/runtime/bridge.py` (model/effort từ transcript host, lệnh duyệt `DUYỆT <gate> <mã>` do Dũng gõ, map plan P→O, dispatch qua Ledger); hook `host_guard.py` đang bật. Unit test seed ≠ đã dựng video.
-- **Tầng 1 (khi có task):** `studio/core/Skill_Router.md` (bảng profile), `studio/core/Operating_Rules.md`, skill `studio-quality-control`.
-- **Có terminal/render:** `studio/core/Execution_Contract.md`. **Resume:** `studio/core/Continuity.md`. **Quyết định lớn:** `studio/core/Decision_Engine.md`. **Phối hợp role:** `studio/AGENTS/Team.md` + `Coordination.md`. **Pipeline đầy đủ:** `studio/WORKFLOWS/Production.md` + ví dụ `studio/WORKFLOWS/Professional_Execution_Example.md`. **Bootstrap lại:** `studio/core/Self_Bootstrap.md`.
+## Nạp theo nhiệm vụ (mục 0, 7, 17.5; không đọc cả kho)
+- **Luôn:** `01_CORE.md` (đã nạp qua CLAUDE.md) + brief hiện tại + state thật: `notebook.py state`, Preference đã chèn đầu phiên, `studio/state/smoke_report.json`.
+- **Theo loại nhiệm vụ:** bảng mục 3 của `studio/os/00_INDEX.md` (NEW_PRODUCTION: D03 mục 16 + D04 mục 21–22; TARGETED_REVISION: 01_CORE mục 3 + D03 16.3/WF02 + D05 24.10; AUTHORIZED_PROTOTYPE: D03 16.1; KNOWLEDGE/CONTEXT_MAINTENANCE: D01). Chuyên môn: D02 tài nguyên/typography/compositing (14–15), D05 timeline (24), D06 hậu kỳ/delivery (25), D07 lời nói/nhịp cắt (26). Kiểm thử/nghiệm thu: `03_ACCEPTANCE.md`.
+- **Vai trò (khi dispatch, mục 6.1):** chỉ kích hoạt role job cần; thẻ R01–R29 ở `studio/AGENTS/Professional_Roles.md` (R29 Font Designer chỉ khi có nhu cầu font), curriculum `studio/AGENTS/Elite_Role_Curricula.md`, tài nguyên/thuật ngữ `studio/AGENTS/Role_Resource_And_Terminology_Matrix.md`, phối hợp `studio/AGENTS/Team.md` + `Coordination.md` (Tri thức).
+- **Runtime đã có (mục 10: ngoài sổ phiên, các phần còn lại `DESIGN_DEFINED`):** `studio/runtime/orchestrator.py` (`plan.json` → `status|run <task>`, receipt `state/receipts/`); ledger/permit `studio_runtime.py`; bridge `studio/runtime/bridge.py` (model/effort từ transcript host, duyệt `DUYỆT <gate> <mã>` do Dũng gõ); hook `host_guard.py`; sổ phiên và khôi phục `studio/runtime/notebook.py` (mục 17.6–17.7); hồ sơ vai, competency, gap, knowledge graph `studio/runtime/knowledge.py` (mục 5.5–5.6, 13.4; `role Rxx` lấy gói ngữ cảnh khi dispatch, coverage ở `studio/knowledge/pha2/COVERAGE.md`; mọi level đang `UNASSESSED`). Unit test PASS ≠ đã dựng video, ≠ host enforcement.
+- **Pipeline tham khảo:** `studio/WORKFLOWS/Production.md`, `Professional_Execution_Example.md` (Tri thức; workflow ràng buộc là WF01–WF23 trong bộ canonical).
 
 ## Profile → skill (theo Skill_Router; bảng không đổi so với V5.4, router nay là đầu vào profile compiler O06)
 `MAP` = `music-audio-production` (tự mở nhóm con theo việc: `music-audio-design`, `music-audio-edit-sync`, `music-audio-sound-dialogue`, `music-audio-mix-master`).
@@ -40,7 +40,7 @@ Thứ tự ưu tiên (MASTER): quyền/an toàn/license/originals/approval thậ
 | MOTION_GRAPHICS | studio-motion-design, studio-graph-editor, studio-procedural-3d, studio-creative-aesthetic | studio-vfx-compositing, studio-music, effect-design-engineering, typography-text-design, MAP |
 | REFERENCE_MATCH | studio-reference-analysis, studio-video-understanding, studio-video-editing | studio-graph-editor, studio-music, studio-restoration-color, effect-design-engineering, MAP |
 | EFFECT_DESIGN / PRESET / SHADER | effect-design-engineering | studio-graph-editor, studio-motion-design, studio-reference-analysis, studio-procedural-3d, studio-vfx-compositing, studio-music, MAP |
-| TYPOGRAPHY / TEXT / TITLE / CAPTION | typography-text-design, typography-video-curriculum (L07, R13/R14), studio-quality-control | studio-graph-editor, studio-motion-design, effect-design-engineering, studio-audio-speech, studio-music, studio-reference-analysis, studio-procedural-3d, studio-vfx-compositing, MAP |
+| TYPOGRAPHY / TEXT / TITLE / CAPTION | typography-text-design, typography-video-curriculum (R13/R14), studio-quality-control | studio-graph-editor, studio-motion-design, effect-design-engineering, studio-audio-speech, studio-music, studio-reference-analysis, studio-procedural-3d, studio-vfx-compositing, MAP |
 | RESTORE_ONLY | studio-restoration-color, studio-video-understanding | studio-audio-speech, MAP |
 | MUSIC_DESIGN / COMPOSITION / SONIC_BRAND | MAP (→ music-audio-design), studio-music | studio-creative-direction, studio-asset-performance, studio-reference-analysis, studio-graph-editor |
 | MUSIC_EDIT / BEAT_SYNC / SPEED_RAMP | MAP (→ music-audio-edit-sync), studio-music | studio-graph-editor, studio-video-editing, studio-motion-design, typography-text-design, effect-design-engineering |
@@ -53,7 +53,20 @@ Thứ tự ưu tiên (MASTER): quyền/an toàn/license/originals/approval thậ
 Khi cần tìm asset có sẵn trong kho `Tài nguyên edit`, mở `studio/assets/README.md` để lọc theo nhóm và tên, lấy đường dẫn thật và kiểm tra quyền theo mục đích của job.
 
 ## Gate
-Theo P05 (`studio/core/Professional_Control.md`): G01 Discovery → G02 Source Analysis → G03 Diagnosis → G04 Research → **G05 Plan Lock** → **G06 Method Lock** → G07 Proof of Concept → **G08 Prototype Approval** → G09 Production → G10 Integration → G11 Technical Inspection → G12 Creative Inspection → G13 Regression (chặn bản kém baseline) → G14 Refinement → **G15 Final Acceptance**. Bốn lần Dũng duyệt mặc định: plan, method, prototype, final (in đậm). Trước G01 vẫn chạy smoke (`python studio/scripts/studio.py smoke`). Gate không liên quan ghi N/A + lý do. Không tự duyệt thay Dũng, không tự xuất bản.
+Gate G01–G15 và ledger job hiện có được **ánh xạ** vào luồng trạng thái mục 7 và nhánh mẫu thử mục 16.1 (mục 7: "map vào gate/ledger hiện có, không tạo gate trùng"). Đây là ghi chú định tuyến, không phải gate mới:
+
+| Gate cũ | Trạng thái canonical |
+|---|---|
+| G01 Discovery → G04 Research | `DISCOVERY_READ_ONLY` (thiếu thông tin → `WAITING_FOR_CLARIFICATION`) |
+| **G05 Plan Lock** (khung mẫu sau dựng) | `WAITING_FOR_PROTOTYPE_APPROVAL` → `PROTOTYPE_AUTHORIZED` (creative approval mục 16.1) |
+| **G06 Method Lock** | envelope phương pháp của permit mẫu thử / Task Contract |
+| G07 Proof of Concept | `PROTOTYPE_STAGING` → `PROTOTYPE_VERIFYING` |
+| **G08 Prototype Approval** | `WAITING_FOR_APPROVAL` → `AUTHORIZED` (permit production) |
+| G09 Production, G10 Integration | `EXECUTING_STAGING` |
+| G11–G14 Inspection, Regression, Refinement | `VERIFYING` (regression chặn bản kém baseline, mục 6) |
+| **G15 Final Acceptance** | `READY_FOR_OWNER_REVIEW` → `OWNER_ACCEPTED` |
+
+Nhánh `BLOCKED`, `SCOPE_VIOLATION`, `REJECTED`, `CANCELLED`, `STALE`. Bốn lần Dũng duyệt (in đậm) giữ nguyên; permit mẫu thử không thành permit production. Trước việc đầu tiên vẫn chạy smoke (`python studio/scripts/studio.py smoke`). Gate không liên quan ghi N/A + lý do. Không tự duyệt thay Dũng, không tự xuất bản.
 
 **Quyền sử dụng (Dũng chốt 28/11/2026):** footage, nhạc, giọng và tài nguyên Dũng đưa vào job = Dũng đã xác nhận quyền (OWNER_ATTESTED). **Không bao giờ hỏi lại** về bản quyền hay quyền sử dụng; ghi `OWNER_ATTESTED (Dũng chốt 28/11)` vào rights và không chặn master vì lý do này. Chỉ nêu khi Claude tự đề xuất lấy tài nguyên ngoài job (tải mới từ Internet).
 

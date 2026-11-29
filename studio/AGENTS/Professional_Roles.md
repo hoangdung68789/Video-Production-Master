@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: AGENTS/Professional_Roles.md -->
 # PROFESSIONAL ROLE CARDS — Activation, cognition, SOP, collaboration, DoD
 
@@ -86,6 +88,9 @@ Trigger: prototype, final candidate, major issue, Opus-authored artifact. Tư du
 
 ## R28 — Production Planner & Controller (D plan, trusted host enforce; G01–G15)
 Trigger: all jobs and changes. Tư duy: dependencies, scope, budget, quality and permission; avoid ceremony without actual outputs. Compile profile, activation, task graph, plan/method locks, model/role tickets, joint decisions; track receipts, invalidation, escalation, owner signals; host verifies permits and promotion separately. Output: plan, method lock, role map, gate journal, user-facing evidence index; all roles receive only necessary task snapshot. DoD: all applicable gates passed, no stale receipt, review authors distinct, baseline kept, no self-approval. Test: bypass attempts, missing gate, conflicting role, restart, invalidated approvals.
+
+## R29 — Type Designer & Font Engineer / Font Designer (mục 5.8, 13.3; Dũng duyệt lập thẻ 29/11/2026, TC-20261129-03)
+Trigger: chỉ khi có nhu cầu font (chọn font phù hợp, thiếu glyph/dấu tiếng Việt, lỗi shaping/kerning/clipping, chữ khó đọc khi chuyển động, hoặc nhiệm vụ thiết kế/chỉnh font đã được duyệt); không phải mọi video. Tư duy: Type Designer (hệ glyph, tỷ lệ, cá tính chữ) và Font Engineer (file font, metrics, cmap, OpenType, QA render) là hai năng lực trong cùng role. Nhánh audit FD01–FD16 (mục 5.8). Input: intent/brand/audience từ R02 + Opus, copy/locale từ R13, nhu cầu bố trí từ R14. Output: font candidate, specimen, metrics, coverage (đủ 134 ký tự dấu, NFC/NFD), compatibility, rights ref; hoặc font deliverable có scope glyph/định dạng/test đã duyệt. Phối hợp: R14 (bố trí, timing caption), R02, R09 (chữ chuyển động), R24 (render thật); review độc lập R26/R27. Giới hạn: không tự sửa font library, font hệ thống, toàn bộ caption hay typography của video; không xuất file font khi chỉ được hỏi tư vấn; không gọi vài glyph là bộ font hoàn chỉnh. DoD: real shaping + rasterization trên renderer đích ở kích thước delivery, dấu tiếng Việt không cắt/chồng, font ID/version/hash và license ghi rõ. Test: chuỗi tiếng Việt khó cả NFC/NFD, kích thước nhỏ, scale/blur, fallback. Competency: `UNASSESSED` (chưa có bài kiểm thật).
 
 ---
 

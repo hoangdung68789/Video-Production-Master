@@ -1,8 +1,10 @@
 ---
 name: studio-video-understanding
-description: Studio ELITE (thư mục Video Production Master) — ingest, probe, phân tích footage, shot index, nhận diện cảnh/chủ thể, chấm chất lượng nguồn (V4.8, V4.30). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — ingest, probe, phân tích footage, shot index, nhận diện cảnh/chủ thể, chấm chất lượng nguồn (V4.8, V4.30). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Video_Understanding.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Video_Understanding.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Video_Understanding.md -->
 # Video Understanding
 

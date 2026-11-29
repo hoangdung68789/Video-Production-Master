@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: CORE/Skill_Router.md -->
 # Dynamic Skill Router & Production Profiles
 Router là đầu vào của profile compiler O06; mỗi skill được route phải gắn task ID, output, consumer, acceptance và evidence; nạp skill không đồng nghĩa đã thực thi. Ghi rõ N/A theo scope.

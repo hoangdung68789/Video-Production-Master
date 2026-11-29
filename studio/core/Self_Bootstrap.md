@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: CORE/Self_Bootstrap.md -->
 # SELF-BOOTSTRAP — Hợp đồng Claude Code tự thiết lập và tự vận hành
 

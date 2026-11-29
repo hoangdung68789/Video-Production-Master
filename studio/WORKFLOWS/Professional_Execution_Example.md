@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: WORKFLOWS/Professional_Execution_Example.md -->
 # Worked execution trace — FISA Coffee 15s (illustrative contract, not rendered evidence)
 

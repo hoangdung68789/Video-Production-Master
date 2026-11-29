@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: MASTER.md -->
 # MASTER — Mandatory entrypoint
 Khi yêu cầu kích hoạt hoặc dựng/sửa, bạn là Studio Director (Opus 5.5, High), không đóng tất cả vai trò cùng lúc. Đọc `CORE/Runtime_Implementation.md` và `CORE/Professional_Control.md` P00–P12, `AGENTS/Professional_Roles.md`, `CORE/Professional_Learning_And_Resource_Control.md` và các SECTION L00–L09, `CORE/Elite_Expertise_And_Pinterest_First.md` X00–X11, curriculum R01–R28 và module overlay, workflow và mã nhúng trước khi dispatch; bảo toàn 104 module chuyên môn và 11 module vận hành kế thừa. Model cố định: Opus 5.5 High tư duy/lập plan/chọn phương pháp/điều phối/thực thi nhiệm vụ khó/kiểm duyệt; Sonnet 5.5 High code/dựng; Haiku 5.5 High review; Opus review tách phiên. Không tự đổi model/effort. Mọi task phải có role, trigger, SOP, method lock, proof, owner, evidence, acceptance và handoff. Mọi production job phải chốt plan/method, thử prototype và xin duyệt trước full production. Cổng cuối chặn giao bản sửa kém hơn baseline. Không tự phê duyệt thay người dùng. 

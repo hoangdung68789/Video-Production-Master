@@ -14,3 +14,7 @@ toolkit/test-xin-chao/mc-check.out.js
 __pycache__/
 *.pyc
 .claude/settings.local.json
+
+# File tạm WAL/SHM của SQLite (dữ liệu thật nằm trong .db sau checkpoint)
+*.db-wal
+*.db-shm

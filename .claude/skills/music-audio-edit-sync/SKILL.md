@@ -1,8 +1,10 @@
 ---
 name: music-audio-edit-sync
-description: Studio ELITE (thư mục Video Production Master) — Music Editor: beat map, cắt/tái cấu trúc nhạc, time stretch/pitch/warp/remix, dựng theo beat, beat drop, speed ramp theo nhạc, automation curve âm thanh (M07–M11). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — Music Editor: beat map, cắt/tái cấu trúc nhạc, time stretch/pitch/warp/remix, dựng theo beat, beat drop, speed ramp theo nhạc, automation curve âm thanh (M07–M11). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 ## M07. Advanced Audio Analysis & Beat Mapping
 - Probe stream, channel layout, sample rate, bit depth/codec, duration, start PTS, encoder delay/padding nếu có. Đo waveform, peak/RMS, DC, clipping, silence, transient, noise floor, spectral flux, mel/STFT và tempo candidates bằng backend đã verify. Phân biệt sample peak và oversampled true peak; không gọi RMS là LUFS.
 - Beat tracking: onset envelope, autocorrelation/tempogram hoặc model phù hợp, tempo hypotheses, beat/downbeat inference và manual correction. Không suy downbeat chỉ từ onset mạnh; xác minh phrase/meter bằng cue/context. Xử lý half/double BPM, variable tempo, sparse ambient, rubato, syncopation, silence và pickup. Lưu confidence/provenance cho từng anchor, không snap tự động khi không đáng tin.

@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: AGENTS/Elite_Role_Curricula.md -->
 # 28 ELITE ROLE DOSSIERS — curriculum seeds & practical skill development
 

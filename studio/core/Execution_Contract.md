@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: CORE/Execution_Contract.md -->
 # Runtime, debugging, security & integration
 - Task contract: id, dependency IDs, inputs (hash/path), output paths, tool/version, permitted directories, timeout, retry budget, resource budget, acceptance checks, status/evidence. Scheduler chỉ chạy task có dependency verified; thay đổi brief/source làm stale downstream. Chỉ owner ghi artifact; atomic replacement, lock/lease và journal cho nhiều agent. Bắt đầu với single-process nếu phù hợp; chỉ tạo scheduler multi-agent khi runtime hỗ trợ và nhu cầu thực tế chứng minh cần.

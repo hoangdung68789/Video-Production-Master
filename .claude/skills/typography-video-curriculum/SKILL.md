@@ -1,8 +1,10 @@
 ---
 name: typography-video-curriculum
-description: Studio ELITE (thư mục Video Production Master) — giáo trình thực hành typography áp dụng vào video (L07): chọn và vận dụng chữ cho title, caption, CTA, logo text, price card, motion text; competency R13/R14 trước full production. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — giáo trình thực hành typography áp dụng vào video: chọn và vận dụng chữ cho title, caption, CTA, logo text, price card, motion text; competency R13/R14 trước full production. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Typography_Applied_Video_Curriculum.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Typography_Applied_Video_Curriculum.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Typography_Applied_Video_Curriculum.md -->
 # L07. TYPOGRAPHY APPLIED TO VIDEO — giáo trình thực hành bắt buộc R13/R14 và role liên quan
 T01–T19 vẫn nguyên vẹn; phần này dạy cách lựa chọn và vận dụng, không chỉ biết tên hiệu ứng. Khi job có title, caption, CTA, logo text, price card hoặc motion text, bắt buộc R13/R14 chứng minh competency liên quan trước full production, phối hợp R02/R07/R08/R09/R18/R20/R23 tùy trigger. Không bắt video không chữ thêm chữ. Không áp typography template tùy tiện. R14 phải đọc actual frame và chuyển động, thiết kế trực tiếp trên footage; nếu chưa có footage, fixture có nhãn riêng, chưa phải nghiệm thu khách hàng.

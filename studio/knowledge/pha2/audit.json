@@ -1,0 +1,659 @@
+{
+ "roles": [
+  {
+   "role": "R01",
+   "card_chars": 753,
+   "curriculum_chars": 1915,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K21",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K21",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R02",
+   "card_chars": 644,
+   "curriculum_chars": 1853,
+   "matrix_mentions": 4,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36",
+    "K33"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R03",
+   "card_chars": 616,
+   "curriculum_chars": 1921,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R04",
+   "card_chars": 604,
+   "curriculum_chars": 1871,
+   "matrix_mentions": 1,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36",
+    "K30"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R05",
+   "card_chars": 602,
+   "curriculum_chars": 1885,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36",
+    "K30",
+    "K31"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R06",
+   "card_chars": 571,
+   "curriculum_chars": 1870,
+   "matrix_mentions": 4,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K01",
+    "K05",
+    "K06",
+    "K36",
+    "K31"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R07",
+   "card_chars": 733,
+   "curriculum_chars": 1840,
+   "matrix_mentions": 10,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K01",
+    "K02",
+    "K04",
+    "K05",
+    "K06",
+    "K26",
+    "K36",
+    "K30",
+    "K32"
+   ],
+   "k_machine": [
+    "K02",
+    "K04",
+    "K05",
+    "K06",
+    "K26",
+    "K36",
+    "K32"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R08",
+   "card_chars": 818,
+   "curriculum_chars": 1931,
+   "matrix_mentions": 7,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K02",
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K02",
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R09",
+   "card_chars": 640,
+   "curriculum_chars": 1902,
+   "matrix_mentions": 5,
+   "resource_mentions": 2,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K16",
+    "K19",
+    "K20",
+    "K21",
+    "K22",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K16",
+    "K19",
+    "K21",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R10",
+   "card_chars": 542,
+   "curriculum_chars": 1878,
+   "matrix_mentions": 5,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36",
+    "K32"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36",
+    "K32"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R11",
+   "card_chars": 631,
+   "curriculum_chars": 1920,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R12",
+   "card_chars": 574,
+   "curriculum_chars": 1871,
+   "matrix_mentions": 4,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K20",
+    "K27",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K27",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R13",
+   "card_chars": 523,
+   "curriculum_chars": 1924,
+   "matrix_mentions": 5,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K10",
+    "K13",
+    "K36",
+    "K33"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K10",
+    "K13",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R14",
+   "card_chars": 605,
+   "curriculum_chars": 1995,
+   "matrix_mentions": 8,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K03",
+    "K05",
+    "K06",
+    "K07",
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "K13",
+    "K14",
+    "K16",
+    "K21",
+    "K36"
+   ],
+   "k_machine": [
+    "K03",
+    "K05",
+    "K06",
+    "K07",
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "K13",
+    "K14",
+    "K16",
+    "K21",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R15",
+   "card_chars": 665,
+   "curriculum_chars": 1951,
+   "matrix_mentions": 4,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K14",
+    "K15",
+    "K16",
+    "K17",
+    "K18",
+    "K36",
+    "K33"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K14",
+    "K15",
+    "K16",
+    "K18",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R16",
+   "card_chars": 637,
+   "curriculum_chars": 1837,
+   "matrix_mentions": 3,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R17",
+   "card_chars": 616,
+   "curriculum_chars": 1909,
+   "matrix_mentions": 2,
+   "resource_mentions": 0,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R18",
+   "card_chars": 709,
+   "curriculum_chars": 1851,
+   "matrix_mentions": 3,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R19",
+   "card_chars": 632,
+   "curriculum_chars": 1853,
+   "matrix_mentions": 4,
+   "resource_mentions": 2,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K21",
+    "K22",
+    "K23",
+    "K24",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K21",
+    "K23",
+    "K24",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R20",
+   "card_chars": 645,
+   "curriculum_chars": 1883,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K26",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K26",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R21",
+   "card_chars": 699,
+   "curriculum_chars": 1874,
+   "matrix_mentions": 5,
+   "resource_mentions": 2,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K25",
+    "K36",
+    "K35"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K25",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R22",
+   "card_chars": 524,
+   "curriculum_chars": 1817,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36",
+    "K35"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R23",
+   "card_chars": 654,
+   "curriculum_chars": 1888,
+   "matrix_mentions": 9,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K28",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K28",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R24",
+   "card_chars": 609,
+   "curriculum_chars": 1883,
+   "matrix_mentions": 3,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36",
+    "K34"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36",
+    "K34"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R25",
+   "card_chars": 625,
+   "curriculum_chars": 1925,
+   "matrix_mentions": 1,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R26",
+   "card_chars": 654,
+   "curriculum_chars": 1871,
+   "matrix_mentions": 2,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R27",
+   "card_chars": 760,
+   "curriculum_chars": 1934,
+   "matrix_mentions": 6,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R28",
+   "card_chars": 659,
+   "curriculum_chars": 1940,
+   "matrix_mentions": 3,
+   "resource_mentions": 1,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K28",
+    "K29",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K28",
+    "K29",
+    "K36"
+   ],
+   "competency_mentions": 1
+  },
+  {
+   "role": "R29",
+   "card_chars": 1229,
+   "curriculum_chars": 0,
+   "matrix_mentions": 0,
+   "resource_mentions": 0,
+   "k_rules": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "k_machine": [
+    "K05",
+    "K06",
+    "K36"
+   ],
+   "competency_mentions": 0
+  }
+ ],
+ "studio_db_tables": [
+  "sessions",
+  "events",
+  "sqlite_sequence",
+  "checkpoints",
+  "leases",
+  "recovery"
+ ],
+ "AC_ids_in_D01": [
+  "AC01",
+  "AC02",
+  "AC03",
+  "AC04",
+  "AC05",
+  "AC06",
+  "AC07",
+  "AC08",
+  "AC09",
+  "AC10",
+  "AC11",
+  "AC12",
+  "AC13",
+  "AC14",
+  "AC15",
+  "AC16",
+  "AC17",
+  "AC18",
+  "AC19",
+  "AC20",
+  "AC21",
+  "AC22",
+  "AC23",
+  "AC24"
+ ],
+ "competency_file": "studio\\state\\activation\\A4_competency_method.json",
+ "competency_file_head": "{\n \"phase\": \"A4\",\n \"backend_versions\": {\n  \"numpy\": \"2.5.4\",\n  \"scipy\": \"1.18.1\",\n  \"librosa\": \"1.0.0\",\n  \"soundfile\": \"0.14.0\",\n  \"PIL\": \"13.0.0\",\n  \"ffmpeg\": \"ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers\",\n  \"python\": \"3.12.10\"\n },\n \"smoke_report_sha256\": \"385a28ed3a811f818b704dcdbb596fe7560e95998c1bcf5151c317891164fc84\",\n \"rule\": \"Chứng nhận P/C theo tuple role+model/effort+backend+method hash cần worker lane PRODUCTION + Haiku review tách invocation. Smoke do lane DIRECTOR chạy → chỉ là technical evidence, CHƯA là ROLE_COMPETENCY_VERIFIED.\",\n \""
+}

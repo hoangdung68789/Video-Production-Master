@@ -1,6 +1,8 @@
 """Test âm A3 trên host thật: transcript Claude Code thật, SQLite file thật, junction Windows thật, hook stdin thật."""
 import json, os, subprocess, sys, tempfile, unittest
 from pathlib import Path
+# Cổng khôi phục kiểm riêng ở test_host_guard.py; ở đây trỏ sổ phiên ra DB không tồn tại
+os.environ['VPM_NOTEBOOK_DB'] = str(Path(tempfile.gettempdir()) / 'vpm_khong_co_studio.db')
 import bridge, host_guard
 from professional_gate import Rejected, identity, digest
 from studio_runtime import Ledger

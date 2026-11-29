@@ -1,8 +1,10 @@
 ---
 name: music-audio-production
-description: Studio ELITE (thư mục Video Production Master) — âm nhạc & âm thanh chuyên sâu: Music Designer, Music Editor, chọn nhạc, dựng theo beat, beat drop, speed ramp theo nhạc, remix/cắt nhạc, sáng tác/phối khí, sonic logo, sound design, Foley, audio graph, tách stem, lọc rè/vỡ/ồn, mix/master, loudness, audio QC, phân tích nhạc video mẫu (M01–M26; skill này giữ preset/QC/runtime/data contract M23–M26 và chỉ nạp nhóm con cần thiết). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — âm nhạc & âm thanh chuyên sâu: Music Designer, Music Editor, chọn nhạc, dựng theo beat, beat drop, speed ramp theo nhạc, remix/cắt nhạc, sáng tác/phối khí, sonic logo, sound design, Foley, audio graph, tách stem, lọc rè/vỡ/ồn, mix/master, loudness, audio QC, phân tích nhạc video mẫu (M01–M26; skill này giữ preset/QC/runtime/data contract M23–M26 và chỉ nạp nhóm con cần thiết). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- Skill con: music-audio-design, music-audio-edit-sync, music-audio-sound-dialogue, music-audio-mix-master — mở theo phạm vi việc (M26). -->
 <!-- SECTION: SKILLS/Music_Audio_Production.md -->
 # Advanced Music & Audio Production Engineering Engine

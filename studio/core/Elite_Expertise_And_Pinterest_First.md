@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: CORE/Elite_Expertise_And_Pinterest_First.md -->
 # X00–X11 — ELITE PROFESSIONAL EXPERTISE: kiến thức, tư duy, thực hành và kiểm chứng
 

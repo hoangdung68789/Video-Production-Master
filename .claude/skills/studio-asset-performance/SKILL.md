@@ -1,8 +1,10 @@
 ---
 name: studio-asset-performance
-description: Studio ELITE (thư mục Video Production Master) — quản lý media/plugin, proxy, hiệu năng RAM/VRAM, tìm tài nguyên hợp lệ (V4.19, V4.37). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — quản lý media/plugin, proxy, hiệu năng RAM/VRAM, tìm tài nguyên hợp lệ (V4.19, V4.37). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Asset_Performance.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Asset_Performance.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Asset_Performance.md -->
 # Asset Performance
 

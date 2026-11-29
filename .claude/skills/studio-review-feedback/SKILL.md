@@ -1,8 +1,10 @@
 ---
 name: studio-review-feedback
-description: Studio ELITE (thư mục Video Production Master) — nhận feedback theo timecode, sửa bản dựng, version diff, regression, duyệt preview. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — nhận feedback theo timecode, sửa bản dựng, version diff, regression, duyệt preview. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Review_Feedback.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Review_Feedback.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Review_Feedback.md -->
 # Interactive Review, Feedback & Preference Learning
 - Preview có version, hash, timebase, duration. Feedback dạng timecode/range + issue + expected + priority + reference; quy đổi sang frame bằng timebase và kiểm tra đúng version. Không suy đoán “giây 8” thuộc bản nào nếu có nhiều bản và không thể xác định.

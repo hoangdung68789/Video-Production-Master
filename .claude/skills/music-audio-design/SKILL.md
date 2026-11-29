@@ -1,8 +1,10 @@
 ---
 name: music-audio-design
-description: Studio ELITE (thư mục Video Production Master) — Music Designer: chỉ đạo âm nhạc, thiết kế cảm xúc/energy, nhạc lý, chọn nhạc & bản quyền, sáng tác, phối khí, sonic branding/logo âm thanh, phân tích nhạc video mẫu (M01–M06, M19, M22). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — Music Designer: chỉ đạo âm nhạc, thiết kế cảm xúc/energy, nhạc lý, chọn nhạc & bản quyền, sáng tác, phối khí, sonic branding/logo âm thanh, phân tích nhạc video mẫu (M01–M06, M19, M22). Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm music-audio-production.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Music_Audio_Production.md (nhóm M26) bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 ## M01. Music & Audio Direction — chỉ đạo nghệ thuật và phân quyền
 - Từ brief, shot index, brand, dialogue, reference và delivery profile, xác định chức năng của âm nhạc: narrative, atmosphere, momentum, contrast, brand recall hoặc hỗ trợ lời thoại. Xác định diegetic/non-diegetic, perspective, emotional arc, khoảng lặng, texture và sound palette. Không mặc định video cần nhạc hoặc cinematic; tránh nhạc lấn nội dung.
 - Music & Audio Director chịu trách nhiệm treatment, sonic continuity, sound priorities và audio acceptance; Music Designer tạo concept/cue/energy map; Music Editor sở hữu bản nhạc đã cắt và beat map; Composer/Producer tạo nguồn nguyên bản khi đủ công cụ; Music Supervisor quản lý nguồn/quyền; Sound Designer/Foley Artist thiết kế SFX; Dialogue/Restoration Specialist xử lý tiếng; Mixing/Mastering Engineer hoàn thiện; Audio QC độc lập kiểm định. Executive Creative Director quyết định xung đột sáng tạo; Technical Supervisor kiểm capability. Không tự tạo quyền hoặc duyệt thay người dùng.

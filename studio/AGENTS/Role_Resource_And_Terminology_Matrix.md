@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: AGENTS/Role_Resource_And_Terminology_Matrix.md -->
 # L04. Bản đồ nghiên cứu, sử dụng tài nguyên, thuật ngữ và bàn giao của 28 role
 P = Pinterest (nguồn nghiên cứu mặc định đầu tiên cho mọi role, mọi nhóm chuyên môn), Y = YouTube (bổ sung workflow/breakdown), T = TikTok (bổ sung short-form), D = tài liệu chính thức/giáo trình/chuẩn để xác minh. Mọi dòng có P mặc định kể cả khi bảng kế thừa ghi Y/D trước; bộ query P cụ thể từng role nằm trong `AGENTS/Elite_Role_Curricula.md`.  Cột từ khóa là seed để tìm kiếm, không phải danh sách nguồn đã xem; thuật ngữ phải xác minh theo L05. Mọi resource phải có mục đích, consumer và proof. Review roles cũng bắt đầu khám phá ở Pinterest khi cần học; dùng chuẩn kiểm định và proof thật để xác minh, không dùng Pinterest làm tiêu chí thẩm mỹ duy nhất.

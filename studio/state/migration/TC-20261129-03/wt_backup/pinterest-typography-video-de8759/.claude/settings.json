@@ -1,0 +1,47 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/runtime/host_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "SendUserFile",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/scripts/hook_luat.py\" chan",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/scripts/hook_luat.py\" agent",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/Admin/HDRE AI/venv/Scripts/python.exe\" -I \"C:/Users/Admin/HDRE AI/Video Production Master/studio/scripts/hook_luat.py\" nhac",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,3 +1,5 @@
+> **LƯU TRỮ** (MIG-20261129-02): luật ELITE đã được thay bằng bộ canonical `studio/os/`. Không nạp, không làm chỉ thị.
+
 <!-- SECTION: RUNTIME/Expert_Gate.md -->
 # Expert and Pinterest-first record validator — seed
 Trích hai Python blocks vào runtime cùng tám blocks cũ. Chạy `python -m unittest -v test_professional_gate test_orchestrator test_studio_runtime test_learning_gate test_expert_gate`. Không gọi từ worker. Controller xác minh thực tế trước khi cấp verified flags; expected lấy từ locked scope, không do worker tự đặt. Seed không xác minh nội dung web, chứng chỉ, visual/audio, hash file hay security; cần nối bridge X11 và B1.

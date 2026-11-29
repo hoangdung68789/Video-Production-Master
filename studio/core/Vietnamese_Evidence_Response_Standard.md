@@ -1,3 +1,5 @@
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: CORE/Vietnamese_Evidence_Response_Standard.md -->
 # L08. Mọi phản hồi người dùng — tiếng Việt dễ hiểu, có căn cứ cụ thể
 Áp dụng với mọi phản hồi liên quan studio: nghiên cứu, thảo luận, đề xuất, lập plan, method, production, review, báo lỗi, recovery, bàn giao. Không dùng một đống thuật ngữ Anh không giải thích. Tôn trọng thuật ngữ chuyên ngành ở L05; lần đầu giải nghĩa Việt ngắn, dùng ví dụ cụ thể; giải thích kết quả nhìn/nghe như thế nào, vì sao phù hợp và tác động đến video. Không phô trương bằng từ “cinematic/chuyên nghiệp/mượt” nếu chưa chỉ rõ cơ chế. Không xuất chain-of-thought riêng tư; cung cấp decision record ngắn, lựa chọn, lý do, evidence và giới hạn.

@@ -1,0 +1,94 @@
+{
+ "run": "S5-canary-static",
+ "migration": "MIG-20261129-02",
+ "results": [
+  {
+   "test": "C1_claude_md_imports",
+   "status": "pass",
+   "detail": {
+    "imports": [
+     "studio/os/01_CORE.md",
+     "shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md"
+    ],
+    "elite_refs_unlabeled": []
+   }
+  },
+  {
+   "test": "C2_no_claude_local_or_rules",
+   "status": "pass",
+   "detail": {
+    "CLAUDE.local.md": false,
+    "rules": []
+   }
+  },
+  {
+   "test": "C3_skill_descriptions_clean",
+   "status": "pass",
+   "detail": {
+    "skills_checked": 26,
+    "bad": []
+   }
+  },
+  {
+   "test": "C4_generated_skills_labeled",
+   "status": "pass",
+   "detail": {
+    "missing_KNOW_HEAD": []
+   }
+  },
+  {
+   "test": "C5_elite_files_archived_label",
+   "status": "pass",
+   "detail": {
+    "studio/MASTER.md": true,
+    "studio/core/Professional_Control.md": true,
+    "studio/core/Studio_Operating_System.md": true,
+    "studio/core/Runtime_Implementation.md": true,
+    "studio/core/Operating_Rules.md": true,
+    "studio/core/Execution_Contract.md": true,
+    "studio/core/Continuity.md": true,
+    "studio/core/Skill_Router.md": true,
+    "studio/core/Self_Bootstrap.md": true,
+    "studio/core/Decision_Engine.md": true,
+    "studio/core/Elite_Module_Integration.md": true,
+    "studio/RUNTIME/Studio_Runtime.md": true,
+    "studio/RUNTIME/Learning_Gate.md": true,
+    "studio/RUNTIME/Professional_Gate.md": true,
+    "studio/RUNTIME/Reference_Execution_Gate.md": true,
+    "studio/RUNTIME/Expert_Gate.md": true
+   }
+  },
+  {
+   "test": "C6_router_routes_studio_os",
+   "status": "pass",
+   "detail": {
+    "studio_os_ref": true
+   }
+  },
+  {
+   "test": "C7_agents_md_routes_studio_os",
+   "status": "pass",
+   "detail": {
+    "refs_before_archive_note": []
+   }
+  },
+  {
+   "test": "C8_memory_index_only",
+   "status": "pass",
+   "detail": {
+    "lines": 13
+   }
+  },
+  {
+   "test": "C9_no_memory_feedback_pointer",
+   "status": "pass",
+   "detail": {
+    "stale": []
+   }
+  }
+ ],
+ "summary": {
+  "pass": 9,
+  "fail": 0
+ }
+}

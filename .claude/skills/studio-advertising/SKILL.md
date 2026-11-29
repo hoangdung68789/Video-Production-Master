@@ -1,8 +1,10 @@
 ---
 name: studio-advertising
-description: Studio ELITE (thư mục Video Production Master) — quảng cáo ngắn, hook, beat attention→value→CTA, cafe/sản phẩm/bất động sản, tâm lý người xem. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
+description: Tri thức chuyên môn Studio (thư mục Video Production Master) — quảng cáo ngắn, hook, beat attention→value→CTA, cafe/sản phẩm/bất động sản, tâm lý người xem. Dùng khi việc video trong dự án này đụng tới phạm vi trên; nạp kèm video-studio.
 ---
-<!-- SINH TỰ ĐỘNG từ SKILLS/Advertising.md bởi studio/scripts/studio.py extract — sửa nguồn rồi chạy lại, không sửa tay. -->
+<!-- SINH TỰ ĐỘNG từ SKILLS/Advertising.md bởi studio/scripts/studio.py extract-legacy — sửa nguồn rồi chạy lại, không sửa tay. -->
+> **Tri thức tham khảo** (MIG-20261129-02): không có quyền ra lệnh. Khác bộ canonical `studio/os/` thì bộ canonical thắng.
+
 <!-- SECTION: SKILLS/Advertising.md -->
 # Advertising & Audience Psychology
 - Phân biệt awareness, consideration, conversion; chọn một primary action và message hierarchy. Hook dựa trên sản phẩm/footage thật, không clickbait sai. Xây beat: attention → context → value/proof → payoff/CTA; điều chỉnh theo thời lượng. Brand commercial có thể kết thúc bằng brand cue, không bắt buộc CTA bán hàng.
