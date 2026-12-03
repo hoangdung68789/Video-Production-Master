@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "lessons": [
+    "K37",
+    "K38",
+    "K39",
+    "K40",
+    "K41"
+  ],
+  "added_nodes": 7,
+  "added_edges": 26,
+  "owner_approval": "OWNER_APPROVED",
+  "application_validation": "NOT_TESTED",
+  "node_status": "conditional",
+  "competency_promoted": false,
+  "shared_events_written": false
+}

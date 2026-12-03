@@ -1,0 +1,41 @@
+{
+  "accumulate": {
+    "align": "center",
+    "sizes": {
+      "body": 76,
+      "support": 54,
+      "display": 88
+    },
+    "gap": 91,
+    "enter": 0.12,
+    "exit": 0.12,
+    "lift": 14,
+    "mode": "rise"
+  },
+  "focus": {
+    "align": "center",
+    "sizes": {
+      "support": 51,
+      "display": 118,
+      "body": 74
+    },
+    "gap": 104,
+    "enter": 0.16,
+    "exit": 0.14,
+    "lift": 4,
+    "mode": "wipe"
+  },
+  "editorial": {
+    "align": "left",
+    "sizes": {
+      "support": 46,
+      "display": 85,
+      "body": 62
+    },
+    "gap": 86,
+    "enter": 0.14,
+    "exit": 0.14,
+    "lift": 10,
+    "mode": "slide"
+  }
+}

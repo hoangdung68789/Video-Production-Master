@@ -1,65 +1,17 @@
 # Hồ sơ kiến thức — mọi điều đã học, ai thực thi, máy kiểm bằng mã nào
 
-Lập 28/11/2026 theo yêu cầu của Dũng: kiến thức đã học phải luôn được AI và sub-agent áp dụng khi sáng tạo và dựng video.
+Phiên chính và **mọi sub-agent** làm việc video đọc phần của vai mình (router `video-studio` BƯỚC 0; hook `hook_luat.py agent` chèn vào sub-agent). Mã vai R01–R29: `studio/THE_LUAT.md`.
 
-**Ai phải đọc file này:** phiên chính và **mọi sub-agent** làm việc video trong `Video Production Master`.
-- Phiên chính nạp qua router `video-studio` BƯỚC 0 và lệnh `/luat-bat-buoc`.
-- Sub-agent được hook `studio/scripts/hook_luat.py agent` chèn lệnh nạp vào đầu prompt.
+1. Tìm vai mình ở cột **Vai**, đọc mọi dòng của vai đó, mở mục skill ở cột **Luật ở**.
+2. Quyết định không truy được về một dòng → ghi "chưa có căn cứ đã học" và hỏi Dũng.
+3. Có **Mã kiểm** → `studio/scripts/kiem_vai_tro.py` kiểm trên `vai_tro.json`; "soát mắt" → R26/R27 đối chiếu khung.
+4. Báo cáo ghi mã K, ví dụ "K16: sợi màu lấy từ đèn".
 
-## Cách dùng (theo thứ tự)
-1. Tìm vai mình đang giữ ở cột **Vai**. Đọc mọi dòng của vai đó, rồi mở mục skill ở cột **Luật ở**.
-2. Làm theo luật. Quyết định nào không truy được về một dòng trong bảng thì ghi "chưa có căn cứ đã học" và hỏi Dũng. Không tự đoán.
-3. Dòng có **Mã kiểm** sẽ bị `studio/scripts/kiem_vai_tro.py` kiểm trên `vai_tro.json`. Dòng ghi "soát mắt" thì người soát (R26/R27) đối chiếu bằng khung hình.
-4. Báo cáo cho Dũng ghi mã bài học, ví dụ "K16: sợi màu lấy từ đèn".
-
-## Vòng học (bắt buộc khi có bài mới)
-Một bài học chỉ tính là "đã học" khi đã ghi đủ 5 chỗ dưới đây. Thiếu chỗ nào thì AI sẽ lại quên.
-
-| # | Chỗ ghi | Nội dung |
-|---|---|---|
-| 1 | `references/nguon-*.md` | Bằng chứng: link pin, mốc giây, điều thấy được. Suy luận ghi rõ là suy luận |
-| 2 | Bảng dưới đây | 1 dòng gồm mã K, luật, vai, chỗ luật, mã kiểm |
-| 3 | `SKILL.md`, mục tương ứng | Luật viết thành việc cần làm |
-| 4 | `kiem_vai_tro.py` + test trong `tu_kiem` | Khi kiểm được bằng máy. Không kiểm được thì ghi "soát mắt" |
-| 5 | Store `studio/state/ledger/studio.db` | Góp ý của Dũng ghi thành Preference (`notebook.py note preferences "[phạm vi] nội dung"`), việc dở ghi `not_done`; trỏ về mã K. `MEMORY.md` chỉ là mục lục (MIG-20261129-02) |
-
-Nguồn tin cậy, từ cao xuống thấp:
-1. Góp ý của Dũng
-2. Số đo footage thật
-3. Mẫu Pinterest đã xem từng khung
-4. Ảnh bìa Pinterest (chỉ là gợi ý)
+Bài mới phải đi đủ vòng học 5 chỗ, thứ tự nguồn tin cậy: `references/vong-hoc-va-nguon-tin-cay.md`.
 
 ## Bảng bài học
 
-Mã vai:
-
-| Mã | Vai |
-|---|---|
-| R01 | Giám đốc sáng tạo |
-| R02 | Chỉ đạo hình |
-| R03 | Kỹ thuật, pipeline |
-| R04 | Phân tích footage |
-| R05 | Quay phim |
-| R06 | Kịch bản |
-| R07 | Dựng |
-| R08 | Nhịp |
-| R09 | Motion |
-| R10, R11 | Thiết kế, kỹ sư hiệu ứng |
-| R12 | VFX, che mờ |
-| R13 | Nội dung chữ |
-| R14 | Typography |
-| R15 | Màu |
-| R16–R18 | Nhạc |
-| R19 | SFX |
-| R20 | Lời |
-| R21 | Mix |
-| R22 | Mastering |
-| R23 | Ghép |
-| R24 | Render, xuất |
-| R25 | Nghiên cứu mẫu |
-| R26, R27 | Soát |
-| R28 | Điều phối |
-| R29 | Thiết kế và kỹ thuật font (chỉ khi có nhu cầu font) |
+**Policy OWNER áp dụng mọi dự án video (01/12/2026):** `OWNER-VIDEO-STYLE-20261201`, nguồn đầy đủ tại `studio/knowledge/policies/owner-video-style-20261201.json`. Mẫu card AI ở Liên Khu 56 v002 bị cấm; phải phối hợp hồ sơ/tri thức R01–R28 theo lộ trình Studio OS và có bằng chứng bàn giao. Đây là chỉ thị toàn video được OWNER nói rõ, không phải sở thích của riêng một cảnh; không tự sửa hồi tố sản phẩm cũ. Kiểm: soát mẫu thật + dữ liệu thiết kế và preflight `studio_os_guard.py`; script không tự chứng nhận thẩm mỹ/hiểu biết.
 
 ### Bố cục, nhịp, cắt
 | Mã | Luật (tóm tắt) | Vai | Luật ở | Mã kiểm | Nguồn |
@@ -89,7 +41,7 @@ Mã vai:
 | K15 | Không khoá 1 bộ màu cho các cảnh khác cảm xúc | R15 | §3 | MAU4 | Dũng lần 4 |
 | K16 | Sợi màu lấy từ cảnh (đèn, gạch, gỗ, nắng) và đo bằng số. Màu đó chạy qua chữ, icon, nút và màn chuyển | R15, R09, R14 | §3d | MAU6, ICON1 | Pinterest đợt 2 (C3, C4) |
 | K17 | Bảng màu BĐS cao cấp: mảng lớn trầm hoặc trung tính, kim loại ấm chỉ ở diện nhỏ | R15 | §3d | soát mắt | Pinterest đợt 2 (C6) |
-| K18 | Cấm xanh ngọc #2EE6C5. Màu nhấn của job chờ Dũng duyệt | R15 | Preference (store) | MAU1, MAU5 | Dũng lần 5 |
+| K18 | Xanh ngọc #2EE6C5: chỉ nhắc (Dũng chê ở job G05; hạ từ cấm thành nhắc 03/12/2026). Màu nhấn của job chờ Dũng duyệt | R15 | Preference (store) | MAU1, MAU5 | Dũng lần 5 |
 
 ### Motion, icon, phối hợp vai
 | Mã | Luật | Vai | Luật ở | Mã kiểm | Nguồn |
@@ -122,6 +74,20 @@ Nguồn: `references/nguon-dot3-quay-chuyen-canh-xuat-2026-11-29.md`. Tài nguy�
 | K33 | Tour nhiều phòng: mỗi phòng 1 chương 2–4 s, nhãn phòng cùng font và vị trí; tông màu đồng bộ toàn bài; kết bằng thẻ thương hiệu | R02, R13, R15 | §3e | soát mắt | Pinterest Q3 |
 | K34 | Xuất master: MP4, H.264 High, yuv420p, BT.709, 1080p khoảng 8 Mbps (24–30 fps); AAC 48 kHz stereo 384 kbps | R24 | §3e | XUAT1 | Trang chính thức YouTube (D1) |
 | K35 | Độ to: lời hoặc hỗn hợp khoảng −18 LUFS, nhạc thuần −16 LUFS. Chưa có chuẩn chính thức cho Reels hoặc TikTok, chưa có ngưỡng true peak có nguồn | R22, R21 | §3e | soát (đo ebur128) | AES TD1008 qua nguồn thứ cấp (D2) |
+
+### K37–K41 — nguyên lý tham khảo có điều kiện (OWNER duyệt 01/12/2026)
+
+Nguồn: references/nguon-pinterest-da-the-loai-2026-12-01.md, mục 4–5. Tiếp nhận OWNER_APPROVED; graph CONDITIONAL / REFERENCE_ONLY; thực hành NOT_TESTED. Đây là lựa chọn theo footage/brief, không là luật phong cách chung hoặc chứng nhận năng lực.
+
+| Mã | Nguyên lý | Vai | Luật ở | Mã kiểm | Nguồn |
+|---|---|---|---|---|---|
+| K37 | Chữ sau chủ thể: cân nhắc từ khóa ngắn khi cần chiều sâu và có vùng đặt chữ phù hợp; kiểm mask qua chuyển động, độ đọc và dấu tiếng Việt. | R12, R14, R09 | SKILL.md §8; nguồn §5 | soát mắt | Pinterest đa thể loại; OWNER duyệt 01/12/2026 |
+| K38 | Match cut: khi muốn giữ điểm nhìn qua điểm nối, chọn neo hình/vị trí/hướng chuyển động hoặc ý nghĩa phù hợp; xem chuỗi trước–sau, không ép nối vì hình giống. | R07, R08, R10 | SKILL.md §8; nguồn §5 | soát mắt | Pinterest đa thể loại; OWNER duyệt 01/12/2026 |
+| K39 | Explainer: có thể phân chương bằng đổi nền và giữ trục đồ họa; hệ ký hiệu/màu trạng thái nhất quán trong cùng video, vẫn hiểu được khi không dựa riêng vào màu. | R02, R09, R13, R15 | SKILL.md §8; nguồn §5 | soát mắt | Pinterest đa thể loại; OWNER duyệt 01/12/2026 |
+| K40 | Sản phẩm: chọn màu và ánh sáng theo nhận diện, chất liệu và footage; một màu chủ đạo, rim light hoặc macro-to-reveal là phương án, không là chuẩn cao cấp bắt buộc. | R02, R15, R10 | SKILL.md §8; nguồn §5 | soát mắt | Pinterest đa thể loại; OWNER duyệt 01/12/2026 |
+| K41 | Thẻ kết: phân cấp thông tin, độ đọc và thời gian đọc theo mục tiêu; ba tầng là ví dụ, không giới hạn cứng; chỉ thêm CTA hoặc thẻ kết khi brief cần. | R14, R02, R13 | SKILL.md §8; nguồn §5 | soát mắt | Pinterest đa thể loại; OWNER duyệt 01/12/2026 |
+
+Máy kiểm: chưa có kiểm tự động riêng cho năm kỹ thuật này. CHU4 chỉ kiểm vị trí chữ; MAU2/MAU3 chỉ kiểm bảng màu. PASS của các mã cũ không chứng nhận mask, match cut, màu trạng thái, ánh sáng sản phẩm hoặc phân cấp thẻ kết. Phần không kiểm được bằng máy phải đối chiếu mẫu thật theo nguồn §5.
 
 ## Chưa biết (không được coi là luật)
 - Âm thanh của mẫu Pinterest chưa nghe được. SFX ở C2–C4 là suy luận.

@@ -210,6 +210,30 @@ class T(unittest.TestCase):
         hook('post-compact', {'session_id': 'n1', 'trigger': 'auto'})
         self.assertEqual(nb.get_state(self.c, 'n1')[0], 'RECOVERY_REQUIRED')  # phiên mới bị compact thì khoá như thường
 
+    def test_tc0302_legacy_hidden_handoff_injected_stop_reminds(self):
+        # TC-20261203-02: không chèn việc dở UNVERIFIED_LEGACY; chèn thẻ HANDOFF job; Stop nhắc cập nhật thẻ 1 lần
+        fill(self.c); nb.note(self.c, 'not_done', '[UNVERIFIED_LEGACY · job cũ] việc cũ ABC', session=S)
+        nb.note(self.c, 'not_done', 'việc dở XYZ', session=S); nb.checkpoint(self.c, S)
+        old = nb.ROOT; nb.ROOT = TMP / 'root'
+        try:
+            card = nb.ROOT / 'studio' / 'projects' / 'job1' / 'HANDOFF.md'
+            card.parent.mkdir(parents=True, exist_ok=True); card.write_text('# HANDOFF job1\nBước tiếp theo: QQQ', encoding='utf-8')
+            os.utime(card, (time.time() - 100, time.time() - 100))
+            job = str(card.parent / 'work')
+            for src in ('startup', 'compact'):
+                ctx = json.loads(hook('session-start', {'session_id': 'h-' + src, 'source': src, 'cwd': job}))['hookSpecificOutput']['additionalContext']
+                self.assertNotIn('việc cũ ABC', ctx, src); self.assertIn('QQQ', ctx, src); self.assertLessEqual(len(ctx), nb.CTX_MAX)
+                # TC-20261203-04 (B): mở ở gốc dự án → job mới bắt đầu trắng, không nạp thẻ job cũ
+                ctx = json.loads(hook('session-start', {'session_id': 'g-' + src, 'source': src, 'cwd': str(nb.ROOT)}))['hookSpecificOutput']['additionalContext']
+                self.assertNotIn('QQQ', ctx, src); self.assertIn('OWNER-REUSE-20261203', ctx, src)
+            self.assertEqual(hook('stop', {'session_id': 'h-x', 'cwd': job}), '')       # chưa ghi việc mới → không nhắc
+            nb.note(self.c, 'artifacts', 'bản dựng mới', session='h-x')
+            self.assertIn('HANDOFF', json.loads(hook('stop', {'session_id': 'h-x', 'cwd': job}))['reason'])
+            self.assertEqual(hook('stop', {'session_id': 'h-x', 'cwd': job, 'stop_hook_active': True}), '')  # không lặp
+            self.assertEqual(hook('stop', {'session_id': 'h-x', 'cwd': str(nb.ROOT)}), '')  # ngoài job: không nhắc
+        finally:
+            nb.ROOT = old
+
     def test_events_append_only(self):
         nb.note(self.c, 'objective', 'x', session=S)
         with self.assertRaises(Exception):

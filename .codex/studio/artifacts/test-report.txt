@@ -1,0 +1,190 @@
+Codex adapter fixtures
+test_canonical_drift_is_rejected (__main__.AdapterTests.test_canonical_drift_is_rejected) ... ok
+test_canonical_reconstruct_cannot_write_via_read_allowlist (__main__.AdapterTests.test_canonical_reconstruct_cannot_write_via_read_allowlist) ... ok
+test_checkpoint_does_not_auto_clear_recovery (__main__.AdapterTests.test_checkpoint_does_not_auto_clear_recovery) ... ok
+test_checkpoint_failure_requires_recovery (__main__.AdapterTests.test_checkpoint_failure_requires_recovery) ... ok
+test_checkpoint_recovers_exact_goal_decision_next_action (__main__.AdapterTests.test_checkpoint_recovers_exact_goal_decision_next_action) ... ok
+test_codex_event_tables_enforce_append_only (__main__.AdapterTests.test_codex_event_tables_enforce_append_only) ... ok
+test_codex_notes_do_not_trigger_claude_recovery_conflict (__main__.AdapterTests.test_codex_notes_do_not_trigger_claude_recovery_conflict) ... ok
+test_compact_requires_recovery_before_write (__main__.AdapterTests.test_compact_requires_recovery_before_write) ... ok
+test_concurrent_claim_has_one_winner (__main__.AdapterTests.test_concurrent_claim_has_one_winner) ... ok
+test_done_without_evidence_is_rejected (__main__.AdapterTests.test_done_without_evidence_is_rejected) ... ok
+test_evidence_drift_is_rejected (__main__.AdapterTests.test_evidence_drift_is_rejected) ... ok
+test_expired_lease_blocks_note (__main__.AdapterTests.test_expired_lease_blocks_note) ... ok
+test_foreign_workspace_hook_is_inert (__main__.AdapterTests.test_foreign_workspace_hook_is_inert) ... ok
+test_global_preference_write_is_rejected (__main__.AdapterTests.test_global_preference_write_is_rejected) ... ok
+test_handoff_is_atomic_and_fences_old_writer (__main__.AdapterTests.test_handoff_is_atomic_and_fences_old_writer) ... ok
+test_handoff_rolls_back_on_event_failure (__main__.AdapterTests.test_handoff_rolls_back_on_event_failure) ... ok
+test_hook_denial_has_native_codex_shape (__main__.AdapterTests.test_hook_denial_has_native_codex_shape) ... ok
+test_missing_store_never_creates_database (__main__.AdapterTests.test_missing_store_never_creates_database) ... ok
+test_multi_file_patch_cannot_hide_protected_target (__main__.AdapterTests.test_multi_file_patch_cannot_hide_protected_target) ... ok
+test_note_after_checkpoint_requires_reconciliation (__main__.AdapterTests.test_note_after_checkpoint_requires_reconciliation) ... ok
+test_other_writer_cannot_take_live_task (__main__.AdapterTests.test_other_writer_cannot_take_live_task) ... ok
+test_own_scoped_patch_allowed_without_granting_host_permission (__main__.AdapterTests.test_own_scoped_patch_allowed_without_granting_host_permission) ... ok
+test_patch_to_other_host_is_rejected_even_with_scope (__main__.AdapterTests.test_patch_to_other_host_is_rejected_even_with_scope) ... ok
+test_path_escape_and_symlink_are_rejected (__main__.AdapterTests.test_path_escape_and_symlink_are_rejected) ... ok
+test_production_scope_is_not_opened_by_adapter (__main__.AdapterTests.test_production_scope_is_not_opened_by_adapter) ... ok
+test_read_only_queries_cannot_write (__main__.AdapterTests.test_read_only_queries_cannot_write) ... ok
+test_read_shell_allowed (__main__.AdapterTests.test_read_shell_allowed) ... ok
+test_readonly_isolation_helper_allowed_but_rebaseline_denied (__main__.AdapterTests.test_readonly_isolation_helper_allowed_but_rebaseline_denied) ... ok
+test_release_stops_automatic_checkpointing (__main__.AdapterTests.test_release_stops_automatic_checkpointing) ... ok
+test_rg_external_hostname_command_is_denied (__main__.AdapterTests.test_rg_external_hostname_command_is_denied) ... ok
+test_shared_schema_and_other_host_state_unchanged (__main__.AdapterTests.test_shared_schema_and_other_host_state_unchanged) ... ok
+test_shell_injection_python_and_git_mutation_are_denied (__main__.AdapterTests.test_shell_injection_python_and_git_mutation_are_denied) ... ok
+test_stale_fencing_token_is_rejected (__main__.AdapterTests.test_stale_fencing_token_is_rejected) ... ok
+test_startup_context_reads_real_prefs_without_writing (__main__.AdapterTests.test_startup_context_reads_real_prefs_without_writing) ... ok
+test_stop_and_precompact_checkpoint_only_codex_events (__main__.AdapterTests.test_stop_and_precompact_checkpoint_only_codex_events) ... ok
+test_unbound_session_cannot_patch (__main__.AdapterTests.test_unbound_session_cannot_patch) ... ok
+test_unknown_mcp_write_is_denied (__main__.AdapterTests.test_unknown_mcp_write_is_denied) ... ok
+test_unrelated_host_event_does_not_invalidate_scoped_recovery (__main__.AdapterTests.test_unrelated_host_event_does_not_invalidate_scoped_recovery) ... ok
+test_wrong_ack_cannot_clear_recovery (__main__.AdapterTests.test_wrong_ack_cannot_clear_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 6.628s
+
+OK
+
+
+Shared runtime regression
+test_allows_normal_work (test_bridge.HostGuard.test_allows_normal_work) ... ok
+test_blocks_protected_writes (test_bridge.HostGuard.test_blocks_protected_writes) ... ok
+test_fail_closed_on_bad_input (test_bridge.HostGuard.test_fail_closed_on_bad_input) ... ok
+test_junction_into_protected_blocked (test_bridge.HostGuard.test_junction_into_protected_blocked) ... ok
+test_memory_of_this_project_only (test_bridge.HostGuard.test_memory_of_this_project_only) ... ok
+test_utf8_path_with_vietnamese (test_bridge.HostGuard.test_utf8_path_with_vietnamese) ... ok
+test_forged_transcript_outside_host (test_bridge.HostModelRouting.test_forged_transcript_outside_host) ... ok
+test_real_subagent_lanes (test_bridge.HostModelRouting.test_real_subagent_lanes) ... ok
+test_synthetic_host_row_ignored (test_bridge.HostModelRouting.test_synthetic_host_row_ignored) ... ok
+test_permit_reuse_and_stage (test_bridge.LedgerOnDisk.test_permit_reuse_and_stage) ... ok
+test_forged_approval_in_tool_output_rejected (test_bridge.OwnerChannel.test_forged_approval_in_tool_output_rejected) ... ok
+test_human_line_accepted_only_exact (test_bridge.OwnerChannel.test_human_line_accepted_only_exact) ... ok
+test_map_is_stable_and_bound (test_bridge.PlanMapping.test_map_is_stable_and_bound) ... ok
+test_blocked_no_attempt (test_expert_gate.ExpertTests.test_blocked_no_attempt) ... ok
+test_blocked_with_reason (test_expert_gate.ExpertTests.test_blocked_with_reason) ... ok
+test_cache_stale (test_expert_gate.ExpertTests.test_cache_stale) ... ok
+test_direct_authority (test_expert_gate.ExpertTests.test_direct_authority) ... ok
+test_forged_review (test_expert_gate.ExpertTests.test_forged_review) ... ok
+test_inflated_master (test_expert_gate.ExpertTests.test_inflated_master) ... ok
+test_learning_missing (test_expert_gate.ExpertTests.test_learning_missing) ... ok
+test_master_transfer (test_expert_gate.ExpertTests.test_master_transfer) ... ok
+test_missing_pinterest (test_expert_gate.ExpertTests.test_missing_pinterest) ... ok
+test_missing_role (test_expert_gate.ExpertTests.test_missing_role) ... ok
+test_production_minimum (test_expert_gate.ExpertTests.test_production_minimum) ... ok
+test_registry (test_expert_gate.ExpertTests.test_registry) ... ok
+test_skip_needed (test_expert_gate.ExpertTests.test_skip_needed) ... ok
+test_stale_curriculum (test_expert_gate.ExpertTests.test_stale_curriculum) ... ok
+test_unresolved (test_expert_gate.ExpertTests.test_unresolved) ... ok
+test_valid_binding (test_expert_gate.ExpertTests.test_valid_binding) ... ok
+test_wrong_effort (test_expert_gate.ExpertTests.test_wrong_effort) ... ok
+test_wrong_module (test_expert_gate.ExpertTests.test_wrong_module) ... ok
+test_wrong_role (test_expert_gate.ExpertTests.test_wrong_role) ... ok
+test_h1_h2_writes_blocked (test_host_guard.T.test_h1_h2_writes_blocked) ... ok
+test_h1_read_only_not_blocked (test_host_guard.T.test_h1_read_only_not_blocked) ... ok
+test_h5_gate_blocks_until_verified (test_host_guard.T.test_h5_gate_blocks_until_verified) ... ok
+test_h5_gate_inactive_without_db (test_host_guard.T.test_h5_gate_inactive_without_db) ... ok
+test_append_only (test_knowledge.T.test_append_only) ... ok
+test_bad_graph_types (test_knowledge.T.test_bad_graph_types) ... ok
+test_coverage_render (test_knowledge.T.test_coverage_render) ... ok
+test_no_self_assessment (test_knowledge.T.test_no_self_assessment) ... ok
+test_same_store_as_notebook (test_knowledge.T.test_same_store_as_notebook) ... ok
+test_seed_real_files_idempotent (test_knowledge.T.test_seed_real_files_idempotent) ... ok
+test_creative_unknown (test_learning_gate.LearningTests.test_creative_unknown) ... ok
+test_execution (test_learning_gate.LearningTests.test_execution) ... ok
+test_explanation (test_learning_gate.LearningTests.test_explanation) ... ok
+test_fixture_not_execution (test_learning_gate.LearningTests.test_fixture_not_execution) ... ok
+test_language (test_learning_gate.LearningTests.test_language) ... ok
+test_learning (test_learning_gate.LearningTests.test_learning) ... ok
+test_measurement (test_learning_gate.LearningTests.test_measurement) ... ok
+test_no_attestation (test_learning_gate.LearningTests.test_no_attestation) ... ok
+test_outside_scope (test_learning_gate.LearningTests.test_outside_scope) ... ok
+test_owner_resource (test_learning_gate.LearningTests.test_owner_resource) ... ok
+test_reading_is_not_practice (test_learning_gate.LearningTests.test_reading_is_not_practice) ... ok
+test_reference_only (test_learning_gate.LearningTests.test_reference_only) ... ok
+test_research_not_schematic (test_learning_gate.LearningTests.test_research_not_schematic) ... ok
+test_self_review (test_learning_gate.LearningTests.test_self_review) ... ok
+test_stale_method (test_learning_gate.LearningTests.test_stale_method) ... ok
+test_term (test_learning_gate.LearningTests.test_term) ... ok
+test_term_source_not_accessed (test_learning_gate.LearningTests.test_term_source_not_accessed) ... ok
+test_term_unknown (test_learning_gate.LearningTests.test_term_unknown) ... ok
+test_unverified_resource (test_learning_gate.LearningTests.test_unverified_resource) ... ok
+test_d1_preferences_injected (test_notebook.T.test_d1_preferences_injected) ... ok
+test_d1_session_context_fits_host_limit (test_notebook.T.test_d1_session_context_fits_host_limit) ... ok
+test_events_append_only (test_notebook.T.test_events_append_only) ... ok
+test_rc01_owner_request_verbatim (test_notebook.T.test_rc01_owner_request_verbatim) ... ok
+test_rc02_strict_checkpoint_needs_24_fields (test_notebook.T.test_rc02_strict_checkpoint_needs_24_fields) ... ok
+test_rc02b_done_needs_evidence (test_notebook.T.test_rc02b_done_needs_evidence) ... ok
+test_rc03_concurrent_writers (test_notebook.T.test_rc03_concurrent_writers) ... ok
+test_rc04_kill_mid_write_keeps_store (test_notebook.T.test_rc04_kill_mid_write_keeps_store) ... ok
+test_rc05_precompact_checkpoint_readback (test_notebook.T.test_rc05_precompact_checkpoint_readback) ... ok
+test_rc07_precompact_fail_blocks (test_notebook.T.test_rc07_precompact_fail_blocks) ... ok
+test_rc08_session_start_injects_packet (test_notebook.T.test_rc08_session_start_injects_packet) ... ok
+test_rc09_postcompact_requires_recovery (test_notebook.T.test_rc09_postcompact_requires_recovery) ... ok
+test_rc09b_host_order_sessionstart_then_postcompact (test_notebook.T.test_rc09b_host_order_sessionstart_then_postcompact) ... ok
+test_rc10_artifact_changed_is_conflict (test_notebook.T.test_rc10_artifact_changed_is_conflict) ... ok
+test_rc11_no_self_certification (test_notebook.T.test_rc11_no_self_certification) ... ok
+test_rc12_model_change (test_notebook.T.test_rc12_model_change) ... ok
+test_rc13_lease_and_fencing (test_notebook.T.test_rc13_lease_and_fencing) ... ok
+test_rc14_handoff (test_notebook.T.test_rc14_handoff) ... ok
+test_rc15_crash_restart_reads_store (test_notebook.T.test_rc15_crash_restart_reads_store) ... ok
+test_rc16_unregistered_session_blocked (test_notebook.T.test_rc16_unregistered_session_blocked) ... ok
+test_rc17_markdown_is_render_only (test_notebook.T.test_rc17_markdown_is_render_only) ... ok
+test_tc03_startup_not_locked_resume_clear_locked (test_notebook.T.test_tc03_startup_not_locked_resume_clear_locked) ... ok
+test_cycle (test_orchestrator.GateTests.test_cycle) ... ok
+test_dependency_and_cache (test_orchestrator.GateTests.test_dependency_and_cache) ... ok
+test_escape (test_orchestrator.GateTests.test_escape) ... ok
+test_failed_check (test_orchestrator.GateTests.test_failed_check) ... ok
+test_invalidation (test_orchestrator.GateTests.test_invalidation) ... ok
+test_tamper (test_orchestrator.GateTests.test_tamper) ... ok
+test_undeclared_dependency (test_orchestrator.GateTests.test_undeclared_dependency) ... ok
+test_baseline_changed (test_professional_gate.Tests.test_baseline_changed) ... ok
+test_dependency_missing (test_professional_gate.Tests.test_dependency_missing) ... ok
+test_good_chain (test_professional_gate.Tests.test_good_chain) ... ok
+test_master_unverified (test_professional_gate.Tests.test_master_unverified) ... ok
+test_method_change (test_professional_gate.Tests.test_method_change) ... ok
+test_missing_evidence (test_professional_gate.Tests.test_missing_evidence) ... ok
+test_missing_expert (test_professional_gate.Tests.test_missing_expert) ... ok
+test_missing_plan (test_professional_gate.Tests.test_missing_plan) ... ok
+test_missing_prototype_approval (test_professional_gate.Tests.test_missing_prototype_approval) ... ok
+test_no_improvement (test_professional_gate.Tests.test_no_improvement) ... ok
+test_protected_regression (test_professional_gate.Tests.test_protected_regression) ... ok
+test_self_review (test_professional_gate.Tests.test_self_review) ... ok
+test_stale_final (test_professional_gate.Tests.test_stale_final) ... ok
+test_tampered_artifact (test_professional_gate.Tests.test_tampered_artifact) ... ok
+test_unknown_quality (test_professional_gate.Tests.test_unknown_quality) ... ok
+test_untrusted_approval (test_professional_gate.Tests.test_untrusted_approval) ... ok
+test_wrong_effort (test_professional_gate.Tests.test_wrong_effort) ... ok
+test_wrong_model (test_professional_gate.Tests.test_wrong_model) ... ok
+test_wrong_role (test_professional_gate.Tests.test_wrong_role) ... ok
+test_approval (test_studio_runtime.RuntimeTests.test_approval) ... ok
+test_changed_ticket (test_studio_runtime.RuntimeTests.test_changed_ticket) ... ok
+test_competency_wrong_scope (test_studio_runtime.RuntimeTests.test_competency_wrong_scope) ... ok
+test_full_fixture (test_studio_runtime.RuntimeTests.test_full_fixture) ... ok
+test_method_missing (test_studio_runtime.RuntimeTests.test_method_missing) ... ok
+test_missing_artifact (test_studio_runtime.RuntimeTests.test_missing_artifact) ... ok
+test_out_of_order (test_studio_runtime.RuntimeTests.test_out_of_order) ... ok
+test_permit_early (test_studio_runtime.RuntimeTests.test_permit_early) ... ok
+test_permit_once (test_studio_runtime.RuntimeTests.test_permit_once) ... ok
+test_reopen (test_studio_runtime.RuntimeTests.test_reopen) ... ok
+test_revision (test_studio_runtime.RuntimeTests.test_revision) ... ok
+test_tamper (test_studio_runtime.RuntimeTests.test_tamper) ... ok
+test_untrusted (test_studio_runtime.RuntimeTests.test_untrusted) ... ok
+
+----------------------------------------------------------------------
+Ran 122 tests in 16.814s
+
+OK
+
+
+Canonical integrity
+PASS  Hash 12 file khớp MANIFEST
+PASS  Ghép 28 khối nguồn = bản gốc (sha256 2250b572bc450236…, 3854 dòng): không mất, không thừa, không đổi chữ nào
+PASS  File nguồn SOURCE_REVISED.md trùng bản gốc dùng để dựng module
+PASS  Mọi ID nằm trong phạm vi của 18 họ ID đã đăng ký
+PASS  Mọi tham chiếu "mục N" / "mục N.M" trỏ tới mục có thật
+PASS  Link nội bộ giữa các module đều tồn tại
+
+KẾT QUẢ: PASS (pass=6, fail=0, warn=0)
+
+
+Routing skill validation
+Skill is valid!

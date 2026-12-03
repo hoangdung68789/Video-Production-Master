@@ -1,0 +1,57 @@
+{
+  "schema": "vpm-host-registry/1",
+  "host": "antigravity",
+  "migration_id": "MIG-20261201-01",
+  "scope_policy": "ANTIGRAVITY_ONLY_ZERO_TOUCH_CLAUDE_CODEX",
+  "canonical_dir": "studio/os",
+  "canonical_manifest_sha256": "2856d0e6a0df53eb0732ff7f927d14fc1c38ab9e5a0c75b5a9adbea4a114a637",
+  "store_db": "studio/state/ledger/studio.db",
+  "architecture_lock_mode": "Q2_CURRENT_TREE",
+  "implementation_docs": [
+    {
+      "id": "G.22",
+      "path": "studio/state/migration/MIG-20261129-02/implementation/RUNTIME_IMPLEMENTATION_PLAN.md",
+      "sha256_lf": "2d31f27f27b5b8e72f4dca0d118d0ebc5b31ddf7daae67ccb3e8deec3e4ee21e"
+    },
+    {
+      "id": "G.23",
+      "path": "studio/state/migration/MIG-20261201-01/implementation/PROFESSIONAL_EXECUTION_SESSION_CONTINUITY.md",
+      "sha256_lf": "b849bdecb3b047101234dfca7b8c0ceeb11203f5a91f49cdbfb2a52ee5443fa7"
+    },
+    {
+      "id": "G.25",
+      "path": "studio/state/migration/MIG-20261201-01/implementation/ANTIGRAVITY_HOST_PROFILE.md",
+      "sha256_lf": "3c6d587ba4953f9ecf0c8dca57747ecc2b75db54194c18fdab9595792ee0124b"
+    }
+  ],
+  "role_model_mapping": {
+    "lead": "Gemini 4 Neon (High)",
+    "production": "invoke_subagent (write-enabled, scoped staging + lease)",
+    "independent_reviewer": "invoke_subagent (read-only research/custom, no write tools; or cross-host Claude/Codex read-only)"
+  },
+  "zero_touch_protected_paths": [
+    "CLAUDE.md",
+    "AGENTS.md",
+    "MEMORY.md",
+    ".claude",
+    "studio/os",
+    "studio/state/ledger",
+    "studio/state/backup",
+    "studio/core/source",
+    "studio/state/migration/MIG-20261129-02",
+    "studio/state/migration/TC-20261129-03"
+  ],
+  "host_surfaces": {
+    "rules": ["GEMINI.md", "AGENTS.md"],
+    "skills_config": ".agents/skills.json",
+    "hooks_config": ".agents/hooks.json",
+    "supported_hooks": ["SessionStart", "PreInvocation", "PreToolUse", "Stop"],
+    "adapter_package": "studio/runtime/antigravity"
+  },
+  "platform_limitations": [
+    "No native PreCompact or PostCompact hook; mitigated via Stop continuous checkpoint + PreInvocation/PreToolUse recovery gate.",
+    "Windows sandbox blocks external venv (C:/Users/Admin/HDRE AI/venv) and ~/.claude/projects; adapters use stdlib Python 3.12.",
+    "No SendUserFile tool on Antigravity; replaced by mandatory `python -X utf8 -m studio.runtime.antigravity.cli check-video <work_dir>` before presenting visual outputs.",
+    "Shell command guard uses string/regex matching (`BASH_WRITE`), not an OS syscall sandbox; scripts executing arbitrary Python file writes inside workspace remain an explicit gap."
+  ]
+}

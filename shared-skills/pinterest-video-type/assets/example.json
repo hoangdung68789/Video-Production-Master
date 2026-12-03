@@ -1,0 +1,93 @@
+{
+  "fps": 50,
+  "fonts": {
+    "support": "Montserrat-Medium.ttf",
+    "body": "Montserrat-ExtraBold.ttf",
+    "display": "Barlow-Black.ttf"
+  },
+  "phrases": [
+    {
+      "template": "accumulate",
+      "y": 490,
+      "end": 1.52,
+      "rows": [
+        {
+          "role": "body",
+          "color": "#FFFFFF",
+          "words": [
+            [
+              0,
+              "Ra"
+            ],
+            [
+              0.25,
+              "ngoài"
+            ],
+            [
+              0.52,
+              "xem"
+            ],
+            [
+              0.73,
+              "thử"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "template": "focus",
+      "y": 510,
+      "end": 3.3,
+      "rows": [
+        {
+          "role": "support",
+          "color": "#FFFFFF",
+          "words": [
+            [
+              1.56,
+              "Nhà đẹp"
+            ]
+          ]
+        },
+        {
+          "role": "display",
+          "color": "#ACDFFF",
+          "words": [
+            [
+              1.97,
+              "LUNG LINH"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "template": "editorial",
+      "y": 620,
+      "end": 4.94,
+      "rows": [
+        {
+          "role": "support",
+          "color": "#FFFFFF",
+          "words": [
+            [
+              3.4,
+              "Bình Tân"
+            ]
+          ]
+        },
+        {
+          "role": "display",
+          "color": "#FFA59B",
+          "words": [
+            [
+              3.91,
+              "giáp Tân Phú"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

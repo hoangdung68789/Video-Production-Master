@@ -1,0 +1,6 @@
+shot 0: 0.0–3.633s  tốc độ nhanh_cham_nhanh (tb 6.38, đỉnh 78.61 %w/s @ 0.1s)  zoom nhanh_cham_nhanh (tb -9.67 %/s)
+shot 1: 3.667–7.4s  tốc độ giam_toc (tb 2.2, đỉnh 45.82 %w/s @ 3.733s)  zoom giam_toc (tb 0.16 %/s)
+shot 2: 7.433–7.433s  tốc độ qua_ngan (tb 0.0, đỉnh 0.0 %w/s @ Nones)  zoom qua_ngan (tb 0.0 %/s)
+shot 3: 7.467–16.767s  tốc độ nhanh_cham_nhanh (tb 16.46, đỉnh 1276.0 %w/s @ 14.5s)  zoom giam_toc (tb 3.18 %/s)
+shot 4: 16.8–16.8s  tốc độ qua_ngan (tb 0.0, đỉnh 0.0 %w/s @ Nones)  zoom qua_ngan (tb 0.0 %/s)
+shot 5: 16.833–21.1s  tốc độ dung_yen (tb 0.48, đỉnh 2.93 %w/s @ 17.0s)  zoom giam_toc (tb 0.8 %/s)

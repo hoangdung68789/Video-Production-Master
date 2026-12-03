@@ -1,0 +1,16 @@
+{
+  "id": "TC-20261203-04",
+  "mode": "SYSTEM_CHANGE + KNOWLEDGE_MAINTENANCE",
+  "raw_request": "Duyệt cả A–G làm luật toàn cục, làm luôn. Đồng thời đối với các bản sửa video, tôi chỉ cần giữ lại 2 phiên bản gần nhất (không giữ các bản video đã cũ), tôi nghĩ nên có log hay gì đó để ghi chú cho AI sửa đúng cách mà tôi yêu cầu sau khi dọn các bản video cũ",
+  "approval": "Dũng trong chat 03/12/2026: 'Duyệt cả A–G làm luật toàn cục, làm luôn'",
+  "policy_id": "OWNER-REUSE-20261203 (explicit_global=true)",
+  "scope": [
+    "A,D,E,F: ghi Preference OWNER EXPLICIT GLOBAL POLICY + dòng luật cứng trong studio/THE_LUAT.md",
+    "B: notebook.py chỉ chèn HANDOFF khi cwd nằm trong studio/projects/<job>/; còn lại chèn 1 dòng 'job mới bắt đầu trắng'; sửa test",
+    "C: đóng Preference gắn job cũ #51 #53 #55 #56 #57 (chép nguyên văn sang studio/knowledge/archive/preference-theo-job-20261203.md); viết lại phần dùng chung thành record mới; #54 viết lại dạng chung",
+    "G: kiem_vai_tro.py thêm mã DUNGLAI1: vai_tro.json dẫn đường dẫn ngoài job hiện tại phải có trường dung_lai với loi_dung (lời Dũng) + diem_yeu + phuong_an_moi; test trong tu_kiem",
+    "Giữ 2 bản: studio/scripts/don_ban_cu.py (mặc định chỉ liệt kê; --xoa đưa vào Thùng rác Windows, ghi nhật ký); mẫu studio/knowledge/mau/NHAT_KY_SUA.md; luật đọc nhật ký trước khi sửa"
+  ],
+  "protected": ["studio/os/**", "studio.db ngoài API", ".codex/**, .agents/**, AGENTS.md, GEMINI.md", "dòng K01–K41", "footage gốc", "không xoá file video nào trong lượt này"],
+  "acceptance": ["test_notebook, tu_kiem, test don_ban_cu PASS", "verify/bootstrap PASS, smoke exit 0", "không commit"]
+}

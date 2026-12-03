@@ -1,0 +1,37 @@
+{
+  "contract": "MIG-20261201-02-CODEX-P0",
+  "installation": "IMPLEMENTED",
+  "native_hooks": "PENDING_OWNER_REVIEW_TRUST_AND_LIVE_CANARY",
+  "state": {
+    "tables": [
+      "codex_events",
+      "codex_leases"
+    ],
+    "existing_tables_altered": false,
+    "new_database_created": false
+  },
+  "checkpoint_event": 14,
+  "checkpoint_sha256": "e2d0a43d647af9a38f95a4ae2ccf0042c6ccd4b1e2e1a7223f25b8598a83cc9f",
+  "recovery": {
+    "state": "RECOVERY_VERIFIED",
+    "ack": "e2d0a43d647af9a38f95a4ae2ccf0042c6ccd4b1e2e1a7223f25b8598a83cc9f",
+    "approval_granted": false
+  },
+  "lease_released": true,
+  "other_hosts": {
+    "status": "PASS",
+    "baseline": "concurrent-baseline.json",
+    "external_delta_documented": true,
+    "protected_files": 485,
+    "preserved_event_rows": 141,
+    "schema_additions": [
+      "codex_events",
+      "codex_events_no_delete",
+      "codex_events_no_update",
+      "codex_leases",
+      "sqlite_autoindex_codex_leases_1"
+    ],
+    "errors": []
+  },
+  "production_verified": false
+}

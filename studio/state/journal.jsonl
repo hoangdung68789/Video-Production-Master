@@ -58,3 +58,18 @@
 {"ts": "2026-11-29T20:11:34+0700", "event": "smoke", "passed": 29, "failed": 1}
 {"ts": "2026-11-29T20:14:35+0700", "event": "smoke", "passed": 30, "failed": 0}
 {"ts": "2026-11-29T20:15:39+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-01T21:27:06+0700", "event": "extract", "canonical": "studio/os", "source": "SOURCE_REVISED.md", "source_sha256": "2250b572bc4502367c41be79eef99a24445927ffc0315b5d3c8ee5da8e219337"}
+{"ts": "2026-12-01T21:41:15+0700", "event": "extract", "canonical": "studio/os", "source": "SOURCE_REVISED.md", "source_sha256": "2250b572bc4502367c41be79eef99a24445927ffc0315b5d3c8ee5da8e219337"}
+{"ts": "2026-12-03T21:57:11+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T22:06:45+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T22:24:38+0700", "event": "extract", "canonical": "studio/os", "source": "SOURCE_REVISED.md", "source_sha256": "2250b572bc4502367c41be79eef99a24445927ffc0315b5d3c8ee5da8e219337"}
+{"ts": "2026-12-03T22:24:58+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T22:37:31+0700", "event": "extract", "canonical": "studio/os", "source": "SOURCE_REVISED.md", "source_sha256": "2250b572bc4502367c41be79eef99a24445927ffc0315b5d3c8ee5da8e219337"}
+{"ts": "2026-12-03T22:38:04+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T22:45:03+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T23:24:13+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T23:25:34+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T23:26:38+0700", "event": "smoke", "passed": 30, "failed": 0}
+{"ts": "2026-12-03T23:27:24+0700", "event": "doctor", "ready": ["ffmpeg", "ffprobe", "filter_drawtext", "filter_subtitles", "filter_ass", "filter_ebur128", "filter_loudnorm", "filter_acrossfade", "filter_afade", "filter_atempo", "filter_rubberband", "enc_libx264", "enc_libx265", "enc_aac", "enc_h264_nvenc", "enc_hevc_nvenc", "py_fontTools", "py_PIL", "py_jsonschema", "py_numpy", "py_scipy", "py_librosa", "py_soundfile", "node", "remotion", "toolkit_npm", "yt_dlp", "hyperframes_cli"]}
+{"ts": "2026-12-03T23:28:08+0700", "event": "doctor", "ready": ["ffmpeg", "ffprobe", "filter_drawtext", "filter_subtitles", "filter_ass", "filter_ebur128", "filter_loudnorm", "filter_acrossfade", "filter_afade", "filter_atempo", "filter_rubberband", "enc_libx264", "enc_libx265", "enc_aac", "enc_h264_nvenc", "enc_hevc_nvenc", "py_fontTools", "py_PIL", "py_jsonschema", "py_numpy", "py_scipy", "py_librosa", "py_soundfile", "node", "remotion", "toolkit_npm", "yt_dlp", "hyperframes_cli"]}
+{"ts": "2026-12-04T01:25:45+0700", "event": "smoke", "passed": 30, "failed": 0}

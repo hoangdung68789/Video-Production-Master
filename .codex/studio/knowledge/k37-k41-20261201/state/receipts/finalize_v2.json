@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "signature": "c29c8b84dd948c8678cd688ca9c00ee61aa1ab068bf7132aede0ea32fd5c45b4",
+  "outputs": {
+    "artifacts/final-v2.json": "7e89d34adddf72d3864c1f72aa70ca927d777dcfbb8248490d0c24839f086444"
+  },
+  "check_count": 1,
+  "log": "state\\logs\\finalize_v2-1796139144209619000.log",
+  "timestamp_ns": 1796139145142407000
+}

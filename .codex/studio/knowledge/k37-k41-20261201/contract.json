@@ -1,0 +1,22 @@
+{
+  "id": "KNOWLEDGE-K37-K41-20261201",
+  "mode": "KNOWLEDGE_MAINTENANCE",
+  "raw_request": "cập nhật đi, tôi duyệt các kiến thức đã học",
+  "approval_source": "OWNER trong chat hiện tại, 01/12/2026; duyệt K37–K41 sau phần rà soát",
+  "objective": "Đồng bộ nguồn, hồ sơ K, skill, tiêu chí soát mắt và store; ghi OWNER_APPROVED tách biệt với thực hành NOT_TESTED.",
+  "allowed_paths": [
+    "shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md",
+    "shared-skills/hoang-dung-bds-video-doc/SKILL.md",
+    "shared-skills/hoang-dung-bds-video-doc/references/nguon-pinterest-da-the-loai-2026-12-01.md",
+    ".codex/studio/knowledge/k37-k41-20261201/**"
+  ],
+  "database_scope": "Chỉ thêm kg_node/kg_edge cho K37–K41 và nguồn/quyết định liên quan; task state dùng codex_events/codex_leases. Không schema, shared events/checkpoints, competency.",
+  "method": "Sao lưu hash; cập nhật nội dung có điều kiện; soát mắt riêng; append-only store bằng API knowledge.py; kiểm truy xuất bằng knowledge.py role và kiểm state bảo vệ.",
+  "out_of_scope": "Không render lab, không sửa runtime/máy kiểm/hook trust/canonical/cấu hình AI khác.",
+  "acceptance": [
+    "Đủ 5 chỗ của vòng học; chỗ máy kiểm ghi soát mắt đúng giới hạn",
+    "Đúng 5 lesson có vai/phạm vi/nguồn/OWNER_APPROVED/NOT_TESTED",
+    "Không nâng competency hay tạo TRANSFERS_TO/VALIDATED_BY giả",
+    "State host khác, schema và tư liệu sản xuất giữ nguyên"
+  ]
+}

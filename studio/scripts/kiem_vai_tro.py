@@ -1,8 +1,8 @@
 """Kiểm bắt buộc MỌI VAI trước khi gửi Dũng (lệnh /luat-bat-buoc, Dũng chốt 28/11/2026).
 
 Đầu vào: vai_tro.json (đặc tả từng cảnh: màu, chữ, phụ đề, SFX, nhạc, chuyển cảnh, lời, che mờ).
-Đầu ra:  kiem_vai_tro.json cạnh đặc tả — ket_qua PASS / CHO_DUYET / FAIL. Hook chan_gui.py chặn gửi khi chưa PASS.
-Nguồn luật: shared-skills/hoang-dung-bds-video-doc/SKILL.md mục 2–4 + MEMORY.md (góp ý Dũng). Mã luật ghi cạnh từng lỗi.
+Đầu ra:  kiem_vai_tro.json cạnh đặc tả — ket_qua PASS / CHO_DUYET / FAIL. Hook `hook_luat.py chan` chặn gửi khi chưa PASS.
+Nguồn luật: shared-skills/hoang-dung-bds-video-doc/SKILL.md mục 2–4 (nguyên văn ở `phan/`) + Preference OWNER (`notebook.py prefs`). Mã luật ghi cạnh từng lỗi.
 
 Chạy:  python studio/scripts/kiem_vai_tro.py <thư mục hoặc vai_tro.json>
        python studio/scripts/kiem_vai_tro.py --tu-kiem
@@ -11,7 +11,7 @@ import hashlib, json, re, sys, time
 from pathlib import Path
 
 FD = Path(r'C:\Users\Admin\Downloads\Tài nguyên edit\Fonts')
-CAM_MAU = {'#2EE6C5': 'Dũng không thích xanh ngọc (MEMORY lần 5)'}
+CAM_MAU = {'#2EE6C5': 'ở job G05 Dũng không thích xanh ngọc — chỉ nhắc, không khoá (Dũng chốt 03/12/2026, TC-20261203-04)'}
 VAI_TRUNG_TINH = {'giong_chinh', 'nhan', 'muc'}  # vai màu không mang cảm xúc riêng
 VAI_FONT = {'so', 'ke', 'thi_tham', 'cam_xuc', 'nhan', 'phu_de'}  # skill mục 3a
 CHUYEN_CAM = {'chop_trang', 'rung'}  # skill mục 4
@@ -34,14 +34,14 @@ def _sang(anh, y_pct):  # trung vị độ sáng dải ±25 px quanh dòng chữ
 
 
 def kiem(spec, goc=Path('.')):
-    loi, cho = [], []
+    loi, cho, nho = [], [], []  # nho: lời nhắc, không đổi kết quả
     def F(ma, s): loi.append(f'[{ma}] {s}')
     loai = spec.get('loai', 'khung')
 
     # ---- MÀU (mục 3 + MEMORY) ----
     tong = {t['hex'].upper(): t for t in spec.get('mau', {}).get('tong', [])}
     for h, t in tong.items():
-        if h in CAM_MAU: F('MAU1', f'{h}: {CAM_MAU[h]}')
+        if h in CAM_MAU: nho.append(f'[MAU1] {h}: {CAM_MAU[h]}')
         if not (t.get('vai') and t.get('nguon')): F('MAU3', f'{h} thiếu vai hoặc nguồn đo')
         if t.get('vai') not in VAI_TRUNG_TINH and not t.get('cam_xuc'): F('MAU3', f'{h} vai {t.get("vai")} chưa gán cảm xúc')
         if t.get('vai') == 'nhan_job' and not t.get('dung_duyet'): cho.append(f'[MAU5] màu nhấn {h} chờ Dũng duyệt')
@@ -160,9 +160,38 @@ def kiem(spec, goc=Path('.')):
             for k in ('khung_cu', 'khung_moi'):
                 if not d.get(k) or not (goc / d[k]).exists(): F('SUA4', f'thay đổi "{d.get("mo_ta")}" thiếu ảnh {k} (khung cũ phải đặt cạnh khung mới)')
 
+    # ---- DÙNG LẠI (policy OWNER-REUSE-20261203 G, TC-20261203-04): dẫn file job khác phải có lời Dũng + điểm yếu + phương án mới ----
+    job = _job(goc)
+    khac = sorted({m.group(1) for s in _chuoi(spec) for m in [re.search(r'studio[\\/]+projects[\\/]+([^\\/]+)[\\/]', s)] if m and m.group(1) != job})
+    dl = spec.get('dung_lai', [])
+    for d in dl:
+        thieu = [k for k in ('loi_dung', 'diem_yeu', 'phuong_an_moi') if not d.get(k)]
+        if thieu: F('DUNGLAI1', f'dùng lại "{d.get("nguon")}" thiếu {", ".join(thieu)}')
+    for j in khac:
+        if not any(j in str(d.get('nguon', '')) for d in dl):
+            F('DUNGLAI1', f'dẫn file của job "{j}" nhưng không có mục dung_lai (lời Dũng chỉ định, điểm yếu, phương án mới)')
+
     kq = 'FAIL' if loi else ('CHO_DUYET' if cho else 'PASS')
     if kq == 'CHO_DUYET' and loai != 'khung': kq = 'FAIL'; loi += cho  # preview/master không được còn việc chờ duyệt
-    return {'ket_qua': kq, 'loi': loi, 'cho_duyet': cho}
+    return {'ket_qua': kq, 'loi': loi, 'cho_duyet': cho, 'nhac_nho': nho}
+
+
+def _chuoi(o):
+    """Mọi chuỗi trong đặc tả (trừ mục dung_lai) để tìm đường dẫn job khác."""
+    if isinstance(o, str): yield o
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            if k != 'dung_lai': yield from _chuoi(v)
+    elif isinstance(o, list):
+        for v in o: yield from _chuoi(v)
+
+
+def _job(goc):
+    parts = Path(goc).resolve().parts
+    low = [x.lower() for x in parts]
+    for i in range(len(low) - 2):
+        if low[i] == 'studio' and low[i + 1] == 'projects': return parts[i + 2]
+    return None
 
 
 def chay(p):
@@ -172,6 +201,7 @@ def chay(p):
     (sp.parent / 'kiem_vai_tro.json').write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding='utf-8')
     print(r['ket_qua'], f'— {len(r["loi"])} lỗi, {len(r["cho_duyet"])} chờ duyệt')
     for s in r['loi'] + r['cho_duyet']: print(' ', s)
+    for s in r['nhac_nho']: print('  nhắc:', s)
     return r['ket_qua']
 
 
@@ -188,7 +218,9 @@ def tu_kiem():
     xau = json.loads(json.dumps(tot)); xau['canh'][1]['chu'][0]['mau'] = '#ECC896'
     r = kiem(xau); assert r['ket_qua'] == 'FAIL' and any('[MAU4]' in s for s in r['loi']), r  # khoá 1 màu cho 2 cảm xúc
     xau = json.loads(json.dumps(tot)); xau['mau']['tong'].append({'hex': '#2ee6c5', 'vai': 'nhan_job', 'cam_xuc': ['x'], 'nguon': 'x'})
-    assert any('[MAU1]' in s for s in kiem(xau)['loi'])
+    r = kiem(xau); assert not any('[MAU1]' in s for s in r['loi']) and any('[MAU1]' in s for s in r['nhac_nho']), r  # chỉ nhắc
+    xau = json.loads(json.dumps(tot)); xau['mau']['tong'][2]['hex'] = '#2EE6C5'; xau['canh'][1]['chu'][0]['mau'] = '#2EE6C5'
+    r = kiem(xau); assert r['ket_qua'] == 'PASS' and r['nhac_nho'], r  # xanh ngọc có số đo + cảm xúc: nhắc, không chặn
     xau = json.loads(json.dumps(tot)); xau['canh'][0]['sfx'] = [{'file': 'Riser.mp3', 't': 16, 'ly_do': 'x', 'gan_voi': 'x', 'dinh_s': 1.4}]
     assert any('[SFX1]' in s for s in kiem(xau)['loi'])
     xau = json.loads(json.dumps(tot)); xau['canh'][0]['t1'] = 9
@@ -230,6 +262,15 @@ def tu_kiem():
         ok = json.loads(json.dumps(de)); ok['sua'].update(dung_duyet=True, sao_luu='bk')
         assert kiem(ok, g)['ket_qua'] == 'PASS', kiem(ok, g)
         ok['sua']['sao_luu'] = 'khong_co'; assert any('[SUA2]' in s for s in kiem(ok, g)['loi'])  # đã duyệt mà chưa sao lưu
+    # DUNGLAI1 (policy OWNER-REUSE-20261203): dẫn file job khác không có lời Dũng → FAIL; có đủ 3 trường → PASS; job hiện tại thì không tính
+    xau = json.loads(json.dumps(tot)); xau['nhac']['file'] = r'C:\x\studio\projects\job_cu\nhac.mp3'
+    assert any('[DUNGLAI1]' in s for s in kiem(xau)['loi'])
+    xau['dung_lai'] = [{'nguon': 'job_cu/nhac.mp3', 'loi_dung': 'dùng lại nhạc job cũ'}]
+    assert sum('[DUNGLAI1]' in s for s in kiem(xau)['loi']) == 1  # thiếu điểm yếu + phương án mới
+    xau['dung_lai'][0].update(diem_yeu='nhịp chậm', phuong_an_moi='nhạc mới 120 BPM để so A/B')
+    assert kiem(xau)['ket_qua'] == 'PASS', kiem(xau)
+    xau = json.loads(json.dumps(tot)); xau['nhac']['file'] = 'studio/projects/job_nay/nhac.mp3'
+    assert kiem(xau, Path('studio/projects/job_nay'))['ket_qua'] == 'PASS'
     print('tự kiểm ok')
 
 

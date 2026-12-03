@@ -1,0 +1,40 @@
+# Hiệu ứng và VFX (R10 thiết kế hiệu ứng, R11 kỹ sư hiệu ứng, R12 VFX/che)
+
+## 1. Cốt lõi
+1. **Hiệu ứng sinh ra từ chuyển động hoặc từ ý của lời, không gắn thêm.** Nhòe tỉ lệ tốc độ; méo/kính khi chữ "xuất hiện từ không khí"; không có hiệu ứng nào chỉ để có.
+2. **Tham số hiệu ứng là một graph.** Blur, displacement, glow đều có vào–đỉnh–ra theo đường cong như mọi thuộc tính (graph-easing.md).
+3. **Che theo vật thật.** Mask đi theo mép vật có trong cảnh (mái, cột, đèn, người); che thông tin riêng tư là bắt buộc (K27: biển số, số nhà, người lạ).
+4. **Cấm:** chớp trắng, rung (K04); mẫu card AI (policy OWNER-VIDEO-STYLE-20261201).
+
+## 2. Bảng kỹ thuật
+| Hiệu ứng | Mục đích | Cách làm | Thông số khởi điểm | Trạng thái |
+|---|---|---|---|---|
+| Nhòe chuyển động theo tốc độ | che khoảng trống khung khi lao nhanh, cảm giác lực | Remotion SVG `feGaussianBlur stdDeviation="sx 0"`, sx = k·tốc độ (transitions.md 3.1) | k ≈ 0,35 | chưa kiểm k |
+| Trộn khung (frame blend) | nhòe tự nhiên khi speed ramp | `graph_ease.py remap` (mặc định trộn) | — | đã kiểm |
+| Nhòe đều | làm mờ nền sau chữ, chuyển cảnh mềm | `ffmpeg -vf gblur=sigma=8` hoặc CSS `blur()` | 4–12 px | đã có lệnh |
+| Nhòe một hướng | whip kiểu nhanh | `ffmpeg -vf dblur=angle=0:radius=20` | radius 10–30 | **chưa kiểm** |
+| Kính/nước trên chữ | chữ hiện như qua kính (pin 1147…) | SVG `feTurbulence` + `feDisplacementMap` | scale 40→0 trong 0,25 s | **chưa kiểm** |
+| Chữ/đồ hoạ sau vật | chiều sâu (K37) | rembg mask hoặc mask tay theo keyframe | — | **chưa kiểm** cho mái |
+| Che riêng tư (K27) | luật | `ffmpeg -vf "split[a][b];[b]crop=W:H:X:Y,gblur=sigma=20[c];[a][c]overlay=X:Y"`; vật chuyển động → toạ độ theo khung (tracking) | sigma ≥ 20 | đã có lệnh (tĩnh) |
+| Vignette nhẹ | dồn mắt vào giữa | `ffmpeg -vf vignette=PI/5` | PI/6–PI/4 | đã có lệnh |
+| Grain | đồng nhất footage khác nguồn | `ffmpeg -vf noise=alls=6:allf=t` | 4–8 | đã có lệnh |
+
+## 3. Cách làm che có chuyển động (R12)
+1. Trích khung đầu/giữa/cuối đoạn có vật cần che.
+2. Ghi toạ độ bbox ở 3–5 keyframe, nội suy tuyến tính theo khung (nếu máy chuyển động mượt) — hoặc theo dõi bằng OpenCV `cv2.TrackerCSRT_create()` (**chưa kiểm** có trong opencv 4.14 contrib của venv).
+3. Áp blur/pixelate theo bbox từng khung; mở rộng bbox 15 % để không hở khi lệch.
+4. Kiểm: trích mỗi 0,2 s qua đoạn, không khung nào lộ chữ số.
+
+## 4. Phối với lớp khác
+- Nhòe chuyển cảnh: đỉnh nhòe = đỉnh tốc độ = đỉnh whoosh (transitions.md).
+- Kính trên chữ: kết thúc hiệu ứng (chữ sắc) đúng lúc từ đó được nói xong âm đầu.
+- Vignette/grain: áp **sau** chỉnh màu (color.md), trước chữ.
+
+## 5. Đo kiểm
+- Khung trích tại đỉnh hiệu ứng cạnh khung mẫu cùng loại.
+- Độ nét vùng chữ sau khi hiệu ứng kết thúc: phương sai Laplacian (`cv2.Laplacian(gray, cv2.CV_64F).var()`) phải về mức của khung không hiệu ứng.
+
+## 6. Nguồn
+- FFmpeg filters doc: `gblur`, `dblur`, `vignette`, `noise`, `overlay`, `crop`, `split`.
+- MDN SVG filter primitives; Adobe AE Help "Frame blending".
+- Pin 1147…: `PHAN_TICH.md` L05; K04, K27, K37.

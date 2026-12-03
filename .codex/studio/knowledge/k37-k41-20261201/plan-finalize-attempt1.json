@@ -1,0 +1,131 @@
+{
+  "context": {
+    "contract": "KNOWLEDGE-K37-K41-20261201",
+    "mode": "KNOWLEDGE_MAINTENANCE",
+    "owner_approved": true
+  },
+  "tasks": [
+    {
+      "id": "baseline",
+      "deps": [],
+      "inputs": [
+        "contract.json",
+        "maintain.py"
+      ],
+      "outputs": [
+        "artifacts/baseline.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "maintain.py",
+        "baseline"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "maintain.py",
+          "check-baseline"
+        ]
+      ]
+    },
+    {
+      "id": "docs",
+      "deps": [
+        "baseline"
+      ],
+      "inputs": [
+        "artifacts/baseline.json",
+        "maintain.py"
+      ],
+      "outputs": [
+        "artifacts/docs.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "maintain.py",
+        "docs"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "maintain.py",
+          "check-docs"
+        ]
+      ]
+    },
+    {
+      "id": "store",
+      "deps": [
+        "docs"
+      ],
+      "inputs": [
+        "artifacts/docs.json",
+        "maintain.py"
+      ],
+      "outputs": [
+        "artifacts/store.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "maintain.py",
+        "store"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "maintain.py",
+          "check-store"
+        ]
+      ]
+    },
+    {
+      "id": "finalize",
+      "deps": [
+        "store"
+      ],
+      "inputs": [
+        "artifacts/store.json",
+        "finalize.py"
+      ],
+      "outputs": [
+        "artifacts/final.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "finalize.py",
+        "finalize"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "finalize.py",
+          "verify"
+        ]
+      ]
+    }
+  ]
+}

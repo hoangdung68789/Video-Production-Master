@@ -1,0 +1,22 @@
+# Số đo màu + âm thanh (do_mau_am.py)
+720x1280 30.0 fps 21.13 s; 4 shot (gộp transition), trung vị 4.03 s, ngắn 3.67, dài 9.33
+cắt thẳng 1; transition nhiều khung 2: 7.43s×2khung, 16.8s×2khung
+kmeans #A7CF68 44%
+kmeans #EFCC78 35%
+kmeans #FCF1DE 19%
+kmeans #DC9E51 1%
+kmeans #10130A 0%
+bao_hoa_TB 109 sang_TB 227 tuong_phan 23
+tempo 99.4 BPM, beat cách 0.604 s, 77 onset mạnh
+cắt gần onset mạnh (±0,3 s): 2/3, lệch trung vị 0.062 s (dương = cắt trước onset)
+khoảng cách cắt → onset mạnh: thật 0.067 s, mốc ngẫu nhiên 0.069 s (onset dày nên ít phân biệt)
+khoảng cách cắt → beat: thật 0.151 s, ngẫu nhiên 0.15 s; lệch có dấu trung vị -0.151 s (dương = cắt trước beat)
+cao_tan 5.17s 22.7x
+cao_tan 7.99s 17.4x
+cao_tan 9.11s 25.4x
+cao_tan 9.98s 21.6x
+cao_tan 12.34s 18.5x
+cao_tan 13.49s 17.9x
+cao_tan 16.32s 17.2x
+cao_tan 17.32s 17.0x
+I -17.0 LUFS, LRA 3.1 LU

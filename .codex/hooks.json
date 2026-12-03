@@ -1,0 +1,14 @@
+{
+  "description": "Studio OS — Codex only. Shared Claude/Antigravity configuration and global checkpoints are untouched. Review this source in /hooks before activation.",
+  "hooks": {
+    "SessionStart": [{"matcher": "startup|resume|clear|compact|fork", "hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20, "additionalContextLimit": 9000}]}],
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20, "additionalContextLimit": 9000}]}],
+    "PreToolUse": [{"matcher": ".+", "hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20}]}],
+    "PostToolUse": [{"matcher": "Bash|apply_patch|Write|Edit", "hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20}]}],
+    "PreCompact": [{"matcher": "manual|auto", "hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20}]}],
+    "PostCompact": [{"matcher": "manual|auto", "hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20}]}],
+    "SubagentStart": [{"hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20, "additionalContextLimit": 9000}]}],
+    "SubagentStop": [{"hooks": [{"type": "command", "command": "\"C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe\" -B -I -X utf8 \"C:/Users/Admin/HDRE AI/Video Production Master/.codex/studio/codex_adapter.py\" hook", "timeout": 20}]}]
+  }
+}

@@ -1,0 +1,12 @@
+PASS: 5 approved reference lessons, roles and explicit visual criteria
+Traceback (most recent call last):
+  File "C:\Users\Admin\HDRE AI\Video Production Master\.codex\studio\knowledge\k37-k41-20261201\validate_final.py", line 81, in <module>
+    {'run':run,'check':check}[sys.argv[1]]()
+  File "C:\Users\Admin\HDRE AI\Video Production Master\.codex\studio\knowledge\k37-k41-20261201\validate_final.py", line 45, in run
+    verify_behavior()
+  File "C:\Users\Admin\HDRE AI\Video Production Master\.codex\studio\knowledge\k37-k41-20261201\validate_final.py", line 20, in verify_behavior
+    m.check_store()
+  File "C:\Users\Admin\HDRE AI\Video Production Master\.codex\studio\knowledge\k37-k41-20261201\maintain.py", line 259, in check_store
+    assert sha(enc(current[t]).encode())==h, 'Shared table changed: '+t
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Shared table changed: leases

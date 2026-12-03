@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "signature": "c2ae0001575132b80d1a90b5e2de175f85f503a1f3190598362a9ae26841c332",
+  "outputs": {
+    "artifacts/docs.json": "def655c4693cf41f7809cc26ee5ad0ad181a4e3b3a35a8f490efbd0a82660510"
+  },
+  "check_count": 1,
+  "log": "state\\logs\\docs-1796138967549078400.log",
+  "timestamp_ns": 1796138967886740400
+}

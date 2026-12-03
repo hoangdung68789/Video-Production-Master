@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "files": {
+    "shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md": "a2b9eb09df6a95d73f6164db75d386bd5b6e1dd766999c9b728fb375a2db742a",
+    "shared-skills/hoang-dung-bds-video-doc/SKILL.md": "37e1462cb5939edf99f705072eaa30d9765d0de392df2a746116efc6e5fa49fa",
+    "shared-skills/hoang-dung-bds-video-doc/references/nguon-pinterest-da-the-loai-2026-12-01.md": "722b2eeb0cb83b65fe71c38732563f221a745a0db8837b8c21556f23505e5b2f",
+    ".codex/studio/codex_adapter.py": "f77df01a28478a70fd71874f7d66fe08b16b17a14a7edf6199e7914f6f5432ac",
+    ".codex/studio/test_codex_adapter.py": "b5fe559a044def15fce849ad7a707dbbc2957d675db806e58903e7070cbd962a",
+    ".codex/skills/studio-os-codex/SKILL.md": "d13e391160d6df2b4b869766df04c85e7b9fb163fd6d3d5addfc2468fce3b557"
+  },
+  "owner_approval": "OWNER_APPROVED",
+  "application_validation": "NOT_TESTED",
+  "shared_runtime_changed": false,
+  "competency_promoted": false,
+  "codex_reference_roles": 9,
+  "line_endings_preserved": "LF for shared tracked docs",
+  "recovery_note": "Original finalize changed its input contract; restored the exact original contract, retained original output/log, verified existing changes without replay.",
+  "retrieval_scope": "Codex-only read support for approved reference_lessons; no guard, hook trust or shared runtime change."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "signature": "2b7cf157bf45453736e06eec288c4ad2715bc6dcd2bb6b7ea7a4639c544d0cc9",
+  "outputs": {
+    "artifacts/baseline.json": "36a1c90a839fd67fafd3f81a1703d24b0f37cd515866fc3f8cfda8df7c97da3b"
+  },
+  "check_count": 1,
+  "log": "state\\logs\\baseline-1796138966787379300.log",
+  "timestamp_ns": 1796138967363537900
+}

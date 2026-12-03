@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "baseline": "concurrent-baseline.json",
+  "external_delta_documented": true,
+  "protected_files": 485,
+  "preserved_event_rows": 141,
+  "schema_additions": [],
+  "errors": []
+}
+{"status": "IMPLEMENTED_HOST_ACTIVATION_PENDING", "checks": 9, "adapter_tests": 39, "runtime_tests": 122, "roles": 29, "preferences": 29, "native_hooks": "pending OWNER trust"}

@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "signature": "05b310fcd240a914cc59e9e935c410162648201a2662fdd65bf4b9c98da846bc",
+  "outputs": {
+    "artifacts/verification.json": "71b17c8555b67818866127dda4e9704964d8a5db02ac62a33194cd8ce2983c7a",
+    "artifacts/test-report.txt": "8cea9378d6bf3c4917b25cc9e026378336d577e463e7f9cfff85c7d610cc30c4",
+    "artifacts/install-manifest.json": "22282f05cffbcf23667ff86dd0198864da7f2e00d1361d7a881e95663858a56e"
+  },
+  "check_count": 1,
+  "log": "state\\logs\\verify_codex_p0-1796137546758301400.log",
+  "timestamp_ns": 1796137572469531300
+}

@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-28T23:04:03+0700",
+  "ts": "2026-12-03T23:27:30+0700",
   "os": "win32",
   "python": "3.12.10",
   "features": {
@@ -61,7 +61,7 @@
     },
     "py_PIL": {
       "status": "READY",
-      "detail": "13.0.0"
+      "detail": "12.3.0"
     },
     "py_jsonschema": {
       "status": "READY",

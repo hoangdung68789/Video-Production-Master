@@ -1,0 +1,45 @@
+test_canonical_drift_is_rejected (__main__.AdapterTests.test_canonical_drift_is_rejected) ... ok
+test_canonical_reconstruct_cannot_write_via_read_allowlist (__main__.AdapterTests.test_canonical_reconstruct_cannot_write_via_read_allowlist) ... ok
+test_checkpoint_does_not_auto_clear_recovery (__main__.AdapterTests.test_checkpoint_does_not_auto_clear_recovery) ... ok
+test_checkpoint_failure_requires_recovery (__main__.AdapterTests.test_checkpoint_failure_requires_recovery) ... ok
+test_checkpoint_recovers_exact_goal_decision_next_action (__main__.AdapterTests.test_checkpoint_recovers_exact_goal_decision_next_action) ... ok
+test_codex_event_tables_enforce_append_only (__main__.AdapterTests.test_codex_event_tables_enforce_append_only) ... ok
+test_codex_notes_do_not_trigger_claude_recovery_conflict (__main__.AdapterTests.test_codex_notes_do_not_trigger_claude_recovery_conflict) ... ok
+test_compact_requires_recovery_before_write (__main__.AdapterTests.test_compact_requires_recovery_before_write) ... ok
+test_concurrent_claim_has_one_winner (__main__.AdapterTests.test_concurrent_claim_has_one_winner) ... ok
+test_conditional_reference_lessons_do_not_become_verified_or_cross_project (__main__.AdapterTests.test_conditional_reference_lessons_do_not_become_verified_or_cross_project) ... ok
+test_done_without_evidence_is_rejected (__main__.AdapterTests.test_done_without_evidence_is_rejected) ... ok
+test_evidence_drift_is_rejected (__main__.AdapterTests.test_evidence_drift_is_rejected) ... ok
+test_expired_lease_blocks_note (__main__.AdapterTests.test_expired_lease_blocks_note) ... ok
+test_foreign_workspace_hook_is_inert (__main__.AdapterTests.test_foreign_workspace_hook_is_inert) ... ok
+test_global_preference_write_is_rejected (__main__.AdapterTests.test_global_preference_write_is_rejected) ... ok
+test_handoff_is_atomic_and_fences_old_writer (__main__.AdapterTests.test_handoff_is_atomic_and_fences_old_writer) ... ok
+test_handoff_rolls_back_on_event_failure (__main__.AdapterTests.test_handoff_rolls_back_on_event_failure) ... ok
+test_hook_denial_has_native_codex_shape (__main__.AdapterTests.test_hook_denial_has_native_codex_shape) ... ok
+test_missing_store_never_creates_database (__main__.AdapterTests.test_missing_store_never_creates_database) ... ok
+test_multi_file_patch_cannot_hide_protected_target (__main__.AdapterTests.test_multi_file_patch_cannot_hide_protected_target) ... ok
+test_note_after_checkpoint_requires_reconciliation (__main__.AdapterTests.test_note_after_checkpoint_requires_reconciliation) ... ok
+test_other_writer_cannot_take_live_task (__main__.AdapterTests.test_other_writer_cannot_take_live_task) ... ok
+test_own_scoped_patch_allowed_without_granting_host_permission (__main__.AdapterTests.test_own_scoped_patch_allowed_without_granting_host_permission) ... ok
+test_patch_to_other_host_is_rejected_even_with_scope (__main__.AdapterTests.test_patch_to_other_host_is_rejected_even_with_scope) ... ok
+test_path_escape_and_symlink_are_rejected (__main__.AdapterTests.test_path_escape_and_symlink_are_rejected) ... ok
+test_production_scope_is_not_opened_by_adapter (__main__.AdapterTests.test_production_scope_is_not_opened_by_adapter) ... ok
+test_read_only_queries_cannot_write (__main__.AdapterTests.test_read_only_queries_cannot_write) ... ok
+test_read_shell_allowed (__main__.AdapterTests.test_read_shell_allowed) ... ok
+test_readonly_isolation_helper_allowed_but_rebaseline_denied (__main__.AdapterTests.test_readonly_isolation_helper_allowed_but_rebaseline_denied) ... ok
+test_release_stops_automatic_checkpointing (__main__.AdapterTests.test_release_stops_automatic_checkpointing) ... ok
+test_rg_external_hostname_command_is_denied (__main__.AdapterTests.test_rg_external_hostname_command_is_denied) ... ok
+test_shared_schema_and_other_host_state_unchanged (__main__.AdapterTests.test_shared_schema_and_other_host_state_unchanged) ... ok
+test_shell_injection_python_and_git_mutation_are_denied (__main__.AdapterTests.test_shell_injection_python_and_git_mutation_are_denied) ... ok
+test_stale_fencing_token_is_rejected (__main__.AdapterTests.test_stale_fencing_token_is_rejected) ... ok
+test_startup_context_reads_real_prefs_without_writing (__main__.AdapterTests.test_startup_context_reads_real_prefs_without_writing) ... ok
+test_stop_and_precompact_checkpoint_only_codex_events (__main__.AdapterTests.test_stop_and_precompact_checkpoint_only_codex_events) ... ok
+test_unbound_session_cannot_patch (__main__.AdapterTests.test_unbound_session_cannot_patch) ... ok
+test_unknown_mcp_write_is_denied (__main__.AdapterTests.test_unknown_mcp_write_is_denied) ... ok
+test_unrelated_host_event_does_not_invalidate_scoped_recovery (__main__.AdapterTests.test_unrelated_host_event_does_not_invalidate_scoped_recovery) ... ok
+test_wrong_ack_cannot_clear_recovery (__main__.AdapterTests.test_wrong_ack_cannot_clear_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 4.711s
+
+OK

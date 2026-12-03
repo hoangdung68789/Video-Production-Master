@@ -1,0 +1,161 @@
+{
+  "context": {
+    "contract": "KNOWLEDGE-K37-K41-20261201",
+    "mode": "KNOWLEDGE_MAINTENANCE",
+    "owner_approved": true
+  },
+  "tasks": [
+    {
+      "id": "baseline",
+      "deps": [],
+      "inputs": [
+        "contract.json",
+        "maintain.py"
+      ],
+      "outputs": [
+        "artifacts/baseline.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "maintain.py",
+        "baseline"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "maintain.py",
+          "check-baseline"
+        ]
+      ]
+    },
+    {
+      "id": "docs",
+      "deps": [
+        "baseline"
+      ],
+      "inputs": [
+        "artifacts/baseline.json",
+        "maintain.py"
+      ],
+      "outputs": [
+        "artifacts/docs.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "maintain.py",
+        "docs"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "maintain.py",
+          "check-docs"
+        ]
+      ]
+    },
+    {
+      "id": "store",
+      "deps": [
+        "docs"
+      ],
+      "inputs": [
+        "artifacts/docs.json",
+        "maintain.py"
+      ],
+      "outputs": [
+        "artifacts/store.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "maintain.py",
+        "store"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "maintain.py",
+          "check-store"
+        ]
+      ]
+    },
+    {
+      "id": "finalize_v2",
+      "deps": [
+        "store"
+      ],
+      "inputs": [
+        "artifacts/store.json",
+        "resume_finalize.py",
+        "finalize.py"
+      ],
+      "outputs": [
+        "artifacts/final-v2.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "resume_finalize.py"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "resume_finalize.py"
+        ]
+      ]
+    },
+    {
+      "id": "validation",
+      "deps": [
+        "finalize_v2"
+      ],
+      "inputs": [
+        "artifacts/final-v2.json",
+        "validate_final_v2.py"
+      ],
+      "outputs": [
+        "artifacts/validation.json"
+      ],
+      "run": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "validate_final_v2.py",
+        "run"
+      ],
+      "checks": [
+        [
+          "python",
+          "-B",
+          "-X",
+          "utf8",
+          "validate_final_v2.py",
+          "check"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "video": "studio\\knowledge\\mau-da-phan-tich\\127578601938602641\\video.mp4",
+ "kich_thuoc": "720x1280",
+ "fps": 30.0,
+ "dai": 16.0,
+ "so_shot": 12,
+ "shot_tv": 1.17,
+ "shot_min": 0.33,
+ "shot_max": 2.8,
+ "cat_thang": 7,
+ "chuyen_nhieu_khung": [
+  [
+   1.03,
+   3
+  ],
+  [
+   5.13,
+   11
+  ],
+  [
+   8.27,
+   8
+  ],
+  [
+   11.0,
+   8
+  ]
+ ],
+ "mau": {
+  "cum": [
+   [
+    "#440007",
+    0.36
+   ],
+   [
+    "#160001",
+    0.3
+   ],
+   [
+    "#7E0219",
+    0.22
+   ],
+   [
+    "#C13C56",
+    0.09
+   ],
+   [
+    "#DAB7BB",
+    0.03
+   ]
+  ],
+  "bao_hoa": 238,
+  "sang": 83,
+  "tuong_phan": 60
+ },
+ "am": {
+  "co_am": true,
+  "tempo": 136.0,
+  "so_beat": 30,
+  "beat_cach": 0.441,
+  "onset_manh": 42,
+  "cao_tan": [
+   [
+    2.76,
+    6.6
+   ],
+   [
+    5.17,
+    5.8
+   ],
+   [
+    6.37,
+    6.4
+   ],
+   [
+    7.59,
+    5.9
+   ],
+   [
+    8.85,
+    5.7
+   ],
+   [
+    10.04,
+    7.1
+   ],
+   [
+    10.59,
+    14.6
+   ],
+   [
+    11.1,
+    5.8
+   ]
+  ],
+  "I": -14.9,
+  "LRA": 3.8,
+  "cat_gan_onset": 10,
+  "cat_tong": 11,
+  "lech_cat_onset_tv": 0.056,
+  "kc_that": 0.087,
+  "kc_ngau_nhien": 0.109,
+  "beat_that": 0.101,
+  "beat_ngau_nhien": 0.129,
+  "lech_beat_tv": -0.07
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "MIG-20261201-02-CODEX-P0",
+  "mode": "SYSTEM_CHANGE",
+  "owner_request": "ok thực hiện gói tích hợp, tuy nhiên tôi muốn việc này chỉ dành riêng cho codex, không xâm phạm đến claude hoặc antigravity",
+  "authorization": {"source": "current Codex chat: explicit OWNER instruction", "machine_authenticated_receipt": false, "scope": "Codex P0 only", "expiry": "on P0 delivery or revocation"},
+  "allowed_paths": [".codex/**"],
+  "shared_store_exception": "Add only codex_events and codex_leases plus their append-only constraints in the existing studio.db. Only write Codex state there. Do not alter existing table/trigger definitions, rows or sequences; no global events, leases, checkpoints, sessions, recovery, knowledge promotion, permit issuance or shared notebook rendering.",
+  "isolation_design_reason": "The existing Claude recovery checks every global event, including namespaced events. Separate Codex tables in the same authoritative DB avoid triggering recovery conflicts in other hosts. This is an additive host adapter, not another canonical store.",
+  "protected": ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "MEMORY.md", ".claude/**", ".agents/**", "shared-skills/**", "studio/os/**", "studio/runtime/**", "studio/state/SESSION_NOTEBOOK.md", "studio/state/journal.jsonl", "studio/projects/**"],
+  "acceptance": ["canonical integrity", "protected file and old DB row preservation", "scoped recovery and atomic handoff fixtures", "stale lease/hash/scope rejection", "actual shared preference and role retrieval"],
+  "rollback": "Disable only these hooks in /hooks. Restore/remove only paths listed in the Codex manifest. Preserve scoped events as history. Never restore the shared DB backup over later work.",
+  "remaining": ["native hook trust and live lifecycle canary", "P1 professional labs and production pilot"]
+}

@@ -1,0 +1,7 @@
+PASS  Hash 12 file khớp MANIFEST
+PASS  Ghép 28 khối nguồn = bản gốc (sha256 2250b572bc450236…, 3854 dòng): không mất, không thừa, không đổi chữ nào
+PASS  Mọi ID nằm trong phạm vi của 18 họ ID đã đăng ký
+PASS  Mọi tham chiếu "mục N" / "mục N.M" trỏ tới mục có thật
+PASS  Link nội bộ giữa các module đều tồn tại
+
+KẾT QUẢ: PASS (pass=5, fail=0, warn=0)

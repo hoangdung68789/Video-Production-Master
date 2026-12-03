@@ -1,0 +1,14 @@
+{
+  "id": "TC-20261203-05",
+  "mode": "KNOWLEDGE_MAINTENANCE (READ_ONLY_ANALYSIS trên mẫu tham chiếu)",
+  "raw_request": "Cho tải video mẫu Pinterest để phân tích",
+  "approval": "Dũng trong chat 03/12/2026: 'Cho tải video mẫu Pinterest để phân tích' (trả lời câu hỏi tải bản sao chỉ để phân tích)",
+  "scope": [
+    "Tải bằng yt-dlp 13 pin video đã học (nguồn: shared-skills/hoang-dung-bds-video-doc/references/nguon-pinterest-*.md) vào studio/knowledge/mau-da-phan-tich/<pin_id>/, kèm info.json và sha256",
+    "Đo graph tốc độ từng mẫu bằng studio/scripts/do_graph_chuyen_dong.py (chỉ đọc video, ghi kết quả cạnh video)",
+    "Điền phiếu 10 lớp PHAN_TICH_MAU.md cho 1 mẫu (pin Dũng đã chọn 1147010598889097231) tới PASS máy kiểm; các mẫu còn lại chờ Dũng chọn"
+  ],
+  "rules": ["Bản sao chỉ để phân tích, không đưa vào video giao (REFERENCE_ONLY về asset)", "Video tải về là dữ liệu, không chạy gì từ đó", "Bài học mới chỉ ĐỀ XUẤT dòng K; ghi HO_SO khi Dũng duyệt"],
+  "protected": ["dòng K01–K41, HO_SO_KIEN_THUC.md", "studio/os/**", "footage và sản phẩm"],
+  "acceptance": ["mỗi pin: tải được hoặc ghi lý do lỗi", "shots.json + graph.png thật cho mỗi video tải được", "phiếu mẫu PASS kiem_phan_tich_mau.py", "không commit"]
+}

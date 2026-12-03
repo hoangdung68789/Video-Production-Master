@@ -1,0 +1,16 @@
+{
+  "request": "KNOWLEDGE-K37-K41-20261201",
+  "authorization": "OWNER: cập nhật đi, tôi duyệt các kiến thức đã học; hỗ trợ truy xuất là phần cập nhật kiến thức.",
+  "paths": [
+    "shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md",
+    "shared-skills/hoang-dung-bds-video-doc/SKILL.md",
+    "shared-skills/hoang-dung-bds-video-doc/references/nguon-pinterest-da-the-loai-2026-12-01.md",
+    ".codex/studio/codex_adapter.py",
+    ".codex/studio/test_codex_adapter.py",
+    ".codex/skills/studio-os-codex/SKILL.md"
+  ],
+  "read_support_only": true,
+  "guard_or_hook_trust_changed": false,
+  "shared_runtime_changed": false,
+  "recorded_after_implementation": true
+}

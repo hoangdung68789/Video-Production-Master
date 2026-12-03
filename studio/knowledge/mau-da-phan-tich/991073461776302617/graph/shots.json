@@ -1,0 +1,39 @@
+{
+ "video": "studio/knowledge/mau-da-phan-tich/991073461776302617//video.mp4",
+ "fps": 60.0,
+ "shots": [
+  {
+   "shot": 0,
+   "tu": 0.0,
+   "den": 36.433,
+   "toc_do_tb": 11.69,
+   "toc_do_dinh": 96.24,
+   "dinh_tai": 12.933,
+   "nhan_toc_do": "nhanh_cham_nhanh",
+   "zoom_tb": -0.21,
+   "nhan_zoom": "nhanh_cham_nhanh"
+  },
+  {
+   "shot": 1,
+   "tu": 36.45,
+   "den": 36.45,
+   "toc_do_tb": 0.0,
+   "toc_do_dinh": 0.0,
+   "dinh_tai": null,
+   "nhan_toc_do": "qua_ngan",
+   "zoom_tb": 0.0,
+   "nhan_zoom": "qua_ngan"
+  },
+  {
+   "shot": 2,
+   "tu": 36.467,
+   "den": 36.467,
+   "toc_do_tb": 0.0,
+   "toc_do_dinh": 0.0,
+   "dinh_tai": null,
+   "nhan_toc_do": "qua_ngan",
+   "zoom_tb": 0.0,
+   "nhan_zoom": "qua_ngan"
+  }
+ ]
+}

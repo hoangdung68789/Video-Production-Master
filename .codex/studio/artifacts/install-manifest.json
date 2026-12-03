@@ -1,0 +1,25 @@
+{
+  "contract": "MIG-20261201-02-CODEX-P0",
+  "file_hashes": {
+    ".codex/hooks.json": "a64a401613ecd2f7bfc70658b68f6838e309f5d879195ffbe77701394b806794",
+    ".codex/skills/studio-os-codex/SKILL.md": "afcb6a41361b6b1eb275273e049d668c4bd5e6f11696cabe1a75ede2a290ac13",
+    ".codex/studio/codex_adapter.py": "c008a0b38cfd7ffbc0429f2608a2c5949cc09fd271b9fa17fb0bbda2a1560677",
+    ".codex/studio/codex_host_profile.json": "f41a9244daacb920aeb033b1dfa99c3f7aaffa11ff0fdc155a6d6a418fc4b264",
+    ".codex/studio/finalize_installation.py": "455188f6fc4489d1aa670ddd167fb7a24c72ce0125dc719405e9c4dc74f3e978",
+    ".codex/studio/integration/concurrent-baseline.json": "1b1b46153b325a458c049e3416d74a7b07ffd2826b2c457bb644455b42aabacc",
+    ".codex/studio/integration/concurrent-observation.json": "30e82539b71a86a0ba3c8980826582aad1adbbd1fa10d42bee1be71a051e1a6c",
+    ".codex/studio/integration/contract.json": "6c0d0b5ebc0f64efc7727b54a8d14ab5796d7bd9d21f40bdaf2040c1a4587f56",
+    ".codex/studio/integration/shared-before.sqlite-shm": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb",
+    ".codex/studio/integration/shared-before.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    ".codex/studio/isolation.py": "0519579f5a7241acbbcb62a0da1c03fd8a3d80c3993b04cc3cef33580a7ab8b3",
+    ".codex/studio/plan.json": "adf4c93eaacfffae433f222f441922c390638719e30c8ba956f145e07788cde1",
+    ".codex/studio/test_codex_adapter.py": "a6569eb4caf2ccad3bcb819f9c30ae047b7e2f4c61f48378ef04c891de39fb8c",
+    ".codex/studio/verify_installation.py": "fb60585dfd82ba590041383f543877791bb539ffc3453e366eb811da707cefef",
+    ".codex/STUDIO_CODEX.md": "a7e9f0cd5631b9ae0552ecbcfd19aecf102eae1ecbf99d7676d4c49f8ade0ae7"
+  },
+  "reports": {
+    ".codex/studio/artifacts/verification.json": "71b17c8555b67818866127dda4e9704964d8a5db02ac62a33194cd8ce2983c7a",
+    ".codex/studio/artifacts/test-report.txt": "8cea9378d6bf3c4917b25cc9e026378336d577e463e7f9cfff85c7d610cc30c4"
+  },
+  "rollback": "Disable this Codex hook source first; never remove or restore shared host files or database."
+}

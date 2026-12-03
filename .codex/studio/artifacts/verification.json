@@ -1,0 +1,78 @@
+{
+  "contract": "MIG-20261201-02-CODEX-P0",
+  "created_utc": "2026-12-01T15:06:12.271883+00:00",
+  "status": "IMPLEMENTED_HOST_ACTIVATION_PENDING",
+  "native_hook_status": "PENDING_OWNER_REVIEW_TRUST_AND_LIVE_CANARY",
+  "checks": [
+    {
+      "name": "Codex adapter fixtures",
+      "status": "PASS",
+      "test_count": 39,
+      "exit_code": 0
+    },
+    {
+      "name": "Shared runtime regression",
+      "status": "PASS",
+      "test_count": 122,
+      "exit_code": 0
+    },
+    {
+      "name": "Canonical integrity",
+      "status": "PASS",
+      "test_count": null,
+      "exit_code": 0
+    },
+    {
+      "name": "Routing skill validation",
+      "status": "PASS",
+      "test_count": null,
+      "exit_code": 0
+    },
+    {
+      "name": "Actual shared role retrieval",
+      "status": "PASS",
+      "count": 29,
+      "competency": "UNASSESSED where no evidence record exists",
+      "promotion_performed": false
+    },
+    {
+      "name": "Actual shared preference retrieval",
+      "status": "PASS",
+      "count": 29
+    },
+    {
+      "name": "Configured hook subprocess fixtures",
+      "status": "PASS",
+      "count": 2,
+      "native_host_invocation": false,
+      "note": "stdin fixtures only; exact command tested; native trust untouched"
+    },
+    {
+      "name": "Consistent SQLite backup restore fixture",
+      "status": "PASS",
+      "event_rows": 140
+    },
+    {
+      "name": "Other-host isolation",
+      "status": "PASS",
+      "baseline": "concurrent-baseline.json",
+      "external_delta_documented": true,
+      "protected_files": 485,
+      "preserved_event_rows": 141,
+      "schema_additions": [],
+      "errors": []
+    }
+  ],
+  "production_verified": false,
+  "professional_mastery_claimed": false,
+  "unverified": [
+    "native lifecycle/compact invocation on this desktop host",
+    "effective reasoning effort",
+    "whole-host enforcement",
+    "P1 professional labs and actual production pilot"
+  ],
+  "sources": [
+    "https://learn.chatgpt.com/docs/hooks",
+    "https://learn.chatgpt.com/docs/build-skills"
+  ]
+}

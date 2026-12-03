@@ -1,0 +1,16 @@
+{
+  "host": "Codex desktop / local CLI",
+  "cli_observed": "0.172.0",
+  "scope": "this workspace; Codex only",
+  "source_of_truth": {"canonical": "studio/os", "manifest_sha256": "2856d0e6a0df53eb0732ff7f927d14fc1c38ab9e5a0c75b5a9adbea4a114a637", "state": "studio/state/ledger/studio.db"},
+  "effective_model": "UNVERIFIED until a live hook provides model metadata",
+  "effective_effort": "UNVERIFIED; config defaults are not runtime attestation",
+  "roles": {"lead": "OWNER-selected Codex, responsible for the assigned task", "production": "only activated specialties from R01-R29", "review": "separate invocation/snapshot when authorized; no self-acceptance"},
+  "state_adapter": {"shared_read_tables": ["events", "role_dossier", "competency", "kg_node", "kg_edge"], "own_tables": ["codex_events", "codex_leases"], "namespace": "codex:", "schema_additions": "two Codex tables and append-only constraints only", "existing_schema_altered": false, "global_checkpoints": false, "shared_notebook_render": false, "other_host_rows": "read only"},
+  "skill_loading": "SessionStart/UserPromptSubmit context routes to .codex/skills/studio-os-codex/SKILL.md; no shared discovery configuration changed",
+  "native_hook_status": "PENDING_OWNER_HOOK_TRUST_AND_LIVE_CANARY",
+  "coverage": "guardrails on covered tool paths; not a sandbox or approval authenticator",
+  "production_status": "NOT_AUTHORIZED_BY_P0; P1 labs/pilot remain separate",
+  "shared_runtime_edits": false,
+  "global_configuration_edits": false
+}

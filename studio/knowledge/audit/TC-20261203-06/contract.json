@@ -1,0 +1,17 @@
+{
+  "id": "TC-20261203-06",
+  "mode": "KNOWLEDGE_MAINTENANCE + SYSTEM_CHANGE (skill)",
+  "raw_request": "Hãy tìm hiểu các loại graph và cách sử dụng, mục đích sử dụng và cách tùy biến ... lập ra kĩ thuật dựng chuyên môn bằng skill. Không chỉ riêng danh mục này ... áp dụng cho các danh mục vai trò khác ... Trong các mẫu video tham chiếu, hãy phân tích rõ bố cục video, tổng số lớp và vai trò của từng lớp ... viết theo kiểu 'Làm sao để có kỹ thuật dựng video giống mẫu tham chiếu' ... 5. tạo skill liên quan để hướng dẫn AI và sub-agents ... vẫn giữ các chỉnh sửa đã làm",
+  "approval": "Yêu cầu trực tiếp của Dũng trong chat 03/12/2026 (lập skill kỹ thuật dựng, cải thiện mục 5)",
+  "scope": [
+    "Nghiên cứu graph từ tài liệu gốc (Adobe, Remotion, GSAP) bằng trình duyệt tích hợp; ghi nguồn",
+    "studio/scripts/graph_ease.py: thư viện đường cong (cubic-bezier, spring, back, elastic, bounce, steps) + time remap speed ramp; test bằng render tổng hợp rồi đo lại bằng do_graph_chuyen_dong.py",
+    "Skill mới .claude/skills/ky-thuat-dung/: SKILL.md (quy trình dựng lại mẫu) + references/ theo vai: graph, nhịp cắt, chuyển cảnh, chữ-caption, motion-icon, hiệu ứng-VFX, màu, âm thanh, phối hợp lớp",
+    "Nâng phiếu PHAN_TICH_MAU.md + máy kiểm: thêm Ngăn xếp lớp, Công thức dựng lại, Cốt lõi; sửa test",
+    "Phân tích lại mẫu pin 1147010598889097231 theo kiểu cách làm; các mẫu khác làm tiếp theo thứ tự",
+    "hook_luat.py agent: chèn đường dẫn file kỹ thuật theo mã vai; router video-studio + THE_LUAT trỏ skill"
+  ],
+  "keep": ["mọi sửa đổi TC-02..05 giữ nguyên"],
+  "protected": ["studio/os/**", "skill sinh tự động studio-* (nguồn ELITE)", "dòng K01–K41 (không thêm dòng K khi Dũng chưa duyệt 3 bài học)", "footage, sản phẩm"],
+  "acceptance": ["mỗi kỹ thuật có: mục đích, khi dùng, thông số, cách làm bằng công cụ có thật, cách tuỳ biến, cách đo kiểm, nguồn", "graph_ease test PASS gồm vòng đo lại", "phiếu mẫu PASS máy kiểm mới", "verify/smoke/test PASS", "không commit"]
+}

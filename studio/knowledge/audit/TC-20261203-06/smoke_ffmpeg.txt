@@ -1,0 +1,17 @@
+# Chạy thử lệnh FFmpeg trong .claude/skills/ky-thuat-dung/references (03/12/2026, video tự sinh testsrc2/mandelbrot/sine, không dùng job cũ)
+OK zoompan smoothstep (graph.md 3.3) -> 2.0 s; do_graph_chuyen_dong: zoom cham_nhanh_cham TB 13.22 %/s
+OK xfade slideleft 0.2 s (chuyen-canh.md 3.2) -> 5.8 s = 3+3-0.2
+OK gblur+dblur+vignette+noise (hieu-ung-vfx.md)
+OK che rieng tu split/crop/gblur/overlay (hieu-ung-vfx.md)
+OK eq+curves+colorbalance (mau.md 3.2)
+OK adelay+amix normalize=0 (am-thanh.md 3.3)
+OK sidechaincompress ducking (am-thanh.md 3.4)
+OK loudnorm luot 1 (am-thanh.md 3.5)
+OK vidstabdetect/vidstabtransform (footage-phuc-hoi.md 3.2)
+OK crop khung doc 9:16 (footage-phuc-hoi.md 3.3)
+OK rotate thang duong doc (footage-phuc-hoi.md 3.4)
+OK silencedetect (bien-tap-loi.md 2.2)
+OK select/aselect cat loi (bien-tap-loi.md 2.4) -> 1.567 s thay vi 1.5 s: between lay ca khung bien (da ghi vao file)
+OK xuat master (xuat-soat.md 2.1) -> LOI PHAT HIEN: color_primaries=unknown; sua bang setparams -> bt709/bt709/bt709 (da sua file)
+OK blackdetect+freezedetect (xuat-soat.md 2.2)
+Chua chay: lenh Remotion trong chuyen-canh/chu-caption/motion-icon/animation (danh dau "chua kiem" trong file), rembg, faster_whisper, feDisplacementMap.

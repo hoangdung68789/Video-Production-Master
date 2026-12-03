@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "baseline": "concurrent-baseline.json",
+  "external_delta_documented": true,
+  "protected_files": 485,
+  "preserved_event_rows": 141,
+  "schema_additions": [],
+  "errors": []
+}
+{
+  "status": "PASS",
+  "baseline": "concurrent-baseline.json",
+  "external_delta_documented": true,
+  "protected_files": 485,
+  "preserved_event_rows": 141,
+  "schema_additions": [
+    "codex_events",
+    "codex_events_no_delete",
+    "codex_events_no_update",
+    "codex_leases",
+    "sqlite_autoindex_codex_leases_1"
+  ],
+  "errors": []
+}
+{"installation": "IMPLEMENTED", "protected_files": 485, "shared_events_preserved": 141, "codex_checkpoint_event": 14, "native_hooks": "pending OWNER trust"}

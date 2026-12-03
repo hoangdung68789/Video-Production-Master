@@ -1,0 +1,49 @@
+{
+  "id": "TC-20261203-02",
+  "revision": 1,
+  "mode": "SYSTEM_CHANGE + KNOWLEDGE_MAINTENANCE + CONTEXT_MAINTENANCE",
+  "raw_request": "làm hợp đồng riêng và sửa theo các đề xuất của bạn ... mỗi lần tôi bắt đầu phiên mới hay resume đều phải hướng dẫn lại cho AI và sub-agents ... AI không sử dụng tôi cung cấp mà tự làm theo ý mình ... không bị mắc lại lỗi từng sai và bỏ sót thông tin cách dựng ... các AI và sub-agents có kỹ thuật dựng thật và phải review trước khi giao cho tôi bản cuối",
+  "assumption_rev1": "Giữ dòng @studio/os/01_CORE.md trong CLAUDE.md vì verify_studio_os.py bootstrap bắt buộc (dòng 237) và module CORE ghi 'nạp mỗi phiên'. Bỏ CORE khỏi nạp tự động = sửa canonical = migration riêng, không nằm trong hợp đồng này.",
+  "phases": {
+    "P1_gon_chi_dan_va_khoi_dong": [
+      "studio/os-ngoai: tạo studio/THE_LUAT.md (≤3.000 ký tự): luật cứng + bảng vai R01–R29 một dòng mỗi vai + chỉ đường tầng 1",
+      "CLAUDE.md ≤3.000 ký tự: giữ @01_CORE, bỏ @HO_SO_KIEN_THUC, trỏ THE_LUAT; verify bootstrap phải PASS",
+      "HO_SO_KIEN_THUC.md ≤8.000: mỗi mã K 1 dòng ≤200 ký tự; phần lịch sử/nguồn dời sang references/",
+      ".claude/skills/video-studio/SKILL.md ≤6.000; sửa 3 đường dẫn chết (loi-da-gap.md, media/KICH_BAN_ban4_goc.md, media/TIEN_DO_21-11_goc.md)",
+      ".claude/skills/luat-bat-buoc/SKILL.md: sửa đường dẫn chết chan_gui.py; gọn theo trần",
+      "shared-skills/hoang-dung-bds-video-doc/SKILL.md: tách theo vai, file chính ≤8.000, nội dung giữ đủ ở file con",
+      "Nội dung lịch sử (lần 4/5, 122.1C, kb60, tên hệ cũ) → studio/knowledge/archive/ (không nạp)",
+      "Preference trùng (#38=#61; #39,#40,#62): đánh dấu superseded qua API notebook.py; nếu API không có lệnh này → BLOCKER báo Dũng, không sửa DB tay",
+      "Hook SessionStart/resume: chèn gói khởi động ≤6.000 ký tự = THE_LUAT + preference đúng phạm vi + thẻ HANDOFF job đang làm; bỏ chèn mục UNVERIFIED_LEGACY",
+      "Hook SubagentStart (hook_luat agent): chèn THE_LUAT + vai được giao + mã K của vai đó + sổ lỗi của vai đó, thay vì nhắc đọc cả hồ sơ",
+      "Hook UserPromptSubmit nhắc /luat-bat-buoc: chỉ khi yêu cầu là việc video (hiện chèn cả câu hỏi không phải video)",
+      "Mẫu thẻ HANDOFF.md cho mỗi job (≤1.500 ký tự, khuôn cố định); hook Stop nhắc cập nhật"
+    ],
+    "P2_dung_dau_vao_so_loi_review": [
+      "Cổng đầu vào của Dũng: mỗi job có dau_vao_owner.json liệt kê mọi thứ Dũng đưa (template, mẫu, nhạc, font, footage); mỗi mục phải map vào kế hoạch hoặc có lý do không dùng được Dũng duyệt. Thêm mã kiểm DV1 vào kiem_vai_tro.py: thiếu → FAIL, chặn gửi",
+      "Template Dũng đưa → bảng thông số máy đọc (mốc cảnh, vị trí/cỡ chữ, font, màu đo, chuyển cảnh) + mã kiểm MAU-TPL so bản dựng với thông số",
+      "Sổ lỗi studio/knowledge/SO_LOI.md theo mục 5.2: mỗi lỗi 1 dòng (mã E, lỗi, điều kiện tái diễn, cách chặn, mã kiểm hoặc soát mắt, nguồn). Gieo từ góp ý đã có của Dũng (#42, #53, #54, #55, #57, #142 …). Hiện store không có loại node lỗi (đo: lesson 41, check 36, role 29, source 1, evidence 1)",
+      "Preflight: trước khi lập kế hoạch, router lấy mã K + mã E đúng vai vào contract; thiếu → không qua cổng",
+      "Hồ sơ dự án cũ: mỗi dự án 1 trang (brief, bản đã duyệt, chỗ bị chê → mã E, đường dẫn master). Chỉ làm với thư mục Dũng chỉ định (studio/projects không còn trong repo)",
+      "Cổng review độc lập trước khi giao: reviewer là invocation khác producer (Haiku/Sonnet ≥ medium, chỉ đọc) chấm brief + đầu vào Dũng + mã K + mã E + khung A/B từ file render thật → review.json; hook chặn gửi khi review.json không PASS hoặc reviewer trùng producer. Claude soát cuối bằng khung ảnh thật rồi mới READY_FOR_OWNER_REVIEW",
+      "Kỹ thuật dựng thật: bằng chứng chỉ lấy từ file render thật (ffprobe + khung trích); ảnh minh họa không được tính",
+      "Lời giao việc cho Codex và Antigravity để mỗi bên tự nối các cổng trên vào hook của mình (Claude không sửa .codex/, .agents/, AGENTS.md, GEMINI.md)"
+    ],
+    "P3_do_hieu_qua": [
+      "studio/scripts/kiem_chi_dan.py: kiểm trần ký tự/dòng + đường dẫn chết; nối vào studio.py smoke",
+      "Bài kiểm tra 10 câu cố định (studio/knowledge/eval/canary.md); chạy phiên Claude mới trước P1 và sau P2; Codex/Antigravity do Dũng chạy theo hướng dẫn"
+    ]
+  },
+  "protected": ["studio/os/** (canonical, MANIFEST)", "studio/state/ledger/studio.db (chỉ qua API notebook.py/knowledge.py)", ".codex/**, .agents/**, AGENTS.md, GEMINI.md", "footage, sản phẩm đã giao", "K01–K41: không đổi nội dung luật, chỉ đổi cách trình bày", "phạm vi TC-20261203-01"],
+  "backup": "studio/knowledge/audit/TC-20261203-02/backup/ (bản sao + sha256 từng file trước khi sửa)",
+  "acceptance": [
+    "verify_studio_os.py verify và bootstrap PASS; studio.py smoke PASS",
+    "kiem_chi_dan.py PASS (trần + 0 đường dẫn chết)",
+    "Đối chiếu nội dung: mọi mã K, preference, luật cũ đều tìm thấy ở tầng 1 hoặc archive (không mất)",
+    "Test hook: gói SessionStart ≤6.000 ký tự; SubagentStart chèn đúng vai; nhắc luật không chạy với câu hỏi thường",
+    "Test âm: DV1 FAIL khi bỏ một đầu vào của Dũng; hook chặn gửi khi thiếu review.json hoặc reviewer trùng producer",
+    "Canary trước/sau có số điểm thật",
+    "Dừng sau P1 để Dũng xem (READY_FOR_OWNER_REVIEW), rồi mới làm P2; không tự commit"
+  ],
+  "enforcement": "Phía Claude: hook chặn thật. Codex/Antigravity: DESIGN_DEFINED cho tới khi mỗi bên tự nối hook."
+}

@@ -22,13 +22,13 @@ Lý do: Dũng đã phải nhắc lại màu, typography và các vai khác nhi�
 5. **Chạy kiểm:**
    `PYTHONIOENCODING=utf-8 "C:/Users/Admin/HDRE AI/venv/Scripts/python.exe" studio/scripts/kiem_vai_tro.py <thư mục>`
    → ghi `kiem_vai_tro.json`. FAIL thì sửa đặc tả **và** script dựng, render lại, kiểm lại.
-6. **Gửi:** chỉ khi PASS (khung được phép CHO_DUYET nếu chỉ còn màu nhấn chờ Dũng chọn). Hook `chan_gui.py` chặn SendUserFile ảnh/video trong `studio/projects/*/work` nếu báo cáo thiếu, FAIL hoặc cũ hơn file.
+6. **Gửi:** chỉ khi PASS (khung được phép CHO_DUYET nếu chỉ còn màu nhấn chờ Dũng chọn). Hook `studio/scripts/hook_luat.py chan` (PreToolUse) chặn SendUserFile ảnh/video trong `studio/projects/*/work` nếu báo cáo thiếu, FAIL hoặc cũ hơn file.
 7. **Soát mắt:** mở lại khung đã render, đối chiếu từng cảnh với đặc tả. Máy kiểm không thay mắt soát.
 
-## Mã luật trong script (nguồn: skill mục 2–4 + MEMORY)
+## Mã luật trong script (nguồn: skill mục 2–4 + Preference của Dũng)
 | Vai | Mã | Luật |
 |---|---|---|
-| Màu | MAU1–6 | cấm #2EE6C5; ≤3 tông chữ + mực; mỗi tông có vai, nguồn đo, cảm xúc; **cấm khoá cùng bộ màu cho mọi cảnh khác cảm xúc**; màu nhấn job chờ Dũng duyệt; tông mang cảm xúc phải có số đo từ cảnh (MAU6, K16) |
+| Màu | MAU1–6 | #2EE6C5 chỉ nhắc (Dũng chê ở job G05, không khoá); ≤3 tông chữ + mực; mỗi tông có vai, nguồn đo, cảm xúc; **cấm khoá cùng bộ màu cho mọi cảnh khác cảm xúc**; màu nhấn job chờ Dũng duyệt; tông mang cảm xúc phải có số đo từ cảnh (MAU6, K16) |
 | Icon | ICON1 | icon ghi từ nó minh hoạ; màu thuộc bảng tông; không hiện trước lời (K19) |
 | Phối hợp | NHAN1 | khoảnh khắc nhấn có ≥2 vai trong chữ to, icon, SFX (K21) |
 | Typography | CHU1–8 | ≤4 họ; font theo vai (số/kể/thì thầm/cảm xúc/nhãn/phụ đề); script chỉ 1 từ; dải 14–65 % (phụ đề 47–66 %); nhãn trên nền sáng ≥150 phải có viên kính tối, cấm nét Light; chữ không hiện trước lời; ≤1 trang trí/màn; đủ glyph tiếng Việt |
@@ -43,7 +43,7 @@ Lý do: Dũng đã phải nhắc lại màu, typography và các vai khác nhi�
 | Sửa | SUA1–4 | đã hỏi Dũng; đã sao lưu (sau khi duyệt); mỗi thay đổi gắn 1 góp ý; **SUA4**: mỗi thay đổi ghi sửa gì + sửa thế nào + khung cũ cạnh khung mới; chưa duyệt thì không sao lưu, không dựng preview/master (K36) |
 | Xuất | XUAT1 | master phải có `xuat` (số đo ffprobe): h264, yuv420p, aac, 48 kHz, bt709 (K34) |
 
-Luật mới (Dũng dạy hoặc học từ Pinterest) → đi đủ "vòng học" 5 chỗ trong `HO_SO_KIEN_THUC.md`: nguồn, dòng K, skill, MEMORY **và** một mã kiểm trong `kiem_vai_tro.py` (kèm test trong `tu_kiem`). Không thêm mã thì luật sẽ lại bị quên.
+Luật mới (Dũng dạy hoặc học từ Pinterest) → đi đủ "vòng học" (`shared-skills/hoang-dung-bds-video-doc/references/vong-hoc-va-nguon-tin-cay.md`): nguồn, dòng K, skill, Preference **và** một mã kiểm trong `kiem_vai_tro.py` (kèm test trong `tu_kiem`). Không thêm mã thì luật sẽ lại bị quên.
 
 ## Mẫu `vai_tro.json`
 ```json

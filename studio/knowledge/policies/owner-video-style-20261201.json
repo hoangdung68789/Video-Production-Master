@@ -1,0 +1,15 @@
+{
+  "id":"OWNER-VIDEO-STYLE-20261201",
+  "authority":"OWNER_EXPLICIT_GLOBAL",
+  "explicit_global":true,
+  "scope":"Mọi dự án video, từ quyết định này trở đi; không tự sửa hồi tố video đã nghiệm thu",
+  "raw_request":"không được áp dụng phong cách AI này của ChatGPT (cấm áp dụng vào tất cả dự án video)",
+  "clarification_from_same_request":"Giữ nguyên cách sắp xếp footage; tập trung bố cục đã học và vai trò/tri thức Studio OS",
+  "rejected_example":"Liên Khu 56 v002: hộp tối bo góc lớn lặp lại, nhãn phụ chữ hoa nhỏ, vạch dọc, chữ serif nghiêng như mẫu card UI",
+  "banned_style_ids":["chatgpt_uniform_dark_rounded_info_card"],
+  "required":"Truy xuất tri thức thực; 28 vai được rà soát và phối hợp theo nhiệm vụ; mỗi quyết định bố cục/chữ/motion/màu có nguồn, điều kiện áp dụng và bằng chứng thực.",
+  "interpretation_limits":"Không coi đây là cấm mọi font serif, nền hỗ trợ độ đọc, hay mọi kỹ thuật dùng AI. Cấm tái dùng tổ hợp/mẫu bị bác và việc thay quy trình/tri thức đã học bằng template AI tự đặt.",
+  "coordination_request":"Lập 1 script hoặc cái gì đó tương tự bắt AI phải nắm rõ thông tin trên và tuân theo lộ trình của mô hình Studio OS",
+  "status":"OWNER_APPROVED",
+  "verification":"Soát ảnh thật và manifest thiết kế; script kiểm hồ sơ/quy trình không tự chứng nhận thẩm mỹ hoặc hiểu biết của AI."
+}

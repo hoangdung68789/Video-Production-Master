@@ -1,0 +1,20 @@
+{
+  "context": {"contract": "MIG-20261201-02-CODEX-P0", "host": "Codex only", "production": false},
+  "tasks": [{
+    "id": "verify_codex_p0",
+    "deps": [],
+    "inputs": ["codex_adapter.py", "test_codex_adapter.py", "isolation.py", "verify_installation.py", "finalize_installation.py", "codex_host_profile.json", "integration/contract.json", "integration/baseline.json", "integration/concurrent-baseline.json", "integration/concurrent-observation.json"],
+    "outputs": ["artifacts/verification.json", "artifacts/test-report.txt", "artifacts/install-manifest.json"],
+    "run": ["C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe", "-B", "-X", "utf8", "verify_installation.py"],
+    "checks": [["C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe", "-B", "-X", "utf8", "-c", "import json; from pathlib import Path; r=json.loads(Path('artifacts/verification.json').read_text(encoding='utf-8')); assert all(x['status']=='PASS' for x in r['checks']); assert r['native_hook_status']=='PENDING_OWNER_REVIEW_TRUST_AND_LIVE_CANARY'; assert r['production_verified'] is False"]],
+    "timeout": 180
+  },{
+    "id": "finalize_codex_p0",
+    "deps": ["verify_codex_p0"],
+    "inputs": ["codex_adapter.py", "finalize_installation.py", "isolation.py", "artifacts/verification.json", "artifacts/install-manifest.json"],
+    "outputs": ["artifacts/handoff.json", "artifacts/isolation-final.json"],
+    "run": ["C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe", "-B", "-X", "utf8", "finalize_installation.py"],
+    "checks": [["C:/Users/Admin/AppData/Local/Programs/Python/Python312/python.exe", "-B", "-X", "utf8", "-c", "import json; from pathlib import Path; r=json.loads(Path('artifacts/handoff.json').read_text(encoding='utf-8')); assert r['other_hosts']['status']=='PASS'; assert r['lease_released'] is True; assert r['production_verified'] is False"]],
+    "timeout": 60
+  }]
+}

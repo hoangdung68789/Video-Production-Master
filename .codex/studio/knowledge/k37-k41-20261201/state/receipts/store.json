@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "signature": "2b12f51d89dc49e0b6508990df8b8d13461584f3bd35342aadbb68f140d152ac",
+  "outputs": {
+    "artifacts/store.json": "2b50f1b81a4c8bc628d30309ab9ee9d0dd05167b83c6b555ba41147751e49300"
+  },
+  "check_count": 1,
+  "log": "state\\logs\\store-1796138968138312300.log",
+  "timestamp_ns": 1796138968759804800
+}

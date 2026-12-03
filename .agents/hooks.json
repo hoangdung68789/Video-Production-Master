@@ -1,0 +1,47 @@
+{
+  "studio-os-antigravity": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python -X utf8 ..\\studio\\runtime\\antigravity\\session_start.py",
+        "timeout": 30
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python -X utf8 ..\\studio\\runtime\\antigravity\\lifecycle.py pre-invocation",
+        "timeout": 15
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -X utf8 ..\\studio\\runtime\\antigravity\\host_guard.py",
+            "timeout": 15
+          }
+        ]
+      },
+      {
+        "matcher": "invoke_subagent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -X utf8 ..\\studio\\runtime\\antigravity\\subagent_guard.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python -X utf8 ..\\studio\\runtime\\antigravity\\lifecycle.py stop",
+        "timeout": 20
+      }
+    ]
+  }
+}

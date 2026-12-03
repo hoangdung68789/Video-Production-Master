@@ -1,0 +1,17 @@
+{
+  "id": "TC-20261203-03",
+  "revision": 1,
+  "mode": "SYSTEM_CHANGE + KNOWLEDGE_MAINTENANCE",
+  "raw_request": "Đối với tất cả những thông tin lỗi thời và cơ chế cũ, bạn giúp tôi cập nhật luôn nhé ... video tham chiếu ... học xong ghi chép lại thì cũng uổng phí ... cập nhật vào các skill có liên quan đến từng vai trò => motion, effects, text ... graph design (tốc độ uốn cong video) ... AI không phân tích rõ trong video tham chiếu họ đã sử dụng những gì",
+  "approval": "Dũng trong chat 03/12/2026: 'Tôi cho phép sửa theo cách mà bạn cho là hoạt động tốt nhất'",
+  "scope": [
+    "Preference cơ chế cũ: đóng #47, #59 (cơ chế CLAUDE.md nạp @MEMORY + HO_SO, K01–K29) và ghi 1 record thay đúng cơ chế hiện tại; đóng #52 (luật đã ở #58 + THE_LUAT; phần còn lại là số đo job 122.1C bị cấm dùng); đóng #64 (dữ kiện, chuyển sang HUONG_DAN_HE_THONG.md). Chỉ qua `notebook.py close/note`",
+    "kiem_vai_tro.py: sửa docstring chan_gui.py → hook_luat.py chan, MEMORY.md → Preference (không đổi logic)",
+    "studio/scripts/do_graph_chuyen_dong.py: đo đường cong tốc độ camera/khung (optical flow) theo từng shot từ video mẫu → CSV + PNG + nhãn ease-in/ease-out/ramp/đều; kèm test tự sinh video",
+    "studio/knowledge/mau/PHAN_TICH_MAU.md + studio/scripts/kiem_phan_tich_mau.py: phiếu phân tích video mẫu đủ 10 lớp (bố cục, nhịp cắt, chuyển động camera/graph, motion graphics, effects/VFX, transition, caption, typography, màu, âm thanh); mỗi quan sát có timecode, bằng chứng thật, mã vai R, công cụ dựng lại; máy kiểm FAIL khi thiếu lớp hoặc thiếu bằng chứng; bài học rút ra đi vòng học thành dòng K gắn vai → hook agent tự chèn đúng vai",
+    "Nối vào router video-studio, THE_LUAT (bảng Cần gì mở đâu), references/vong-hoc-va-nguon-tin-cay.md"
+  ],
+  "protected": ["studio/os/**", "studio/core/source/** và skill sinh tự động studio-* (sửa nguồn ELITE thuộc migration riêng)", "studio.db ngoài API", ".codex/**, .agents/**, AGENTS.md, GEMINI.md", "dòng K01–K41", "footage, sản phẩm đã giao", "preference #48–#51, #53–#57 (bài học/chờ Dũng: để P2 sổ lỗi)"],
+  "not_in_scope": ["P2 của TC-20261203-02 (cổng đầu vào, sổ lỗi, review độc lập) — chờ duyệt riêng", "Phân tích lại video mẫu cũ bằng phiếu mới — cần Dũng chọn video"],
+  "acceptance": ["test script graph + máy kiểm PASS (gồm test âm)", "verify/bootstrap PASS, smoke exit 0, test_notebook PASS", "prefs không còn record cơ chế cũ; ý của Dũng còn trong record thay", "không commit"]
+}

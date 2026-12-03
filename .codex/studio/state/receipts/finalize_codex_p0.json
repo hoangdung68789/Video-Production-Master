@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "signature": "01f5d4ff02f45d5a74aace9a853cd13997d609ea2f5e61c47e406edfbf312e65",
+  "outputs": {
+    "artifacts/handoff.json": "65374716a23fab85ed97fec7b82e498215057f52a16cb9649bc56392ccf71bf4",
+    "artifacts/isolation-final.json": "83c93ee0816b324ff23959ce2b0f6c1406493c7043107d1e25f30194a915e740"
+  },
+  "check_count": 1,
+  "log": "state\\logs\\finalize_codex_p0-1796137572979206500.log",
+  "timestamp_ns": 1796137575693435900
+}

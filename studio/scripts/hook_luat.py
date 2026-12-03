@@ -11,8 +11,13 @@ TU = r'màu|mau sac|chữ|font|typo|phụ đề|caption|khung|dựng|dung video|
 DUOI = {'.jpg', '.jpeg', '.png', '.webp', '.gif', '.mp4', '.mov', '.webm', '.mkv'}
 
 
+# Câu hỏi về hệ thống (chỉ dẫn, hook, skill, hợp đồng) không phải việc dựng → không nhắc (TC-20261203-02)
+META = r'claude\.md|agents\.md|gemini\.md|memory|settings\.json|hook_luat|\bskill|sub-?agent|hợp đồng|studio os|handoff|notebook|preference'
+
+
 def nhac(d):
-    if re.search(TU, d.get('prompt', ''), re.I):
+    pr = d.get('prompt', '')
+    if re.search(TU, pr, re.I) and not re.search(META, pr, re.I):
         print(json.dumps({'hookSpecificOutput': {'hookEventName': 'UserPromptSubmit', 'additionalContext':
             'LỆNH BẮT BUỘC /luat-bat-buoc: trước khi làm hoặc gửi khung/kịch bản/preview, đọc '
             '.claude/skills/luat-bat-buoc/SKILL.md và làm đủ 7 bước: nạp luật (skill hoang-dung-bds-video-doc mục 2–6 + Preference `notebook.py prefs`), '
@@ -21,11 +26,44 @@ def nhac(d):
             'Hồ sơ kiến thức (mã K, vai, mã kiểm): shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md.'}}, ensure_ascii=False))
 
 
-DAU_AGENT = ('[LUẬT DỰ ÁN — chèn tự động bởi hook_luat.py, Dũng chốt 28/11/2026]\n'
-             'Trước khi làm, đọc: (1) shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md — phần của vai bạn giữ; '
-             '(2) shared-skills/hoang-dung-bds-video-doc/SKILL.md các mục mà hồ sơ trỏ tới; (3) Preference của Dũng: chạy `python studio/runtime/notebook.py prefs` (store studio.db, không sửa). '
-             'Mọi quyết định sáng tạo phải ghi mã bài học K tương ứng; không truy được thì ghi "chưa có căn cứ đã học", không tự đoán. '
-             'Không gửi file cho Dũng; bàn giao lại cho phiên chính kèm đường dẫn và số đo thật.\n\n')
+ROOT = Path(__file__).resolve().parents[2]
+HOSO = ROOT / 'shared-skills/hoang-dung-bds-video-doc/HO_SO_KIEN_THUC.md'
+DONG_K = r'\|\s*(K\d\d)\s*\|([^|]*)\|([^|]*)\|([^|]*)\|([^|]*)\|'  # cùng regex với knowledge.parse_lessons
+DAU_AGENT = '[LUẬT DỰ ÁN — chèn tự động bởi hook_luat.py, TC-20261203-02]\n'
+CUOI_AGENT = ('\nĐọc thêm khi cần: mục skill ở cột "Luật ở" (mục lục `shared-skills/hoang-dung-bds-video-doc/SKILL.md`); '
+              'Preference của Dũng: `python studio/runtime/notebook.py prefs` (không sửa store). '
+              'Mỗi quyết định sáng tạo ghi mã K; không truy được thì ghi "chưa có căn cứ đã học", không tự đoán. '
+              'Dùng đúng thứ Dũng đưa (template, mẫu, nhạc, font, footage). '
+              'Không gửi file cho Dũng; bàn giao lại cho phiên chính kèm đường dẫn và số đo thật.\n\n')
+
+
+def goi_agent(p):
+    """Thẻ luật + dòng K của đúng vai có trong prompt; không có mã R thì trỏ hồ sơ."""
+    the = (ROOT / 'studio/THE_LUAT.md').read_text(encoding='utf-8')
+    vai = set(re.findall(r'\bR(?:0[1-9]|1\d|2\d)\b', p))
+    if vai:
+        dong = [m.group(0) for m in re.finditer(DONG_K, HOSO.read_text(encoding='utf-8'))
+                if set(re.findall(r'R\d\d', m.group(3))) & vai]
+        k = (f'\n## Bài học của vai {", ".join(sorted(vai))} ({len(dong)} dòng, từ {HOSO.name})\n'
+             '| Mã | Luật | Vai | Luật ở | Mã kiểm |\n|---|---|---|---|---|\n' + '\n'.join(dong) + '\n')
+        kt = sorted({f for r in vai for f in KY_THUAT.get(r, ())})
+        if kt:  # TC-20261203-06: cách làm có thông số + đo kiểm cho đúng vai
+            k += ('Kỹ thuật làm (thông số, lệnh, cách đo) của vai: '
+                  + ', '.join(f'`{KT_DIR}/{f}.md`' for f in kt) + '; quy trình dựng giống mẫu: `.claude/skills/ky-thuat-dung/SKILL.md`.\n')
+    else:
+        k = f'\nLời giao chưa ghi mã vai R: đọc phần của vai mình trong `shared-skills/hoang-dung-bds-video-doc/{HOSO.name}`.\n'
+    return DAU_AGENT + the + k + CUOI_AGENT
+
+
+KT_DIR = '.claude/skills/ky-thuat-dung/references'
+KY_THUAT = {'R01': ('creative-direction', 'layer-sync'), 'R02': ('art-direction', 'color'), 'R03': ('pipeline', 'footage-restoration'), 'R04': ('footage-restoration',), 'R05': ('cinematography', 'footage-restoration'), 'R06': ('scriptwriting',),
+            'R07': ('cutting-rhythm', 'transitions', 'speech-editing'), 'R08': ('cutting-rhythm', 'graph-easing'),
+            'R09': ('graph-easing', 'animation', 'motion-icons'), 'R10': ('transitions', 'effects-vfx', 'animation'),
+            'R11': ('effects-vfx',), 'R12': ('effects-vfx', 'text-captions'), 'R13': ('text-captions', 'typography'),
+            'R14': ('text-captions', 'typography', 'animation'), 'R15': ('color', 'footage-restoration'), 'R16': ('music', 'audio'), 'R17': ('music', 'audio'),
+            'R18': ('music', 'audio'), 'R19': ('audio',), 'R20': ('speech-editing', 'audio'), 'R21': ('audio',), 'R22': ('audio',),
+            'R23': ('layer-sync', 'export-qc'), 'R24': ('export-qc', 'pipeline'), 'R25': ('reference-research',), 'R26': ('export-qc',), 'R29': ('typography',), 'R27': ('export-qc',), 'R28': ('creative-direction', 'layer-sync')}
+assert all((ROOT / KT_DIR / f'{f}.md').exists() for v in KY_THUAT.values() for f in v), 'KY_THUAT trỏ file không có'
 
 
 def agent(d):  # PreToolUse Agent/Task: sub-agent không tự thấy luật → chèn vào đầu prompt
@@ -33,7 +71,7 @@ def agent(d):  # PreToolUse Agent/Task: sub-agent không tự thấy luật → 
     p = ti.get('prompt', '')
     if ti.get('subagent_type') == 'fork' or p.startswith(DAU_AGENT[:20]) or not re.search(TU, p + ti.get('description', ''), re.I): return
     print(json.dumps({'hookSpecificOutput': {'hookEventName': 'PreToolUse', 'permissionDecision': 'allow',
-        'updatedInput': {**ti, 'prompt': DAU_AGENT + p}}}, ensure_ascii=False))
+        'updatedInput': {**ti, 'prompt': goi_agent(p) + p}}}, ensure_ascii=False))
 
 
 def ly_do(f):

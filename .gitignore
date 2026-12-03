@@ -18,3 +18,10 @@ __pycache__/
 # File tạm WAL/SHM của SQLite (dữ liệu thật nằm trong .db sau checkpoint)
 *.db-wal
 *.db-shm
+
+# Video mẫu Pinterest: video, âm, khung trích nặng (~337 MB) — tạo lại từ link trong video.info.json + do_graph/do_mau_am
+studio/knowledge/mau-da-phan-tich/*/video.*
+studio/knowledge/mau-da-phan-tich/*/audio.wav
+studio/knowledge/mau-da-phan-tich/*/khung/
+*.sqlite-wal
+*.sqlite-shm

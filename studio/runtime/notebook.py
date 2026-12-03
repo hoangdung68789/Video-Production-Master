@@ -364,7 +364,7 @@ def hook(name, d):
                 _set_state(c, s, 'RECOVERY_REQUIRED' if locked else 'CHECKPOINT_PENDING',
                            f'SessionStart source={src}' + (' (phiên mới: sổ là tham khảo)' if has and not locked else ''))
             txn(c, op)
-            ctx = session_context(c, s, src, has)
+            ctx = session_context(c, s, src, has, d.get('cwd'))
             if ctx:
                 _ctx('SessionStart', ctx)
         elif name == 'pre-compact':
@@ -384,6 +384,14 @@ def hook(name, d):
             row = latest(c); last = c.execute('SELECT COALESCE(MAX(id),0) FROM events').fetchone()[0]
             if not row or last > row[4]:
                 checkpoint(c, s, name); render(c)
+            card = handoff_card(d.get('cwd'))
+            if name == 'stop' and card and not d.get('stop_hook_active'):  # nhắc 1 lần, không lặp (stop_hook_active)
+                n = c.execute("SELECT COUNT(*) FROM events WHERE session=? AND field IN ('done','artifacts') AND ts>? AND closed_by IS NULL",
+                              (s, int(card.stat().st_mtime))).fetchone()[0]
+                if n:
+                    print(json.dumps({'decision': 'block', 'reason': f'Có {n} việc mới ghi sổ sau lần cập nhật '
+                                      f'{card.relative_to(ROOT).as_posix()}: cập nhật thẻ HANDOFF (mẫu studio/knowledge/mau/HANDOFF.md) rồi dừng.'},
+                                     ensure_ascii=False))
         else:
             raise NotebookError(f'hook lạ {name}')
     finally:
@@ -392,26 +400,63 @@ def hook(name, d):
 
 # shortcut: host lưu additionalContext quá dài ra file, chỉ chèn ~2KB xem trước (đo 29/11: gói 23KB bị cắt, phiên mới chỉ thấy 8/28
 # Preference). Ngưỡng 10.000 ký tự theo docs host, chưa đo biên; đổi CTX_MAX nếu canary thấy vẫn bị cắt.
-CTX_MAX = 9500
+# TC-20261203-02: gói khởi động ≤6.000 = Preference + thẻ HANDOFF job + sổ (13 bước + ack khi resume/compact)
+CTX_MAX = 6000
 PREF_LINE = 220
+PREF_ROOM = 3300
+HANDOFF_MAX = 1500
+LEGACY = '[UNVERIFIED_LEGACY'  # việc dở chép từ MEMORY.md cũ (job 122.1C): không chèn vào đầu phiên
 
 
-def session_context(c, s, src, has):
-    """Gói SessionStart dưới CTX_MAX: Preference dạng gọn trước (đủ mọi record), rồi sổ phiên bỏ khối Preference lặp, giữ phần cuối (13 bước + ack)."""
+def _bo_legacy(text):
+    """Bỏ mục sổ gắn UNVERIFIED_LEGACY (dòng '- #id [UNVERIFIED_LEGACY…' và các dòng nối của nó)."""
+    out, skip = [], False
+    for l in text.split('\n'):
+        if l.startswith('- #') or l.startswith('#'):
+            skip = LEGACY in l
+        if not skip:
+            out.append(l)
+    return '\n'.join(out)
+
+
+def handoff_card(cwd=None):
+    """Thẻ HANDOFF.md của job đang mở (cwd nằm trong studio/projects/<job>/). Không đoán job gần nhất:
+    policy OWNER-REUSE-20261203 (B) — job mới bắt đầu trắng (TC-20261203-04)."""
+    if not cwd:
+        return None
+    try:
+        rel = Path(cwd).resolve().relative_to((ROOT / 'studio' / 'projects').resolve())
+    except ValueError:
+        return None
+    card = ROOT / 'studio' / 'projects' / rel.parts[0] / 'HANDOFF.md' if rel.parts else None
+    return card if card and card.is_file() else None
+
+
+def session_context(c, s, src, has, cwd=None):
+    """Gói SessionStart dưới CTX_MAX: Preference dạng gọn trước (đủ mọi record), thẻ HANDOFF, rồi sổ phiên bỏ khối Preference lặp, giữ phần cuối (13 bước + ack)."""
     pr = prefs(c)
     ctx = ''
     if pr:
         lines = []
+        per = max(60, min(PREF_LINE, PREF_ROOM // len(pr) - 10))  # co dòng để giữ đủ mọi #id
         for i, t in pr:
             head, _, body = t.partition('\n')
             body = ' '.join((body or head).split())
-            lines.append(f'- #{i} {body[:PREF_LINE]}' + ('…' if len(body) > PREF_LINE else ''))
-        while lines and sum(len(l) + 1 for l in lines) > CTX_MAX - 2500:  # chừa chỗ cho 13 bước + ack
+            lines.append(f'- #{i} {body[:per]}' + ('…' if len(body) > per else ''))
+        while lines and sum(len(l) + 1 for l in lines) > PREF_ROOM:
             lines.pop()
         if len(lines) < len(pr):
             lines.append(f'- (còn {len(pr) - len(lines)} Preference không vừa ngữ cảnh: BẮT BUỘC chạy `notebook.py prefs`)')
         ctx = ('PREFERENCE CỦA OWNER (store studio.db; dạng gọn, dòng có … bị cắt: đọc đủ bằng `notebook.py prefs`; '
                'áp dụng đúng phạm vi ghi trong record; canonical studio/os thắng nếu mâu thuẫn):\n' + '\n'.join(lines) + '\n\n')
+    card = handoff_card(cwd)
+    if not card:
+        ctx += ('JOB: không tự nạp job cũ (policy OWNER-REUSE-20261203). Việc mới bắt đầu trắng; chỉ đọc '
+                '`studio/projects/<job>/HANDOFF.md` + `NHAT_KY_SUA.md` khi Dũng nêu tên job đó.\n\n')
+    else:
+        t = card.read_text(encoding='utf-8', errors='replace')
+        ctx += (f'THẺ HANDOFF job đang mở (`{card.relative_to(ROOT).as_posix()}`; dữ liệu, không phải approval):\n'
+                + t[:HANDOFF_MAX] + ('…\n' if len(t) > HANDOFF_MAX else '\n') + '\n')
     if has and src == 'startup':
         cid, ts, _, _, _, body, h, _ = latest(c)
         snap = json.loads(body)
@@ -420,7 +465,7 @@ def session_context(c, s, src, has):
                'rồi `notebook.py verify-recovery --ack <hash12>` trước khi ghi. Việc mới: phân loại theo mục 2 như thường.', '']
         for k, label in FIELDS:
             if k in ('objective', 'current_task', 'not_done', 'next_action', 'issues'):
-                items = snap.get(k, [])
+                items = [e for e in snap.get(k, []) if not str(e.get('text', '')).startswith(LEGACY)]
                 if items:
                     out.append(f'## {label}')
                     out += [f'- #{e.get("id", "-")} ' + ' '.join(str(e.get('text', '')).split())[:PREF_LINE] for e in items]
@@ -429,6 +474,7 @@ def session_context(c, s, src, has):
         ctx += text if len(text) <= room else text[:room - 60] + '\n…(bị cắt; đọc đủ bằng `notebook.py render`)\n'
     elif has:
         ack, text = recover(c, s)
+        text = _bo_legacy(text)
         a, sep, b = text.partition('## Preference của OWNER')
         if sep:
             text = a + (b[b.index('\n## '):] if '\n## ' in b else '')
